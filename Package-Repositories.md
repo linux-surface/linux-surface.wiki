@@ -70,6 +70,7 @@ You can add and enable this repository by running
 sudo dnf config-manager \
     --add-repo=https://tmsp.io/fs/repos/fedora/linux-surface/linux-surface.repo
 ```
+and
 ```
 sudo dnf config-manager --enablerepo linux-surface
 ```

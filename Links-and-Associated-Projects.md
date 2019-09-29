@@ -79,3 +79,8 @@ Please refer to the [[package repositories|Package-Repositories]] page for more 
 - https://github.com/qzed/linux-surface-secure-boot-mok:
   Debian and Arch Linux packages for automatic enrollment of the secure-boot key for binary releases of this kernel.
   Included in the respective binary package repositories.
+
+- https://github.com/qzed/libwacom:
+  Libwacom fork with patches to support Microsoft Surface devices.
+  Required for pen/touchscreen input rotation on Gnome.
+  For pre-compiled packages refer to the package repositories and the Arch User Repository.

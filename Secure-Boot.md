@@ -54,7 +54,7 @@ To create your own keys you will need `openssl`, to sign your kernel you will ne
 First, you will need to create your own public and private keys.
 The private key will be used to sign the kernel, whereas the public key will be used by `shim` to verify this signature.
 If you do not know anything about public and private key cryptography, please note that the private key is, as the name implies, to be kept private.
-If you have enrolled the corresponding public key, anyone with this key can sign kernels that will then be allowed to boot on your system.
+If you have enrolled the corresponding public key, anyone with this private key can sign kernels that will then be allowed to boot on your system.
 In short, handing over your private key is like handing over your passport.
 
 To create the key pair, run

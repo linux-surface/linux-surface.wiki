@@ -1,6 +1,7 @@
 This section details secure boot in combination with `shim` (usually provided via the `shim-signed` package).
 If you choose another method (e.g. via `PreLoader`), please refer to the instructions provided by your distribution.
-As of 2019-09-29, new binary kernel releases will be signed with one of our secure boot certificates, to allow easier installation and updates.
+For instructions to use `PreLoader` with `HashTool` on Gentoo, have a look at https://www.phuntoo.org/surface#uefisecureboot.
+As of 2019-09-29, new binary kernel releases (for Debian and Arch Linux) will be signed with one of our secure boot certificates, to allow easier installation and updates.
 
 The idea of secure boot is to only allow trusted software to boot on your PC, and thus lock out potential viruses and rootkits that would otherwise be undetectable by our operating system.
 As custom kernels, such as this one, can be built and distributed by anyone, they are considered not trustworthy by your bootloader, and thus, if you have secure boot enabled, won't be allowed to boot.

@@ -71,7 +71,7 @@ To use the public key with `mokutil`, you next need to convert it to DER form vi
 ```
 openssl x509 -outform DER -in MOK.crt -out MOK.cer
 ```
-You should now enroll this key as described in ["Manually Enrolling a Public Key"](#manually-enrolling-a-public-key), however, you can delay the restart until you have signed the kernel.
+You should now enroll this key as described in ["Manually Enrolling a Public Key"](#manually-enrolling-a-public-key), however, you can delay the restart until after you have signed the kernel.
 To finally sign the kernel, run 
 ```
 sbsign --key MOK.key --cert MOK.crt --output /boot/vmlinuz-[KERNEL-SUFFIX] /boot/vmlinuz-[KERNEL-SUFFIX]

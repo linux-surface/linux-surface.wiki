@@ -40,6 +40,7 @@ Please refer to the [[package repositories|Package-Repositories]] page for more 
 
 - https://git.neverserio.us/repo/phuntoo:
   Git instance contiaining Gentoo `.ebuild`s, provided by @phunyguy.
+  See https://www.phuntoo.org/surface for more information.
 
 
 ## Kernel and Kernel-Patches

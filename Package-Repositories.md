@@ -9,8 +9,10 @@ Before adding the repository itself, you should import the keys we use to sign t
 To do this, run the following two commands:
 
 ```
-wget -qO - https://raw.githubusercontent.com/qzed/linux-surface/master/keys/qzed.asc | sudo apt-key add -
+wget -qO - https://raw.githubusercontent.com/qzed/linux-surface/master/keys/qzed.asc \
+    | sudo apt-key add -
 ```
+and
 ```
 wget -qO - https://tmsp.io/fs/tmsp.asc | sudo apt-key add -
 ```
@@ -65,7 +67,8 @@ The repository for Fedora based distributions is provided by @StollD and can be 
 You can add and enable this repository by running
 
 ```
-sudo dnf config-manager --add-repo=https://tmsp.io/fs/repos/fedora/linux-surface/linux-surface.repo
+sudo dnf config-manager \
+    --add-repo=https://tmsp.io/fs/repos/fedora/linux-surface/linux-surface.repo
 ```
 ```
 sudo dnf config-manager --enablerepo linux-surface

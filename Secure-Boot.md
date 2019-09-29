@@ -7,7 +7,7 @@ As custom kernels, such as this one, can be built and distributed by anyone, the
 Luckily there are methods to establish that trust with your bootloader, however, this also means that you have to go through some extra hoops.
 In the following, we will focus on `shim`, the default way to acheive this on Ubuntu, Debian, and Fedora.
 Please refer to the instructions provided by your distribution on how to set this up.
-In many cases, this might already be set up for you.
+Note that in some cases, this might already be set up for you.
 `shim` is a chainloader (usually) signed by Microsoft, meaning it is inherently trusted by your bootloader and can be used to load other EFI binaries (i.e. kernels) which it deems trustworthy.
 To tell `shim` that a kernel is trustworthy, we will, in the following, use signatures via public and private keys.
 

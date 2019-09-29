@@ -1,4 +1,4 @@
-This section details secure boot in combination with `shim`.
+This section details secure boot in combination with `shim` (usually provided via the `shim-signed` package).
 If you choose another method (e.g. via `PreLoader`), please refer to the instructions provided by your distribution.
 As of 2019-09-29, new binary kernel releases will be signed with one of our secure boot certificates, to allow easier installation and updates.
 
@@ -47,8 +47,39 @@ You, again, need to choose a password and reboot to complete this operation insi
 
 ## Using your own Key Pair
 
-See [SIGNING.md](https://github.com/qzed/linux-surface/blob/master/SIGNING.md).
+Please note that this is not intended as an exhaustive tutorial, but rather as a quick overview of what to do.
+As always, please consult the instructions provided by your distribution in addition to this.
+To create your own keys you will need `openssl`, to sign your kernel you will need `sbsign`, usually provided by the `sbsigntool` package (`sbsigntools` on Arch Linux).
 
+First, you will need to create your own public and private keys.
+The private key will be used to sign the kernel, whereas the public key will be used by `shim` to verify this signature.
+If you do not know anything about public and private key cryptography, please note that the private key is, as the name implies, to be kept private.
+If you have enrolled the corresponding public key, anyone with this key can sign kernels that will then be allowed to boot on your system.
+In short, handing over your private key is like handing over your passport.
+
+To create the key pair, run
+```sh
+openssl req -new -x509 -sha256 -nodes \
+    -newkey rsa:4096 \
+    -days 3650 \
+    -subj "/CN=my Machine Owner Key/" \
+    -out MOK.crt \
+    -keyout MOK.key
+```
+You may want to adapt the output file names, subject line, and duration of validity (`days`) to your liking.
+To use the public key with `mokutil`, you next need to convert it to DER form via
+```
+openssl x509 -outform DER -in MOK.crt -out MOK.cer
+```
+You should now enroll this key as described in ["Manually Enrolling a Public Key"](#manually-enrolling-a-public-key), however, you can delay the restart until you have signed the kernel.
+To finally sign the kernel, run 
+```
+sbsign --key MOK.key --cert MOK.crt --output /boot/vmlinuz-[KERNEL-SUFFIX] /boot/vmlinuz-[KERNEL-SUFFIX]
+```
+where `[KERNEL-SUFFIX]` is the version and suffix of the kernel you want to sign.
+
+If you have not done so before installing the kernel, update your bootloader config (e.g. for GRUB run `sudo update-grub`), reboot, and finish the key enrollment process if not completed already.
+Please note that you will need to re-run the `sbsign` command each time you update your kernel and thus you should keep your generated keys (`MOK.key`, `MOK.crt`, and `MOK.cer`) secure and safe.
 
 ---
 

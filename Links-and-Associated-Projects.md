@@ -1,6 +1,19 @@
 Please open new issues in [jakeday/linux-surface](https://github.com/jakeday/linux-surface), we will move them to the appropriate repository if necessary.
 
 
+## Support for other Distributions
+
+This repository is mainly focused on Debian.
+Additional support for other distributions is provided by the following projects:
+
+- https://github.com/dmhacker/arch-linux-surface:
+  Arch Linux support.
+- https://github.com/StollD/fedora-linux-surface/:
+  Fedora support.
+- https://www.phuntoo.org/surface
+  Gentoo support.
+
+
 ## Tools and Utilities
 
 Please refer to the [[tools and utilities|Tools-and-Utilities]] page for more information.

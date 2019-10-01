@@ -8,7 +8,7 @@ Additional support for other distributions is provided by the following projects
 
 - https://github.com/dmhacker/arch-linux-surface:
   Arch Linux support.
-- https://github.com/StollD/fedora-linux-surface/:
+- https://github.com/StollD/fedora-linux-surface:
   Fedora support.
 - https://www.phuntoo.org/surface
   Gentoo support.

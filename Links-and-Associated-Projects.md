@@ -69,7 +69,6 @@ Please refer to the [[package repositories|Package-Repositories]] page for more 
 - https://github.com/qzed/linux-surfacegen5-button-driver:
   Main development repository for the button driver of newer Surface devices.
   This driver will land in Linux 5.4, thus the repository is now mostly irrelevant.
-
 - https://github.com/qzed/linux-surfacebook2-mshw0153:
   Main development repository for the driver for the dGPU hot-plug system.
   Currently only relevant for the Surface Book 2, the Surface Book 1 is not supported yet.

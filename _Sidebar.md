@@ -1,3 +1,4 @@
+## Table of Contents
 - [[Home|Home]]
 - Installation and Setup
   - [[Package Repositories|Package-Repositories]]

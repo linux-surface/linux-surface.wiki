@@ -16,7 +16,7 @@ Additional support for other distributions is provided by the following projects
 
 ## Tools and Utilities
 
-Please refer to the [[tools and utilities|Tools-and-Utilities]] page for more information.
+Please refer to the [[utilities and packages|Utilities-and-Packages]] page for more information.
 
 - https://github.com/qzed/linux-surface-control:
   The `surface` command-line tool for various purposes, such as controlling the dGPU and performance mode on the Surface Book 2.

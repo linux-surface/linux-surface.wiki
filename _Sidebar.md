@@ -3,5 +3,5 @@
 - Installation and Setup
   - [[Package Repositories|Package-Repositories]]
   - [[Secure Boot|Secure-Boot]]
-  - [[Tools and Utilities|Tools-and-Utilities]]
+  - [[Utilities and Packages|Utilities-and-Packages]]
 - [[Links and Associated Projects|Links-and-Associated-Projects]]

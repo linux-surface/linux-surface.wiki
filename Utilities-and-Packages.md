@@ -1,4 +1,13 @@
-At the moment, this page is only relevant for the Surface Book 2.
+In addition to the patched kernel, there are also some tools and packages you may want to install.
+
+
+## Libwacom (patched)
+
+If you use the Gnome desktop environment, you should install the patched libwacom package.
+This allows Gnome to automatically detect your touchscreen and stylus input and roatate it along with the screen.
+To check if your device is identified correctly, you can run `libwacom-list-local-devices`.
+The patches can be found at https://github.com/qzed/libwacom-surface, ready-to-install packages (`libwacom-surface`) in our [[package repositories|Package-Repositories]], or on the Arch user repository (AUR) for Arch Linux users.
+Debian packages will also be published at https://github.com/qzed/libwacom-surface-deb/releases.
 
 
 ## Surface Control Utility

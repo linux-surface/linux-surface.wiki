@@ -89,3 +89,6 @@ Please refer to the [[package repositories|Package-Repositories]] page for more 
   Libwacom fork with patches to support Microsoft Surface devices.
   Required for pen/touchscreen input rotation on Gnome.
   For pre-compiled packages refer to the package repositories and the Arch User Repository.
+- https://github.com/StollD/split-stylus:
+  Splits the stylus events into two seperate devices (pen + eraser). 
+  Required to restore eraser functionality on `libinput >= 1.14`

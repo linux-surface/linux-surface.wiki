@@ -19,6 +19,9 @@ The following instructions are aimed at Debian based distributions (e.g. Debian,
 In general, this should however also work on most of the other distributions if you say `no` whenever prompted to install a binary package (i.e. `libwacom-surface` and the kernel packages) and install them yourself (e.g. via one of the [[package repositories|Package-Repositories]]).
 See [[Utilities and Packages|Utilities-and-Packages]] for more details on the utilities.
 
+Note that to boot the linux-surface kernel you either have to set up secure-boot up or disable it completely (if you did not have to do this already for installing your desired Linux distribution).
+It is recommended that you set up secure-boot as detailed on the [[Secure Boot|Secure-Boot]] page.
+
 The actual installation steps are as follows:
 
 1. Before you can actually start, you will need to install some required packages.
@@ -51,6 +54,15 @@ The actual installation steps are as follows:
    This should give you a version string containing `surface`.
    If not, you may need to configure your bootloader.
    For this, please refer to the instructions provided by your bootloader and/or distribution.
+
+
+## Post-Installation
+
+After you've completed the installation process described above, there are a few things you may want to consider:
+
+- You should set up secure-boot. See the [[Secure Boot|Secure-Boot]] page for details.
+- You may want to look at the additional [[Utilities and Packages|Utilities-and-Packages]].
+  Specifically you may want to install `libwacom-surface` for better stylus and touch support e.g. in Gnome, and if you're using a Surface Book 2 you may also want to look at the Surface DTX daemon, allowing you to better control the clipboard detachment system, and the `surface` command line utility via which you can control its discrete GPU.
 
 
 [releases]: https://github.com/qzed/linux-surface/releases

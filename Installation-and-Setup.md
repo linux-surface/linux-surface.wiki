@@ -60,6 +60,8 @@ The actual installation steps are as follows:
 
 After you've completed the installation process described above, there are a few things you may want to consider:
 
+- If you have not done so already, you should install the proprietary firmware package of your distribution.
+  This is usually called `linux-firmware` and is required for some of the functionality provided by this kernel (e.g. the touchscreen).
 - You should set up secure-boot. See the [[Secure Boot|Secure-Boot]] page for details.
 - You may want to look at the additional [[Utilities and Packages|Utilities-and-Packages]].
   Specifically you may want to install `libwacom-surface` for better stylus and touch support e.g. in Gnome, and if you're using a Surface Book 2 you may also want to look at the Surface DTX daemon, allowing you to better control the clipboard detachment system, and the `surface` command line utility via which you can control its discrete GPU.

@@ -6,8 +6,8 @@ In addition to the patched kernel, there are also some tools and packages you ma
 If you use the Gnome desktop environment, you should install the patched libwacom package.
 This allows Gnome to automatically detect your touchscreen and stylus input and roatate it along with the screen.
 To check if your device is identified correctly, you can run `libwacom-list-local-devices`.
-The patches can be found at https://github.com/qzed/libwacom-surface, ready-to-install packages (`libwacom-surface`) in our [[package repositories|Package-Repositories]], or on the Arch user repository (AUR) for Arch Linux users.
-Debian packages will also be published at https://github.com/qzed/libwacom-surface-deb/releases.
+The patches can be found at https://github.com/linux-surface/libwacom-surface-patches, ready-to-install packages (`libwacom-surface`) in our [[package repositories|Package-Repositories]], or on the Arch user repository (AUR) for Arch Linux users.
+Debian packages will also be published at https://github.com/linux-surface/libwacom-surface-deb/releases.
 
 
 ## Surface Control Utility
@@ -28,12 +28,12 @@ It allows you to take actions in userspace before the clipboard latch opens, suc
 Additionally, it speeds up the detachment process, as without this tool, the embedded controller will wait until a timeout expires.
 
 In actuality, this package consists of two daemons, the main one run as root and the other run as the currently logged in user(s).
-The main daemon can be configured via the [`/etc/surface-dtx/surface-dtx-daemon.conf`](https://github.com/qzed/linux-surface-dtx-daemon/blob/master/etc/dtx/surface-dtx-daemon.conf) file and allows you to run scripts when the detachment process starts, when it aborts, and when the tablet has been re-attached.
-Please have a look at this file and the [default script](https://github.com/qzed/linux-surface-dtx-daemon/blob/master/etc/dtx/detach.sh) run when detachment has been requested for more information on how to configure it.
+The main daemon can be configured via the [`/etc/surface-dtx/surface-dtx-daemon.conf`](https://github.com/linux-surface/surface-dtx-daemon/blob/master/etc/dtx/surface-dtx-daemon.conf) file and allows you to run scripts when the detachment process starts, when it aborts, and when the tablet has been re-attached.
+Please have a look at this file and the [default script](https://github.com/linux-surface/surface-dtx-daemon/blob/master/etc/dtx/detach.sh) run when detachment has been requested for more information on how to configure it.
 The per-user daemon takes care of notifications, i.e. it notifies you when the latch has been unlocked and the clipboard can be detached, or when the attachment process has completed and the device can be fully used again.
 
 
-[surface-control]: https://github.com/qzed/linux-surface-control
-[surface-acpi-perfmode]: https://github.com/qzed/linux-surfacegen5-acpi#setting-the-performance-mode
-[surface-dgpu]: https://github.com/qzed/linux-surfacebook2-mshw0153
-[surface-dtx-daemon]: https://github.com/qzed/linux-surface-dtx-daemon
+[surface-control]: https://github.com/linux-surface/surface-control
+[surface-acpi-perfmode]: https://github.com/linux-surface/surface-aggregator-module#setting-the-performance-mode
+[surface-dgpu]: https://github.com/linux-surface/surface-aggregator-module#controlling-the-dgpu-power-state
+[surface-dtx-daemon]: https://github.com/linux-surface/surface-dtx-daemon

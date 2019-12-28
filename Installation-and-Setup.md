@@ -33,7 +33,7 @@ The actual installation steps are as follows:
 2. Clone this repository.
    To save some time, you can use the `--depth 1` flag.
    ```
-   git clone --depth 1 https://github.com/qzed/linux-surface.git
+   git clone --depth 1 https://github.com/linux-surface/linux-surface.git
    ```
    If you want to update this git repository later on, e.g. for re-running the `setup.sh` script, you can simply run `git pull` inside the repository.
 
@@ -76,7 +76,7 @@ In general, we recommend you use one of the prebuilt packages if they are availa
 While preparing the sources and building the kernel itself works similarly on every distribution, the packaging steps are different.
 As always, you should look at the documentation/wiki of your distribution for more information.
 It is recommended that you obtain the kernel sources from https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git.
-Example kernel configurations for Debian and Arch Linux can be found at https://github.com/qzed/linux-surface-kernel-configs.
+Example kernel configurations for Debian and Arch Linux can be found at https://github.com/linux-surface/kernel-configs.
 
 
 ### For Debian-Based Systems (Debian, Ubuntu, Pop!_OS, elementary OS, ...)
@@ -110,7 +110,7 @@ Example kernel configurations for Debian and Arch Linux can be found at https://
    ```
 
 5. Configure your kernel.
-   For Debian, you can use one of the configurations provided in https://github.com/qzed/linux-surface-kernel-configs.
+   For Debian, you can use one of the configurations provided in https://github.com/linux-surface/kernel-configs.
    Check out the different branches for different kernel versions.
    For Debian based systems, you should choose the `debian-[version].config`
    If you choose one of the configurations from the repo, copy it to `.config`, e.g. via
@@ -140,5 +140,5 @@ Example kernel configurations for Debian and Arch Linux can be found at https://
 Please refer to https://github.com/dmhacker/arch-linux-surface or have a look at the Arch Linux wiki.
 
 
-[releases]: https://github.com/qzed/linux-surface/releases
-[setup.sh]: https://github.com/qzed/linux-surface/blob/master/setup.sh
+[releases]: https://github.com/linux-surface/linux-surface/releases
+[setup.sh]: https://github.com/linux-surface/linux-surface/blob/master/setup.sh

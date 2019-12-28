@@ -7,3 +7,4 @@
 - Devices
   - [[Surface Laptop 3|Surface-Laptop-3]]
 - [[Links and Associated Projects|Links-and-Associated-Projects]]
+- [[Known Issues|Known-Issues]]

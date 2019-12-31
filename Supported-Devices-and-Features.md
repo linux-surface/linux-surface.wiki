@@ -24,8 +24,8 @@ Not all features are supported equally on all devices. Please check the dedicate
 Keyboard         | ✓    | ✓     | ✓     | ✓    | ✓¹    | ✓¹    | ✓     | ✓     | ✓     | ✓     | ✓
 Touchpad         | ✓    | ✓     | ✓     | ✓    | ✓¹    | ✓¹    | ✓     | ✓     | ✓     | ✓     | ✓
 Tablet Mode      | ✓    | ✓     | ✓     | N/A  | N/A   | N/A   | ✓     | ✓     | ✓     | ✓     | ✓
-Touchscreen      | ✓¹ ³ | ✓¹ ³  | ✓     | ✓¹ ³ | ✓¹ ³  | -     | ✓     | ✓¹ ³  | ✓¹ ³  | ✓¹ ³  | -
-Pen              | ✓¹ ³ | ✓¹ ³  | ✓     | ✓¹ ³ | ✓¹ ³  | -     | ✓     | ✓¹ ³  | ✓¹ ³  | ✓¹ ³  | -
+Touchscreen      | ✓¹   | ✓¹    | ✓     | ✓¹   | ✓¹    | -     | ✓     | ✓¹    | ✓¹    | ✓¹    | -
+Pen              | ✓¹   | ✓¹    | ✓     | ✓¹   | ✓¹    | -     | ✓     | ✓¹    | ✓¹    | ✓¹    | -
 WiFi             | ✓    | ✓     | ✓     | ✓    | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓
 Bluetooth        | ✓    | ✓     | ✓     | ✓    | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓
 Speakers         | ✓    | ✓     | ✓     | ✓    | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓
@@ -42,4 +42,3 @@ Cameras          | -    | -     | -     | -    | -     | ✓     | -     | -    
 
 * ¹ Requires linux-surface kernel
 * ² Requires linux 5.4+
-* ³ Requires linux 5.3 or lower

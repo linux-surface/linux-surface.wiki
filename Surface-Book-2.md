@@ -3,7 +3,7 @@
 :---------------:|:-----------------:|:----------------:
 Keyboard         | hid-generic       | hid-generic
 Touchpad         | hid-multitouch    | hid-multitouch
-Tablet Mode      | -                 | surface_sam / surface-dtx-daemon
+Tablet Mode      | -                 | surface_sam
 Touchscreen      | -                 | intel_ipts
 Pen              | -                 | intel_ipts
 WiFi             | mwifiex           | mwifiex

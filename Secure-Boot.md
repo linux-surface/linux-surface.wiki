@@ -18,7 +18,7 @@ To tell `shim` that a kernel is trustworthy, we will, in the following, use sign
 For your convenience, future (as of 2019-09-29) binary kernel releases will be pre-signed with one of our secure boot keys.
 You can find the corresponding public keys here:
 
-- Debian and Arch Linux based distributions: [qzed/linux-surface/keys/MOK.cer][key-qzed]
+- Debian and Arch Linux based distributions: [linux-surface/linux-surface/keys/MOK.cer][key-qzed]
 - Fedora based distributions: [StollD.cer][key-stolld]
 
 If you use/plan to use secure boot, please make sure that you have enrolled this key before attempting to boot the signed kernel.
@@ -87,7 +87,7 @@ Please note that you will need to re-run the `sbsign` command each time you upda
 For further information, you may want to look at the Arch Linux [wiki entry][arch-secureboot] or [this][ubuntu-secureboot] Ubuntu blog entry.
 
 
-[key-qzed]: https://raw.githubusercontent.com/qzed/linux-surface/master/keys/MOK.cer
+[key-qzed]: https://raw.githubusercontent.com/linux-surface/linux-surface/master/keys/MOK.cer
 [key-stolld]: https://raw.githubusercontent.com/StollD/fedora-linux-surface/master/pkg/linux-surface-secureboot/StollD.cer
 [arch-secureboot]: https://wiki.archlinux.org/index.php/Secure_Boot#shim_with_key
 [ubuntu-secureboot]: https://ubuntu.com/blog/how-to-sign-things-for-secure-boot

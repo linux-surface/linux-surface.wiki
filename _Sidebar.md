@@ -4,7 +4,7 @@
   - [[Package Repositories|Package-Repositories]]
   - [[Secure Boot|Secure-Boot]]
   - [[Utilities and Packages|Utilities-and-Packages]]
-- Devices
+- [[Supported Devices and Features|Supported-Devices-and-Features]]
   - [[Surface Laptop 3|Surface-Laptop-3]]
 - [[Links and Associated Projects|Links-and-Associated-Projects]]
 - [[Known Issues|Known-Issues]]

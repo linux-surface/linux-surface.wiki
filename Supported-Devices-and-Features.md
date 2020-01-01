@@ -19,9 +19,6 @@ Not all features are supported equally on all devices. Please check the dedicate
 * `-` - The feature is not supported and won't work
 * `N/A` - The feature is not applicable to the device because it lacks the hardware for it.
 
-[](Make sure to edit the collapsed table at the bottom when editing this table.)
-[](Possibly worth it to split the SL3 into 13"/15" columns - different wifi cards (15" requires a different board.bin); suspend currently is a mess on the 15")
-
 **Hardware**     |**SB**|**SB2**|**SGO**|**SL**|**SL2**|**SL3**|**SP3**|**SP4**|**SP5**|**SP6**|**SP7**
 :---------------:|:----:|:-----:|:-----:|:----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
 Keyboard         | ✓    | ✓     | ✓     | ✓    | ✓¹    | ✓¹    | ✓     | ✓     | ✓     | ✓     | ✓

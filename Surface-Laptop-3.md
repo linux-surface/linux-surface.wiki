@@ -18,6 +18,12 @@ Add `reboot=pci` to your kernel boot parameters.
 
 Blacklist `"PCI Device Intel Corporation Ice Lake-LP USB 3.1 xHCI Host"`, or touchpad / keyboard will stutter and drop input.
 
+### Webcam
+
+Test the webcam via `mpv av://v4l2:/dev/video0 --demuxer-lavf-format=video4linux2 --demuxer-lavf-o-set input_format=mjpeg` (video2 for the Windows Hello infrared camera)
+
+It supports both YUV and MJPEG input formats, but while YUV is the default, only MJPEG is 720p.
+
 ## Intel
 
 Make sure to install `intel-ucode` (or your distro's equivalent) for the latest CPU microcode updates.

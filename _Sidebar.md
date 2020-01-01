@@ -7,6 +7,7 @@
 - [[Supported Devices and Features|Supported-Devices-and-Features]]
   - [[Surface Book 2|Surface-Book-2]]
   - [[Surface Laptop 3|Surface-Laptop-3]]
+  - [[Surface Go|Surface-Go]]
 - [[Links and Associated Projects|Links-and-Associated-Projects]]
 - [[Known Issues|Known-Issues]]
   - [[(mwifiex) wifi power_save|Known-Issues#mwifiex-you-may-need-to-disable-wifi-power_save-manually-if-you-dont-use-networkmanager]]

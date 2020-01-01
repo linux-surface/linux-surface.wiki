@@ -1,70 +1,97 @@
-There are multiple ways in which you can install and set up the linux-surface kernel.
-You can build it from source, install one of the pre-built releases we provide in the [releases][releases] section of this repo (for Arch- and Debian-based distributions), or use one of our [[binary package repositories|Package-Repositories]] (for Debian-, Arch- or Fedora-based distributions) which allows for automatic kernel updates via the package-manager of your distribution.
-To set up the package repository, refer to the [[Package Repositories|Package-Repositories]] page.
 Further installation details will be discussed here.
 
-Note that this repository is focussed on Debian based distributions (e.g. Debian, Ubuntu, Pop!_OS, elementary OS, ...), so if you're using a different distribution, you may want to look at one of the following repositories:
+Note that this guide is focused on Debian based distributions (e.g. Debian, Ubuntu, Pop!_OS, elementary OS, ...), so if you're using a different distribution, you may want to look at one of the following repositories:
 
 - Arch Linux: https://github.com/dmhacker/arch-linux-surface
 - Fedora: https://github.com/StollD/fedora-linux-surface
 - Gentoo: https://www.phuntoo.org/surface
 
-In any case, it is recommended you run the [`setup.sh`][setup.sh] script to install the recommended configuration files as detailed in the next section.
-You may also want to look at the post-installation notes.
+In any case, it is recommended you run the [`setup.sh`][setup.sh] script to install the recommended configuration files as detailed in the next section. You may also want to look at the post-installation notes.
 
+## Prerequisites
 
-## Basic Installation
+You will need:
+
+- A Surface device (of course!)
+- A USB drive to use as the install medium
+- For some devices where the keyboard doesn't work without the patched kernel: A spare keyboard (and mouse/USB hub if necessary) so you can install the distribution.
+
+## Installation
+
+1. **Make a bootable USB**. Follow the your distribution's guide to make an install medium that will be used for installing Linux.
+    - [Ubuntu instructions](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows)
+    - [Arch instructions](https://wiki.archlinux.org/index.php/USB_flash_installation_media)
+    - [Fedora instructions](https://docs.fedoraproject.org/en-US/fedora/f31/install-guide/install/Preparing_for_Installation/#sect-preparing-boot-media)
+2. **Shrink the windows partition**. (This step can be skipped if you don't want to keep a Windows install).
+    - Go to Control Panel -> System and Security -> Administrative Tools -> Computer Management -> Storage -> Disk Management.
+    - Right click on the Windows partition and shrink the volume as much as you'd like (a minimum of 50 GB is recommended).
+3. **[Disable secure boot](https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/disabling-secure-boot)**. (Can be re-configured and re-enabled after installation, as detailed on the [[Secure Boot|Secure-Boot]] page).
+4. **[Boot into UEFI to change the boot order to allow booting from USB](https://support.microsoft.com/en-us/help/4023511/surface-boot-surface-from-a-usb-device)**
+5. **Install your distribution via a bootable USB.**
+   - Protip: You can use the `copytoram=y` boot param which will copy the resouces to RAM, allowing you to disconnect the USB and plug in an external keyboard.
+    - gen7: If you are having issues with the boot process hanging, temporarily add `modprobe.blacklist=intel_lpss_pci` to the boot params (Press `e` on the bootloader screen). The custom kernel includes a patch for this issue.
+
+## Surface Kernel Installation
+
+After the previous step, you now have a bootable Linux distribution on your device, but on newer devices, a lot of features might not be working at this point. In this step you'll install the patched kernel with Surface drivers (and firmware & config files which paper over some of the device-specific quirks). We're working towards upstreaming as much of the changes as possible. 
+
+There are multiple ways in which you can install and set up the linux-surface kernel:
+- [You can build it from source.](#compiling-the-kernel-from-source)
+- Install one of the pre-built releases we provide in the [releases][releases] section of this repo (for Arch- and Debian-based distributions)
+- Use one of our [[binary package repositories|Package-Repositories]] (for Debian-, Arch- or Fedora-based distributions) which allows for automatic kernel updates via the package-manager of your distribution.
 
 The following instructions are aimed at Debian based distributions (e.g. Debian, Ubuntu, Pop!_OS, elementary OS, ...).
 In general, this should however also work on most of the other distributions if you say `no` whenever prompted to install a binary package (i.e. `libwacom-surface` and the kernel packages) and install them yourself (e.g. via one of the [[package repositories|Package-Repositories]]).
 See [[Utilities and Packages|Utilities-and-Packages]] for more details on the utilities.
 
-Note that to boot the linux-surface kernel you either have to set up secure-boot up or disable it completely (if you did not have to do this already for installing your desired Linux distribution).
-It is recommended that you set up secure-boot as detailed on the [[Secure Boot|Secure-Boot]] page.
-
 The actual installation steps are as follows:
 
-1. Before you can actually start, you will need to install some required packages.
+1. Before you can start, you will need to install some required packages.
    On Debian based distributions, you can do this by simply running
    ```
    sudo apt install git curl wget sed
    ```
 
-2. Clone this repository.
+2. **Clone the repository.**
    To save some time, you can use the `--depth 1` flag.
    ```
    git clone --depth 1 https://github.com/linux-surface/linux-surface.git
    ```
    If you want to update this git repository later on, e.g. for re-running the `setup.sh` script, you can simply run `git pull` inside the repository.
 
-3. Next, change into the `linux-surface` directory (`cd linux-surface`) and run the setup script via
+3. Next, change into the `linux-surface` directory (`cd linux-surface`) and **run the setup script** via
    ```
    sudo ./setup.sh
    ```
    Follow the instructions and make your choices.
-   If you have/intend to set up the kernel and libwacom package via one of the package repositories, say `no` to installing them.
+   If you intend to set up the kernel and libwacom package via one of the package repositories, say `no` to installing them.
    Alternatively, you can also install them manually via (for Debian)
    ```
    sudo dpkg -i linux-headers-[VERSION].deb linux-image-[VERSION].deb linux-libc-dev-[VERSION].deb
    ```
    after downloading these files from the [releases][releases] section of this repo.
 
-4. Finally, you will need to re-boot your system and boot into the linux-surface kernel.
-   Please make sure that you actually boot in the right kernel via `uname -a` before opening any issues.
-   This should give you a version string containing `surface`.
-   If not, you may need to configure your bootloader.
-   For this, please refer to the instructions provided by your bootloader and/or distribution.
+4. **Update your bootloader to point to the new kernel.**
+   By default, the kernel is installed alongside the mainline one provided by your distribution. This way you have a backup kernel you can use if something goes wrong.
+   Please refer to the instructions provided by your bootloader and/or distribution on how to re-configure the bootloader to boot from a custom kernel.
+
+5. Finally, reboot your system and boot into the linux-surface kernel.
+   **Please make sure that you actually booted into the right kernel by checking `uname -a` before opening any issues.** This should give you a version string containing `surface`. If not, your bootloader was not properly configured and you're still running the normal kernel.
 
 
 ## Post-Installation
+
+Congratulations! You now have a Surface device running Linux.
 
 After you've completed the installation process described above, there are a few things you may want to consider:
 
 - If you have not done so already, you should install the proprietary firmware package of your distribution.
   This is usually called `linux-firmware` and is required for some of the functionality provided by this kernel (e.g. the touchscreen).
-- You should set up secure-boot. See the [[Secure Boot|Secure-Boot]] page for details.
+- Each device comes with it's own set of quirks that need some tweaking. Visit the [[Hardware|Supported-Devices-and-Features]] page, and look at your device's
+  wiki page to find more instructions.
+- You should set up and re-enable secure-boot. See the [[Secure Boot|Secure-Boot]] page for details.
 - You may want to look at the additional [[Utilities and Packages|Utilities-and-Packages]].
-  Specifically you may want to install `libwacom-surface` for better stylus and touch support e.g. in Gnome, and if you're using a Surface Book 2 you may also want to look at the Surface DTX daemon, allowing you to better control the clipboard detachment system, and the `surface` command line utility via which you can control its discrete GPU.
+  Specifically, you may want to install `libwacom-surface` for better stylus and touch support e.g. in Gnome, and if you're using a Surface Book 2 you may also want to look at the Surface DTX daemon, allowing you to better control the clipboard detachment system, and the `surface` command line utility via which you can control its discrete GPU.
 
 
 ## Compiling the Kernel from Source

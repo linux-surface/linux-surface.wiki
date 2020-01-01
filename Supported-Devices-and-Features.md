@@ -42,3 +42,32 @@ Cameras          | -    | -     | -     | -    | -     | ✓     | -     | -    
 
 * ¹ Requires linux-surface kernel
 * ² Requires linux 5.4+
+
+<details>
+<summary>Click to expand a table that uses colored emojis (may be better or worse depending on your emoji font)</summary>
+
+* `✔️` - The feature is supported
+* `?` - It is unknown whether the feature is supported. You are free to update it if you know
+* `❌` - The feature is not supported and won't work
+* `N/A` - The feature is not applicable to the device because it lacks the hardware for it.
+
+**Hardware**     |**SB**|**SB2**|**SGO**|**SL**|**SL2**|**SL3**|**SP3**|**SP4**|**SP5**|**SP6**|**SP7**
+:---------------:|:----:|:-----:|:-----:|:----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+Keyboard         | ✔️    | ✔️     | ✔️     | ✔️    | ✔️¹    | ✔️¹    | ✔️     | ✔️     | ✔️     | ✔️     | ✔️
+Touchpad         | ✔️    | ✔️     | ✔️     | ✔️    | ✔️¹    | ✔️¹    | ✔️     | ✔️     | ✔️     | ✔️     | ✔️
+Tablet Mode      | ✔️    | ✔️     | ✔️     | N/A  | N/A   | N/A   | ✔️     | ✔️     | ✔️     | ✔️     | ✔️
+Touchscreen      | ✔️¹   | ✔️¹    | ✔️     | ✔️¹   | ✔️¹    | ❌     | ✔️     | ✔️¹    | ✔️¹    | ✔️¹    | ❌
+Pen              | ✔️¹   | ✔️¹    | ✔️     | ✔️¹   | ✔️¹    | ❌     | ✔️     | ✔️¹    | ✔️¹    | ✔️¹    | ❌
+WiFi             | ✔️    | ✔️     | ✔️     | ✔️    | ✔️     | ✔️     | ✔️     | ✔️     | ✔️     | ✔️     | ✔️
+Bluetooth        | ✔️    | ✔️     | ✔️     | ✔️    | ✔️     | ✔️     | ✔️     | ✔️     | ✔️     | ✔️     | ✔️
+Speakers         | ✔️    | ✔️     | ✔️     | ✔️    | ✔️     | ✔️     | ✔️     | ✔️     | ✔️     | ✔️     | ✔️
+Buttons          | ✔️    | ✔️     | ✔️     | ✔️    | ✔️     | ✔️²    | ✔️     | ✔️     | ✔️     | ✔️     | ✔️²
+SD Card Reader   | ✔️    | ✔️     | ✔️     | N/A  | N/A   | N/A   | ✔️     | ✔️     | ✔️     | ✔️     | ✔️
+Suspend          | ✔️    | ✔️     | ✔️     | ✔️    | ✔️     | ✔️     | ✔️     | ✔️     | ✔️     | ✔️     | ✔️
+Hibernate        | ✔️    | ✔️     | ✔️     | ✔️    | ✔️     | ✔️     | ✔️     | ✔️     | ✔️     | ✔️     | ✔️
+S0ix             | ?    | ✔️¹    | ?     | ✔️    | ✔️     | ?     | ?     | ?     | ✔️     | ✔️     | ?
+Sensors          | ✔️    | ✔️     | ✔️     | ✔️    | ✔️     | ✔️     | ✔️     | ✔️     | ✔️     | ✔️     | ✔️
+Battery Status   | ✔️¹   | ✔️¹    | ✔️¹    | ✔️¹   | ✔️¹    | ✔️¹    | ✔️     | ✔️¹    | ✔️¹    | ✔️¹    | ✔️¹
+Performance Modes| ?    | ✔️¹    | ✔️¹    | ✔️¹   | ✔️¹    | ?     | ✔️¹    | ✔️¹    | ✔️¹    | ✔️¹    | ✔️¹
+Dedicated GPU    | ❌    | ✔️¹    | N/A   | N/A  | N/A   | N/A   | N/A   | N/A   | N/A   | N/A   | N/A
+Cameras          | ❌    | ❌     | ❌     | ❌    | ❌     | ✔️     | ❌     | ❌     | ❌     | ❌     | ❌

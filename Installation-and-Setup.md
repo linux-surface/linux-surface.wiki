@@ -61,7 +61,7 @@ The actual installation steps are as follows:
 
 3. Next, change into the `linux-surface` directory (`cd linux-surface`) and **run the setup script** via
    ```
-   sudo ./setup.sh
+   ./setup.sh
    ```
    Follow the instructions and make your choices.
    If you intend to set up the kernel and libwacom package via one of the package repositories, say `no` to installing them.

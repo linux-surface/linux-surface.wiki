@@ -88,7 +88,7 @@ After you've completed the installation process described above, there are a few
 - You should install the proprietary firmware package of your distribution.
   This is usually called `linux-firmware` and is **required** for some of the functionality provided by this kernel (e.g. the touchscreen).
 - You should install CPU microcode firmware for the latest CPU updates.
-  - Debian/Ubuntu: `intel-microcode` or `amd-microcode`
+  - Debian/Ubuntu: `intel-microcode` or `amd64-microcode`
   - Arch: `intel-ucode` or `amd-ucode`
 - Each device comes with it's own set of quirks that need some tweaking. Visit the [[Hardware|Supported-Devices-and-Features]] page, and look at your device's wiki page to find more instructions.
 - You should set up and re-enable secure-boot. See the [[Secure Boot|Secure-Boot]] page for details.

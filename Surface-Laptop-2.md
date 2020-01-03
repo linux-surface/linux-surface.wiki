@@ -1,4 +1,4 @@
-Using the Built-In Keyboard with Disk Encryption
+### Using the Built-In Keyboard with Disk Encryption
 
 You need to ensure that the following modules are included in the initramfs/initrd (e.g. by editing mkinitcpio.conf):
 

@@ -1,4 +1,4 @@
-Further installation details will be discussed here.
+This guide will take you through the process of installing Linux on a fresh Surface device, installing a patched kernel that will enable more functionality, then addressing device-specific quirks and issues.
 
 Note that this guide is focused on Debian based distributions (e.g. Debian, Ubuntu, Pop!_OS, elementary OS, ...), so if you're using a different distribution, you may want to look at one of the following repositories:
 
@@ -6,7 +6,7 @@ Note that this guide is focused on Debian based distributions (e.g. Debian, Ubun
 - Fedora: https://github.com/StollD/fedora-linux-surface
 - Gentoo: https://www.phuntoo.org/surface
 
-In any case, it is recommended you run the [`setup.sh`][setup.sh] script to install the recommended configuration files as detailed in the next section. You may also want to look at the post-installation notes.
+In any case, it is recommended you run the [`setup.sh`][setup.sh] script to install the recommended configuration files as detailed in the next section. You should also look at the [post-installation notes](#Post-Installation).
 
 ## Prerequisites
 
@@ -85,10 +85,12 @@ Congratulations! You now have a Surface device running Linux.
 
 After you've completed the installation process described above, there are a few things you may want to consider:
 
-- If you have not done so already, you should install the proprietary firmware package of your distribution.
-  This is usually called `linux-firmware` and is required for some of the functionality provided by this kernel (e.g. the touchscreen).
-- Each device comes with it's own set of quirks that need some tweaking. Visit the [[Hardware|Supported-Devices-and-Features]] page, and look at your device's
-  wiki page to find more instructions.
+- You should install the proprietary firmware package of your distribution.
+  This is usually called `linux-firmware` and is **required** for some of the functionality provided by this kernel (e.g. the touchscreen).
+- You should install CPU microcode firmware for the latest CPU updates.
+  - Debian/Ubuntu: `intel-microcode` or `amd-microcode`
+  - Arch: `intel-ucode` or `amd-ucode`
+- Each device comes with it's own set of quirks that need some tweaking. Visit the [[Hardware|Supported-Devices-and-Features]] page, and look at your device's wiki page to find more instructions.
 - You should set up and re-enable secure-boot. See the [[Secure Boot|Secure-Boot]] page for details.
 - You may want to look at the additional [[Utilities and Packages|Utilities-and-Packages]].
   Specifically, you may want to install `libwacom-surface` for better stylus and touch support e.g. in Gnome, and if you're using a Surface Book 2 you may also want to look at the Surface DTX daemon, allowing you to better control the clipboard detachment system, and the `surface` command line utility via which you can control its discrete GPU.

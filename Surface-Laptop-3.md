@@ -26,8 +26,6 @@ It supports both YUV and MJPEG input formats, but while YUV is the default, only
 
 ## Intel
 
-Make sure to install `intel-ucode` (or your distro's equivalent) for the latest CPU microcode updates.
-
 ### iwlwifi: Direct firmware load for iwlwifi-QuQnj-b0-hr-b0-50.ucode failed with error -2
 
 (Arch: this patch is already applied to linux-firmware. Other: currently queued for upstream in iwlwifi/linux-firmware)
@@ -35,8 +33,6 @@ Make sure to install `intel-ucode` (or your distro's equivalent) for the latest 
 [Follow these steps](https://gitlab.com/emrose/xps13-7390_debian/issues/5#note_240886447) to add the missing firmware.
 
 ## AMD
-
-Make sure to install `amd-ucode` (or your distro's equivalent) for the latest CPU microcode updates.
 
 ### WiFi firmware
 

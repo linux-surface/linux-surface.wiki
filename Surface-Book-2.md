@@ -6,7 +6,7 @@ Touchpad         | hid-multitouch    | hid-multitouch
 Tablet Mode      | -                 | surface_sam
 Touchscreen      | -                 | intel_ipts
 Pen              | -                 | intel_ipts
-WiFi             | mwifiex           | mwifiex
+WiFi             | mwifiex           | mwifiex ³
 Bluetooth        | btusb             | btusb
 Speakers         | snd_hda_intel     | snd_hda_intel
 Buttons          | soc_button_array¹ | soc_button_array
@@ -24,6 +24,7 @@ Cameras          | -                 | -
 * ² Technically, suspend works fine, but it is impossible to wake up
     the computer after it suspended, as the buttons don't work
     (before linux 5.4)
+* ³ Wifi is known to be unreliable when bluetooth is enabled. A workaround is to disable bluetooth in the BIOS.
 
 ### FAQ
 * Q: How to speed up detaching the keyboard after pressing the button?

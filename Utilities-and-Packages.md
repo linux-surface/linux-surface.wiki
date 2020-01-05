@@ -32,8 +32,16 @@ The main daemon can be configured via the [`/etc/surface-dtx/surface-dtx-daemon.
 Please have a look at this file and the [default script](https://github.com/linux-surface/surface-dtx-daemon/blob/master/etc/dtx/detach.sh) run when detachment has been requested for more information on how to configure it.
 The per-user daemon takes care of notifications, i.e. it notifies you when the latch has been unlocked and the clipboard can be detached, or when the attachment process has completed and the device can be fully used again.
 
+## Surface Fix Eraser
+
+[Fixes HID events for the stylus on Microsoft Surface devices.](surface-fix-eraser)
+
+> On Microsoft Surface devices, the touchscreen generates HID events directly in hardware, which are relayed to the linux HID subsystem via. the IPTS driver. These hardware events contain a bugged / nonstandard proximity report for the eraser of the Surface Pen: When you move the eraser into proximity, IPTS will first report that the pen was moved into proximity, and then report that the eraser moved in. This means that as far as the kernel is concerned, both devices will be active at the same time, as if you would be holding two seperate pens onto the screen.
+> 
+> This behaviour is nonstandard, and as of the latest update to libinput actually unsupported. The eraser events will simply be discarded as long as the pen is still active - which, in the case of IPTS, is always.
 
 [surface-control]: https://github.com/linux-surface/surface-control
 [surface-acpi-perfmode]: https://github.com/linux-surface/surface-aggregator-module#setting-the-performance-mode
 [surface-dgpu]: https://github.com/linux-surface/surface-aggregator-module#controlling-the-dgpu-power-state
 [surface-dtx-daemon]: https://github.com/linux-surface/surface-dtx-daemon
+[surface-fix-eraser]: https://github.com/linux-surface/surface-fix-eraser

@@ -6,7 +6,7 @@ As of 2019-09-29, new binary kernel releases (for Debian and Arch Linux) will be
 The idea of secure boot is to only allow trusted software to boot on your PC, and thus lock out potential viruses and rootkits that would otherwise be undetectable by our operating system.
 As custom kernels, such as this one, can be built and distributed by anyone, they are considered not trustworthy by your bootloader, and thus, if you have secure boot enabled, won't be allowed to boot.
 Luckily there are methods to establish that trust with your bootloader, however, this also means that you have to go through some extra hoops.
-In the following, we will focus on `shim`, the default way to acheive this on Ubuntu, Debian, and Fedora.
+In the following, we will focus on `shim`, the default way to achieve this on Ubuntu, Debian, and Fedora.
 Please refer to the instructions provided by your distribution on how to set this up.
 Note that in some cases, this might already be set up for you.
 `shim` is a chainloader (usually) signed by Microsoft, meaning it is inherently trusted by your bootloader and can be used to load other EFI binaries (i.e. kernels) which it deems trustworthy.

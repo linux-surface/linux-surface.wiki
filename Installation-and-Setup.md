@@ -64,7 +64,7 @@ The actual installation steps are as follows:
    ./setup.sh
    ```
    Follow the instructions and make your choices.
-   If you intend to set up the kernel and libwacom package via one of the package repositories, say `no` to installing them.
+   If you intend to set up the kernel and libwacom package via one of the [[package repositories|Package-Repositories]], say `no` to installing them.
    Alternatively, you can also install them manually via (for Debian)
    ```
    sudo dpkg -i linux-headers-[VERSION].deb linux-image-[VERSION].deb linux-libc-dev-[VERSION].deb

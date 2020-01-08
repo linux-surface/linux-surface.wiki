@@ -40,16 +40,12 @@ There are multiple ways in which you can install and set up the linux-surface ke
 - Install one of the pre-built releases we provide in the [releases][releases] section of this repo (for Arch- and Debian-based distributions)
 - Use one of our [[binary package repositories|Package-Repositories]] (for Debian-, Arch- or Fedora-based distributions) which allows for automatic kernel updates via the package-manager of your distribution.
 
-The following instructions are aimed at Debian based distributions (e.g. Debian, Ubuntu, Pop!_OS, elementary OS, ...).
-In general, this should however also work on most of the other distributions if you say `no` whenever prompted to install a binary package (i.e. `libwacom-surface` and the kernel packages) and install them yourself (e.g. via one of the [[package repositories|Package-Repositories]]).
-See [[Utilities and Packages|Utilities-and-Packages]] for more details on the utilities.
-
 The actual installation steps are as follows:
 
 1. Before you can start, you will need to install some required packages.
    On Debian based distributions, you can do this by simply running
    ```
-   sudo apt install git curl wget sed
+   sudo apt install git
    ```
 
 2. **Clone the repository.**
@@ -64,18 +60,29 @@ The actual installation steps are as follows:
    ./setup.sh
    ```
    Follow the instructions and make your choices.
-   If you intend to set up the kernel and libwacom package via one of the [[package repositories|Package-Repositories]], say `no` to installing them.
-   Alternatively, you can also install them manually via (for Debian)
+
+4. **Download and install the required packages.**
+
+   You can use one of the [[package repositories|Package-Repositories]] to install the kernel and libwacom package.
+
+   Alternatively, you can also install them manually after
+   downloading these files from the [releases][releases] section of this repo.
+
+   For Debian:
    ```
    sudo dpkg -i linux-headers-[VERSION].deb linux-image-[VERSION].deb linux-libc-dev-[VERSION].deb
    ```
-   after downloading these files from the [releases][releases] section of this repo.
 
-4. **Update your bootloader to point to the new kernel.**
+   For Arch:
+   ```
+   sudo pacman -U linux-surface-headers-[VERSION]-x86_64.pkg.tar.xz linux-surface-[VERSION]-x86_64.pkg.tar.xz
+   ```
+
+5. **Update your bootloader to point to the new kernel.**
    By default, the kernel is installed alongside the mainline one provided by your distribution. This way you have a backup kernel you can use if something goes wrong.
    Please refer to the instructions provided by your bootloader and/or distribution on how to re-configure the bootloader to boot from a custom kernel.
 
-5. Finally, reboot your system and boot into the linux-surface kernel.
+6. Finally, reboot your system and boot into the linux-surface kernel.
    **Please make sure that you actually booted into the right kernel by checking `uname -a` before opening any issues.** This should give you a version string containing `surface`. If not, your bootloader was not properly configured and you're still running the normal kernel.
 
 

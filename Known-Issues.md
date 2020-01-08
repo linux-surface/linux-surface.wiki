@@ -19,6 +19,6 @@ ACTION=="add", SUBSYSTEM=="net", KERNEL=="mlan*", RUN+="/usr/bin/iw dev $name se
 
 (Assuming that marvell wifi device name is `mlan0` and iw executable is located under `/usr/bin/`)
 
-# Eraser doesn't work
+## Eraser doesn't work
 
 Update to libinput 1.15.0 which [includes the fix](https://gitlab.freedesktop.org/libinput/libinput/commit/d20bbfa5cb56e8bc47da4a7a9ff8fe548514d2ac). You may have to manually build the package if it's not available yet for your distribution.

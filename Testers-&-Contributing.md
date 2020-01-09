@@ -1,0 +1,33 @@
+We can only test the code on devices we own. Every once a while, we're looking for users on specific devices or distributions to verify specific fixes, config files or patches. If you're willing to help out and test potential changes, please add yourself to this list so we can potentially ping you in an open issue.
+
+
+| GitHub Username                          | Device                   | Distribution | Desktop        |
+| ---------------------------------------- | ------------------------ | ------------ | -------------- |
+| [archseer](https://github.com/archseer)  | Surface Laptop 3 (Intel) | Arch Linux   | sway (Wayland) |
+
+### Contributing acpidumps
+
+You can also help out by submitting an acpidump [for devices we're still missing here](https://github.com/linux-surface/acpidumps).
+
+We're currently still missing:
+
+- Surface 1
+- Surface 2
+- Surface Pro 1
+- Surface Pro 2
+- Surface Pro 3
+- Surface Pro 2017
+- Surface Laptop 1
+- Surface Laptop 2
+- Surface Laptop 3 (AMD)
+- Surface Go
+- Surface Studio
+
+
+[Open an issue](https://github.com/linux-surface/acpidumps/issues/new) with your device model and attach an `acpidump.out` file:
+
+```
+acpidump > acpidump.out
+```
+
+You might have to install the `acpica` or `acpica-tools` package first.

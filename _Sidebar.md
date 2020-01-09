@@ -11,6 +11,6 @@
   - [[Surface Go|Surface-Go]]
   - [[Surface Pro 4|Surface-Pro-4]]
 - [[Links and Associated Projects|Links-and-Associated-Projects]]
-- [[Testers & Contributing|Testers-&-Contributing]]
+- [[Testers and Contributing|Testers-and-Contributing]]
 - [[Known Issues|Known-Issues]]
   - [[(mwifiex) wifi power_save|Known-Issues#mwifiex-you-may-need-to-disable-wifi-power_save-manually-if-you-dont-use-networkmanager]]

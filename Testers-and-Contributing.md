@@ -4,6 +4,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | GitHub Username                          | Device                   | Distribution | Desktop        |
 | ---------------------------------------- | ------------------------ | ------------ | -------------- |
 | [archseer](https://github.com/archseer)  | Surface Laptop 3 (Intel) | Arch Linux   | sway (Wayland) |
+| [Fred-Barclay](https://github.com/Fred-Barclay) | Surface Pro 2017  | Ubuntu 19.10 | Gnome 3        |
 
 ### Contributing acpidumps
 

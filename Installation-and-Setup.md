@@ -102,6 +102,13 @@ After you've completed the installation process described above, there are a few
 - You may want to look at the additional [[Utilities and Packages|Utilities-and-Packages]].
   Specifically, you may want to install `libwacom-surface` for better stylus and touch support e.g. in Gnome, and if you're using a Surface Book 2 you may also want to look at the Surface DTX daemon, allowing you to better control the clipboard detachment system, and the `surface` command line utility via which you can control its discrete GPU.
 
+### Touch controls
+If you want to use touchscreen gestures (touch scroll, pinch zoom etc), you'll need to know a few things:
+- At the time of writing, the latest kernel (5.4) breaks touchscreen support. You'll need to install a 5.3 series kernel if you want to use your touchscreen. You can use `dpkg` to remove the 5.4 kernel package on Debian-based systems, and manually download and install the [5.3 kernel release](https://github.com/linux-surface/linux-surface/releases/tag/v5.3.18-1) packages.
+- You should make sure that you are running a Wayland desktop session, instead of an X11 / Xorg session. Wayland has native support for touch inputs, while Xorg essentially emulates a mouse pointer when you touch the screen. You can select the session type at your system's login screen.
+- Currently, there is no such thing as system-wide support for touch gestures - it's up to the authors of individual applications to support touch controls. As such, you'll need to set up touch gestures on a per-application basis. By default, the system will behave as if you've clicked at the point of a single touch, or mouse-button dragged when you single-finger drag.
+  - **Firefox** is configured with the environment variable `MOZ_USE_XINPUT2=1`. You can enable it by copying that assignment into `/etc/environment` and restarting.
+  - **Visual Studio Code** uses the command-line switch `--touch-events`. One way to enable this is by editing `/usr/share/applications/code.desktop` and adding the switch to the `Exec` lines. This might also work for other Electron-based applications.
 
 ## Compiling the Kernel from Source
 

@@ -19,7 +19,7 @@ We're currently still missing:
 - Surface Pro 1
 - Surface Pro 2
 - Surface Pro 3
-- Surface Pro 2017
+- Surface Pro 6
 - Surface Laptop 1
 - Surface Laptop 2
 - Surface Laptop 3 (AMD)

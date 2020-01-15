@@ -5,6 +5,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | ---------------------------------------- | ------------------------ | ------------ | -------------- |
 | [archseer](https://github.com/archseer)  | Surface Laptop 3 (Intel) | Arch Linux   | sway (Wayland) |
 | [Fred-Barclay](https://github.com/Fred-Barclay) | Surface Pro 2017  | Ubuntu 19.10 | Gnome 3        |
+| [fxgsell](https://github.com/fxgsell) | Surface Laptop 3 (AMD)  | Ubuntu 20.04 | Gnome 3        |
 
 ### Contributing acpidumps
 

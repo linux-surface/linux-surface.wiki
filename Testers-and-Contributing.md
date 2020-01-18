@@ -7,6 +7,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [danielzgtg](https://github.com/danielzgtg)  | Surface Pro 7 | Ubuntu 19.10   | KDE Plasma 5 |
 | [Fred-Barclay](https://github.com/Fred-Barclay) | Surface Pro 2017  | Ubuntu 19.10 | Gnome 3        |
 | [fxgsell](https://github.com/fxgsell) | Surface Laptop 3 (AMD)  | Ubuntu 20.04 | Gnome 3        |
+| [lecram1989](https://github.com/lecram1989) | Surface Laptop 2 (Intel) | Manjaro | KDE Plasma 5 |
 
 ### Contributing acpidumps
 

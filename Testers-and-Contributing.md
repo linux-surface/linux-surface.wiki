@@ -20,11 +20,7 @@ We're currently still missing:
 - Surface 2
 - Surface Pro 1
 - Surface Pro 2
-- Surface Pro 3
-- Surface Pro 6
 - Surface Laptop 1
-- Surface Laptop 2
-- Surface Go
 - Surface Studio
 
 

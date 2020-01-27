@@ -28,7 +28,7 @@ You will need:
 3. **[Disable secure boot](https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/disabling-secure-boot)**. (Can be re-configured and re-enabled after installation, as detailed on the [[Secure Boot|Secure-Boot]] page).
 4. **[Boot into UEFI to change the boot order to allow booting from USB](https://support.microsoft.com/en-us/help/4023511/surface-boot-surface-from-a-usb-device)**
 5. **Install your distribution via a bootable USB.**
-   - Protip: You can use the `toram` boot param which will copy the resouces to RAM, allowing you to disconnect the USB and plug in an external keyboard.
+   - Protip: You can use the `toram` boot param on Ubuntu (or `copytoram=y` on Arch) which will copy the resouces to RAM, allowing you to disconnect the USB and plug in an external keyboard.
     - gen7: If you are having issues with the boot process hanging, temporarily add `modprobe.blacklist=intel_lpss_pci` to the boot params (Press `e` on the bootloader screen). The custom kernel includes a patch for this issue.
 
 ## Surface Kernel Installation

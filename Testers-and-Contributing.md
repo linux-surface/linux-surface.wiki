@@ -9,7 +9,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [fxgsell](https://github.com/fxgsell) | Surface Laptop 3 (AMD)  | Ubuntu 20.04 | Gnome 3        |
 | [lecram1989](https://github.com/lecram1989) | Surface Laptop 2 (Intel) | Manjaro | KDE Plasma 5 |
 | [benajminfaul2](https://github.com/benjaminfaul2) | Surface Pro 3 | Xubuntu 19.10 | Xfce 4.14 |
-
+| [RussH](https://github.com/russh) | Surface Pro 3 | KDE Neon 19.10 | KDE Plasma 5 |
 ### Contributing acpidumps
 
 You can also help out by submitting an acpidump [for devices we're still missing here](https://github.com/linux-surface/acpidumps).

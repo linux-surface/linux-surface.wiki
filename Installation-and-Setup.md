@@ -108,3 +108,6 @@ If you want to use touchscreen gestures (touch scroll, pinch zoom etc), you'll n
 - Currently, there is no such thing as system-wide support for touch gestures - it's up to the authors of individual applications to support touch controls. As such, you'll need to set up touch gestures on a per-application basis. By default, the system will behave as if you've clicked at the point of a single touch, or mouse-button dragged when you single-finger drag.
   - **Firefox** is configured with the environment variable `MOZ_USE_XINPUT2=1`. You can enable it by copying that assignment into `/etc/environment` and restarting.
   - **Visual Studio Code** uses the command-line switch `--touch-events`. One way to enable this is by editing `/usr/share/applications/code.desktop` and adding the switch to the `Exec` lines. This might also work for other Electron-based applications.
+
+[releases]: https://github.com/linux-surface/linux-surface/releases
+[setup.sh]: https://github.com/linux-surface/linux-surface/blob/master/setup.sh

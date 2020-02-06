@@ -1,12 +1,11 @@
 This guide will take you through the process of installing Linux on a fresh Surface device, installing a patched kernel that will enable more functionality, then addressing device-specific quirks and issues.
 
-Note that this guide is focused on Debian based distributions (e.g. Debian, Ubuntu, Pop!_OS, elementary OS, ...), so if you're using a different distribution, you may want to look at one of the following repositories:
+For some distributions, specialized instructions exist. You may want to look at one of the following repositories:
 
-- Arch Linux: https://github.com/dmhacker/arch-linux-surface
-- Fedora: https://github.com/StollD/fedora-linux-surface
 - Gentoo: https://www.phuntoo.org/surface
+- NixOS: https://github.com/hpfr/dotfiles/tree/master/.config/nixos
 
-In any case, it is recommended you run the [`setup.sh`][setup.sh] script to install the recommended configuration files as detailed in the next section. You should also look at the [post-installation notes](#Post-Installation).
+In any case, it is recommended you run the [`setup.sh`][setup.sh] script to install the recommended configuration files as detailed in the next section. You should also read the [post-installation notes](#Post-Installation).
 
 ## Prerequisites
 
@@ -28,15 +27,15 @@ You will need:
 3. **[Disable secure boot](https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/disabling-secure-boot)**. (Can be re-configured and re-enabled after installation, as detailed on the [[Secure Boot|Secure-Boot]] page).
 4. **[Boot into UEFI to change the boot order to allow booting from USB](https://support.microsoft.com/en-us/help/4023511/surface-boot-surface-from-a-usb-device)**
 5. **Install your distribution via a bootable USB.**
-   - Protip: You can use the `toram` boot param on Ubuntu (or `copytoram=y` on Arch) which will copy the resouces to RAM, allowing you to disconnect the USB and plug in an external keyboard.
-    - gen7: If you are having issues with the boot process hanging, temporarily add `modprobe.blacklist=intel_lpss_pci` to the boot params (Press `e` on the bootloader screen). The custom kernel includes a patch for this issue.
+   - You can use the `toram` boot param on Ubuntu (or `copytoram=y` on Arch) which will copy the resouces to RAM, allowing you to disconnect the USB and plug in an external keyboard.
+    - gen7: If you are having issues with the boot process hanging (and your linux is older than 5.5), **temporarily** add `modprobe.blacklist=intel_lpss_pci` to the boot params (Press `e` on the bootloader screen) for the duration of the install. The custom kernel includes a patch for this issue, and **[forgetting to remove the parameter afterwards will break things](https://github.com/linux-surface/linux-surface/issues/53#issuecomment-581180000)**.
 
 ## Surface Kernel Installation
 
 After the previous step, you now have a bootable Linux distribution on your device, but on newer devices, a lot of features might not be working at this point. In this step you'll install the patched kernel with Surface drivers (and firmware & config files which paper over some of the device-specific quirks). We're working towards upstreaming as much of the changes as possible. 
 
 There are multiple ways in which you can install and set up the linux-surface kernel:
-- [You can build it from source.](#compiling-the-kernel-from-source)
+- [[You can build it from source.|Compiling-the-Kernel-from-Source]]
 - Install one of the pre-built releases we provide in the [releases][releases] section of this repo (for Arch- and Debian-based distributions)
 - Use one of our [[binary package repositories|Package-Repositories]] (for Debian-, Arch- or Fedora-based distributions) which allows for automatic kernel updates via the package-manager of your distribution.
 
@@ -109,79 +108,3 @@ If you want to use touchscreen gestures (touch scroll, pinch zoom etc), you'll n
 - Currently, there is no such thing as system-wide support for touch gestures - it's up to the authors of individual applications to support touch controls. As such, you'll need to set up touch gestures on a per-application basis. By default, the system will behave as if you've clicked at the point of a single touch, or mouse-button dragged when you single-finger drag.
   - **Firefox** is configured with the environment variable `MOZ_USE_XINPUT2=1`. You can enable it by copying that assignment into `/etc/environment` and restarting.
   - **Visual Studio Code** uses the command-line switch `--touch-events`. One way to enable this is by editing `/usr/share/applications/code.desktop` and adding the switch to the `Exec` lines. This might also work for other Electron-based applications.
-
-## Compiling the Kernel from Source
-
-The following provides a short overview of how you can compile the linux-surface kernel for yourself.
-Compiling the kernel is necessary if you want to make changes to the kernel itself, e.g. remove patches that you don't need, include new patches, or test other changes.
-In general, we recommend you use one of the prebuilt packages if they are available for your distribution.
-
-While preparing the sources and building the kernel itself works similarly on every distribution, the packaging steps are different.
-As always, you should look at the documentation/wiki of your distribution for more information.
-It is recommended that you obtain the kernel sources from https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git.
-Example kernel configurations for Debian and Arch Linux can be found at https://github.com/linux-surface/kernel-configs.
-
-
-### For Debian-Based Systems (Debian, Ubuntu, Pop!_OS, elementary OS, ...)
-
-1. Install the required build-dependencies:
-   ```
-   sudo apt install build-essential binutils-dev libncurses5-dev libssl-dev ccache bison flex libelf-dev
-   ```
-
-2. Clone the kernel repository:
-   ```
-   git clone git://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git
-   ```
-   and change into its directory via `cd linux`.
-
-   If you already have the sources checked out from a previous build and want to re-compile the kernel for an updated version, you can run `git fetch` inside the repository to update it and then follow the steps below.
-
-3. Check out your desired version, e.g. via
-   ```
-   git checkout v5.3.14
-   ```
-   You usually want the latest version supported by the patches, so change this accordingly.
-   It is recommended that you then create a new branch, e.g. via
-   ```
-   git switch -c v5.3.14-surface
-   ```
-
-4. Assuming you have cloned this repo to `~/linux-surface`, apply the patches via
-   ```
-   for i in ~/linux-surface/patches/[VERSION]/*.patch; do patch -p1 < $i; done
-   ```
-
-5. Configure your kernel.
-   For Debian, you can use one of the configurations provided in https://github.com/linux-surface/kernel-configs.
-   Check out the different branches for different kernel versions.
-   For Debian based systems, you should choose the `debian-[version].config`
-   If you choose one of the configurations from the repo, copy it to `.config`, e.g. via
-   ```
-   cp ~/linux-surface-kernel-configs/debian-5.3-x86_64.config .config
-   ```
-   If you did not choose a config from that repo, you should run one of the config targets in the makefile, e.g. via `make menuconfig`.
-
-   By completing this step, you have set up the kernel sources and the configuration.
-   The steps until here should be fairly similar on non-Debian based distributions.
-
-6. Build the kernel `.deb` packages.
-   For non-Debian-based distributions, please refer to the documentation of your distribution on how to build and package the kernel.
-   For Debian-based distributions simply run
-   ```
-   make -j `getconf _NPROCESSORS_ONLN` deb-pkg LOCALVERSION=-linux-surface
-   ```
-
-7. Install the kernel packages, e.g. via
-   ```
-   sudo dpkg -i linux-headers-[VERSION].deb linux-image-[VERSION].deb linux-libc-dev-[VERSION].deb
-   ```
-
-
-### For Arch-Based Systems
-
-Please refer to https://github.com/dmhacker/arch-linux-surface or have a look at the Arch Linux wiki.
-
-
-[releases]: https://github.com/linux-surface/linux-surface/releases
-[setup.sh]: https://github.com/linux-surface/linux-surface/blob/master/setup.sh

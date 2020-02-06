@@ -68,6 +68,3 @@ Example kernel configurations for Debian and Arch Linux can be found at https://
 
 Please refer to https://github.com/dmhacker/arch-linux-surface or have a look at the Arch Linux wiki.
 
-
-[releases]: https://github.com/linux-surface/linux-surface/releases
-[setup.sh]: https://github.com/linux-surface/linux-surface/blob/master/setup.sh

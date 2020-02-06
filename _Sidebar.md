@@ -2,6 +2,7 @@
 - [[Home|Home]]
 - [[Installation and Setup|Installation-and-Setup]]
   - [[Package Repositories|Package-Repositories]]
+  - [[Compiling the Kernel from Source|Compiling-the-Kernel-from-Source]]
   - [[Secure Boot|Secure-Boot]]
   - [[Utilities and Packages|Utilities-and-Packages]]
 - [[Supported Devices and Features|Supported-Devices-and-Features]]

@@ -9,7 +9,7 @@ See also: https://github.com/linux-surface/linux-surface/issues/76
 
 ### Internal sound card
 
-For the internal sound card to work, PulseAudio v11.99.1 is required (and to do so, upgrading your distribution to the latest stable version may be the best option).
+For the internal sound card to work, PulseAudio v11.99.1 or later is required (and to do so, upgrading your distribution to the latest stable version may be the best option).
 
 See also: https://github.com/linux-surface/linux-surface/issues/60
 

@@ -1,0 +1,21 @@
+### Touchscreen driver (surface3-spi)
+
+This driver is supported upstream, but known to be broken on some kernel config setup:
+- https://github.com/jakeday/linux-surface/issues/596
+
+The workaround is already available on this repo ([surface3-spi.patch](https://github.com/linux-surface/linux-surface/blob/2fb7e9ae91350098db9a280277f424272816a9ab/patches/5.5/0002-surface3-spi.patch)).
+
+See also: https://github.com/linux-surface/linux-surface/issues/76
+
+### Internal sound card
+
+For the internal sound card to work, PulseAudio v11.99.1 is required (and to do so, upgrading your distribution to the latest stable version may be the best option).
+
+See also: https://github.com/linux-surface/linux-surface/issues/60
+
+### Battery status reading
+
+It's supported by linux-surface kernel ([surface3-power.patch](https://github.com/linux-surface/linux-surface/blob/2fb7e9ae91350098db9a280277f424272816a9ab/patches/5.5/0001-surface3-power.patch)).
+But it seems that the relatively recent UEFI fiwmware is required
+
+See also: https://github.com/linux-surface/linux-surface/issues/60

@@ -54,4 +54,4 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ⁴ [Suspends, but only wakes up from external keyboard](https://github.com/archseer/arch-linux-surface/issues/4)
 * ⁵ [Supported upstream, but known to be broken on some kernel config](https://github.com/linux-surface/linux-surface/issues/76)
 * ⁶ [Requires PulseAudio v11.99.1 or later](https://github.com/linux-surface/linux-surface/issues/60)
-* ⁷ [Supported by linux-surface kernel, but requires relatively recent firmware](https://github.com/linux-surface/linux-surface/issues/60)
+* ⁷ [Supported by linux-surface kernel, but requires relatively recent UEFI firmware](https://github.com/linux-surface/linux-surface/issues/60)

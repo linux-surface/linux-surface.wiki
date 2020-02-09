@@ -15,6 +15,8 @@ You will need:
 - A USB drive to use as the install medium
 - For some devices where the keyboard doesn't work without the patched kernel: A spare keyboard (and mouse/USB hub if necessary) so you can install the distribution.
 
+Before you start, it's also heavily recommended to **update all firmware on Windows** via Windows Update. It should fix various hardware-level bugs.
+
 ## Installation
 
 1. **Make a bootable USB**. Follow the your distribution's guide to make an install medium that will be used for installing Linux.

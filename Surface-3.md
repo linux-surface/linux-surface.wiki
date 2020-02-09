@@ -24,12 +24,12 @@ See also: https://github.com/linux-surface/linux-surface/issues/60
 
 If your Surface 3 contains OEMB strings in DMI table as following, it means that DMI table of your Surface 3 is broken:
 ```bash
-$ sudo dmidecode | grep OEMB
-        Manufacturer: OEMB
-        Product Name: OEMB
-        Manufacturer: OEMB
-        Product Name: OEMB
-        Manufacturer: OEMB
+$ grep . /sys/devices/virtual/dmi/id/* 2>/dev/null | grep OEM | grep -v -e modalias -e uevent
+/sys/devices/virtual/dmi/id/board_name:OEMB
+/sys/devices/virtual/dmi/id/board_vendor:OEMB
+/sys/devices/virtual/dmi/id/chassis_vendor:OEMB
+/sys/devices/virtual/dmi/id/product_name:OEMB
+/sys/devices/virtual/dmi/id/sys_vendor:OEMB
 ```
 
 In such a case, sound and surface3-wmi drivers will not work with the upstream kernel. The workaround is available on the linux-surface kernel ([surface3-oemb.patch](https://github.com/linux-surface/linux-surface/blob/2fb7e9ae91350098db9a280277f424272816a9ab/patches/5.5/0003-surface3-oemb.patch)).

@@ -36,14 +36,14 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Pen              | ✓¹   | ✓¹    | ✓⁵         | ✓     | ✓¹   | ✓¹    | ❌       | ❌       | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ❌    |
 |WiFi             | ✓    | ✓     | ✓          | ✓     | ✓    | ✓     | ✓        | ✓        | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     |
 |Bluetooth        | ✓    | ✓     | ✓          | ✓     | ✓    | ✓     | ✓        | ✓        | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     |
-|Speakers         | ✓    | ✓     | ✓⁶          | ✓     | ✓    | ✓     | ✓        | ✓        | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     |
+|Speakers         | ✓    | ✓     | ✓⁵          | ✓     | ✓    | ✓     | ✓        | ✓        | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     |
 |Buttons          | ✓    | ✓     | ✓          | ✓     | ✓    | ✓     | ✓²       | ✓²       | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓²    |
 |SD Card Reader   | ✓    | ✓     | ✓          | ✓     | N/A  | N/A   | N/A      | N/A      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     |
 |Suspend          | ✓    | ✓     | ✓          | ✓     | ✓    | ✓     | ⁴        | ✓        | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     |
 |Hibernate        | ✓    | ✓     | ?          | ✓     | ✓    | ✓     | ✓        | ✓        | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     |
 |S0ix ³           | ?    | ✓¹    | ✓          | ?     | ✓    | ✓     | ✓        | ✓        | N/A   | N/A   | ?     | ?     | ✓     | ✓     | ?     |
 |Sensors          | ✓    | ✓     | ✓          | ✓     | ✓    | ✓     | ✓        | ✓        | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     |
-|Battery Status   | ✓¹   | ✓¹    | ✓⁷          | ✓     | ✓¹   | ✓¹    | ✓¹       | ✓¹       | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ✓¹    |
+|Battery Status   | ✓¹   | ✓¹    | ✓⁵          | ✓     | ✓¹   | ✓¹    | ✓¹       | ✓¹       | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ✓¹    |
 |Performance Modes| ?    | ✓¹    | ?          | ?     | ✓¹   | ✓¹    | ?        | ?        | ?     | ?     | ✓¹    | ✓¹    | ✓¹    | ✓¹    | ✓¹    |
 |Dedicated GPU    | ❌   | ✓¹    | N/A        | N/A   | N/A  | N/A   | N/A      | N/A      | N/A   | N/A   | N/A   | N/A   | N/A   | N/A   | N/A   |
 |Cameras          | ❌   | ❌    | ❌         | ❌    | ❌   | ❌    | ✓        | ✓        | ✓     | ✓     | ✓     | ❌    | ❌    | ❌    | ❌    |
@@ -52,6 +52,4 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ² Requires linux 5.4+
 * ³ Also called "Modern Standby" / "Connected Standby"
 * ⁴ [Suspends, but only wakes up from external keyboard](https://github.com/archseer/arch-linux-surface/issues/4)
-* ⁵ [Supported upstream, but known to be broken on some kernel config](https://github.com/linux-surface/linux-surface/issues/76)
-* ⁶ [Requires PulseAudio v11.99.1 or later](https://github.com/linux-surface/linux-surface/issues/60)
-* ⁷ [Supported by linux-surface kernel, but requires relatively recent UEFI firmware](https://github.com/linux-surface/linux-surface/issues/60)
+* ⁵ Visit Surface 3 page for details: [Surface 3](Surface-3)

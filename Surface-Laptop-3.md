@@ -35,6 +35,14 @@ It supports both YUV and MJPEG input formats, but while YUV is the default, only
 
 [Follow these steps](https://gitlab.com/emrose/xps13-7390_debian/issues/5#note_240886447) to add the missing firmware.
 
+### system randomly hangs, still allowing mouse movement
+`sudo nano /etc/default/grub`
+
+find the line `GRUB_CMDLINE_LINUX_DEFAULT=` and add `intel_idle.max_cstate=1`
+
+restart grub with `sudo update-grub`
+
+
 ## AMD
 
 ### WiFi firmware
@@ -44,3 +52,12 @@ The upstream wifi firmware included in `linux-firmware` is buggy. To fix network
 - Remove `/usr/lib/firmware/ath10k/QCA6174/board-2.bin`
 - Replace `/usr/lib/firmware/ath10k/QCA6174/board.bin` with http://www.killernetworking.com/support/K1535_Debian/board.bin
 - Specify `options ath10k_core skip_otp=y` in `/etc/modprobe.d/ath10k.conf`
+
+### Displaylink drivers (Kernel 5.4.x)
+Considering the limited USBC ports on the surface laptop, you'll probably want to connect to a displaylink monitor.
+* Install a 5.4.x kernel from [releases](https://github.com/linux-surface/linux-surface/releases)
+* [Follow the instructions here to install displaylink-debian](https://github.com/AdnanHodzic/displaylink-debian)
+* `sudo rm /etc/X11/xorg.conf.d/20-displaylink.conf`
+* reboot
+
+

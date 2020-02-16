@@ -14,6 +14,9 @@ You need to ensure that the following modules are included in the initramfs/init
 
 Add `reboot=pci` to your kernel boot parameters.
 
+### Hiss sound through speakers when headphones plugged in
+`amixer -c 0 sset 'Auto-Mute Mode' Disabled && sudo alsactl store` [source](https://github.com/jakeday/linux-surface/issues/187) 
+
 ### TLP / powertop settings
 
 Blacklist `"PCI Device Intel Corporation Ice Lake-LP USB 3.1 xHCI Host"`, or touchpad / keyboard will stutter and drop input.

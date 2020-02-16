@@ -56,6 +56,7 @@ The upstream wifi firmware included in `linux-firmware` is buggy. To fix network
 ### Displaylink drivers (Kernel 5.4.x)
 Considering the limited USBC ports on the surface laptop, you'll probably want to connect to a displaylink monitor.
 * Install a 5.4.x kernel from [releases](https://github.com/linux-surface/linux-surface/releases)
+* Install libelf with `sudo apt install libelf-dev`
 * [Follow the instructions here to install displaylink-debian](https://github.com/AdnanHodzic/displaylink-debian)
 * `sudo rm /etc/X11/xorg.conf.d/20-displaylink.conf`
 * reboot

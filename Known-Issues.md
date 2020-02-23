@@ -1,24 +1,31 @@
-## (mwifiex) You may need to disable wifi power_save manually if you don't use NetworkManager
+## mwifiex: wifi connection issues
 
 It's a known issue on Marvell PCIe 88W8897 chip that wifi power_save causes connection instability at least on 5GHz AP.
 ("connection instability" here means not crash, but networking stop, like ping not responding.)
 
-After commit [linux-surface/kernel@264427b](https://github.com/linux-surface/kernel/commit/264427bb5816c913a1abab9de59639eec299d972#diff-b645af90396992a038c24ef0d70bd262), wifi power_save part was reverted and instead, you can configure the power_save settings on config file side.
-The power_save mode is already disabled by config file (https://github.com/linux-surface/linux-surface/blob/master/root/etc/NetworkManager/conf.d/99-surface.conf) if you use NetworkManager.
+Firstly, check if your device is using a Marvell chip:
 
-So, you may need to disable wifi power_save manually if you don't use NetworkManager:
 ```bash
-# run command like this to disable wifi powersave after startup/suspend
-sudo iw dev mlan0 set power_save off
+lsmod | grep -i mwifiex
 ```
+If you get back any matches, your device is probably affected.
 
-or you may want to create udev rule (create a file like `/etc/udev/rules.d/81-marvell-wifi-powersave-off.rules` with following contents):
-```bash
-# https://wiki.archlinux.org/index.php/Power_management#Network_interfaces
-ACTION=="add", SUBSYSTEM=="net", KERNEL=="mlan*", RUN+="/usr/bin/iw dev $name set power_save off"
-```
+After commit [linux-surface/kernel@264427b](https://github.com/linux-surface/kernel/commit/264427bb5816c913a1abab9de59639eec299d972#diff-b645af90396992a038c24ef0d70bd262), wifi power_save value is no longer automatically configured and you have to adjust it manually:
 
-(Assuming that marvell wifi device name is `mlan0` and iw executable is located under `/usr/bin/`)
+- [The power_save mode is already disabled by a config file](https://github.com/linux-surface/linux-surface/blob/master/root/etc/NetworkManager/conf.d/99-surface.conf) if you use NetworkManager.
+
+- You need to disable wifi power_save manually if you don't use NetworkManager:
+  ```bash
+  # run command like this to disable wifi powersave after startup/suspend
+  sudo iw dev mlan0 set power_save off
+  ```
+
+  To automate this, create a udev rule. Make a file under `/etc/udev/rules.d/81-marvell-wifi-powersave-off.rules` with following contents:
+  ```bash
+  # https://wiki.archlinux.org/index.php/Power_management#Network_interfaces
+  ACTION=="add", SUBSYSTEM=="net", KERNEL=="mlan*", RUN+="/usr/bin/iw dev $name set power_save off"
+  ```
+  (Assuming that marvell wifi device name is `mlan0` and iw executable is located under `/usr/bin/`)
 
 ## Eraser doesn't work
 

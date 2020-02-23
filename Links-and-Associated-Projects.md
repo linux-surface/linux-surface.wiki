@@ -64,8 +64,8 @@ Please refer to the [[package repositories|Package-Repositories]] page for more 
 - https://github.com/linux-surface/surface-aggregator-module:
   Main development repository for the Surface Aggregator Module (SAM) driver (formerly surface-acpi).
   This repository contains patches containing Surface ACPI/Platform drivers and a module version of this driver, which contains additional debug functionality.
-- https://github.com/linux-surface/surface-ipts-firmware:
-  IPTS firmware packaging for the old IPTS driver (kernel 5.3 and older)
+- https://github.com/linux-surface/intel-precise-touch:
+  New IPTS driver without the requirement for GuC submission. (Used on kernel 5.5+) 
 
 ### Additional patchsets
 
@@ -82,3 +82,5 @@ Please refer to the [[package repositories|Package-Repositories]] page for more 
   Libwacom fork with patches to support Microsoft Surface devices.
   Required for pen/touchscreen input rotation on Gnome.
   For pre-compiled packages refer to the package repositories and the Arch User Repository.
+- https://github.com/linux-surface/surface-ipts-firmware:
+  IPTS firmware packaging for the old IPTS driver (kernel 5.3 and older)

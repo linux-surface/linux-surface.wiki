@@ -1,5 +1,5 @@
 ### Type cover won't properly reattach when removed
-_(This is an old workaround, please open an issue if it's no longer needed)_
+_(This is an old workaround, please open an issue to let us know if everything works without the workaround)_
 
 Make a file under `/etc/udev/rules.d/99-surface.rules`:
 ```

@@ -1,7 +1,7 @@
 Devices supported by linux-surface:
 * [Surface Book](Surface-Book) (SB)
 * [Surface Book 2](Surface-Book-2) (SB2)
-* [Surface 3](Surface-3) (Surface3)
+* [Surface 3](Surface-3) (S3)
 * [Surface Go](Surface-Go) (SGO)
 * [Surface Laptop](Surface-Laptop) (SL)
 * [Surface Laptop 2](Surface-Laptop-2) (SL2)
@@ -27,7 +27,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 * `❌` - The feature is not supported and won't work
 * `N/A` - The feature is not applicable to the device because it lacks the hardware for it.
 
-|**Hardware**     |**SB**|**SB2**|**Surface3**|**SGO**|**SL**|**SL2**|**SL3(A)**|**SL3(I)**|**SP1**|**SP2**|**SP3**|**SP4**|**SP5**|**SP6**|**SP7**|
+|**Hardware**     |**SB**|**SB2**|**S3**|**SGO**|**SL**|**SL2**|**SL3(A)**|**SL3(I)**|**SP1**|**SP2**|**SP3**|**SP4**|**SP5**|**SP6**|**SP7**|
 |:---------------:|:----:|:-----:|:----------:|:-----:|:----:|:-----:|:--------:|:--------:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |Keyboard         | ✓    | ✓     | ✓          | ✓     | ✓    | ✓¹    | ✓¹       | ✓¹       | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     |
 |Touchpad         | ✓    | ✓     | ✓          | ✓     | ✓    | ✓¹    | ✓¹       | ✓¹       | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     |

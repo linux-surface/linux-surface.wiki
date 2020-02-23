@@ -9,6 +9,8 @@ Additional support for other distributions is provided by the following projects
   Fedora support.
 - https://www.phuntoo.org/surface
   Gentoo support.
+- https://github.com/hpfr/dotfiles/tree/master/.config/nixos
+  NixOS support.
 
 
 ## Tools and Utilities
@@ -30,22 +32,21 @@ Please refer to the [[utilities and packages|Utilities-and-Packages]] page for m
   Firmware for various Surface devices.
   Allows you to update the firmware of your Surface device from Linux via the `fwupd` utility.
   Also provides a repository for automatic firmware updates.
-  Please look at the README before attempting to update the firmware.
-  Use at your own risk.
-
+  **Please look at the README before attempting to update the firmware.
+  Use at your own risk.**
 
 ## Repositories for Automatic Updates
 
 Please refer to the [[package repositories|Package-Repositories]] page for more information and how to use them.
 
 - https://tmsp.io/git/linux-surface/debian:
-  Git instace for Debian binary package repository, provided by @StollD and updated by @StollD and @qzed.
+  Git instance for Debian binary package repository, provided by @StollD and updated by @StollD and @qzed.
 - https://tmsp.io/git/linux-surface/arch:
-  Git instace for Arch Linux binary package repository, provided by @StollD and updated by @StollD and @qzed.
+  Git instance for Arch Linux binary package repository, provided by @StollD and updated by @StollD and @qzed.
 - https://github.com/StollD/fedora-linux-surface:
   Git instance for Fedora repository and package `.spec` files provided by @StollD.
 - https://git.neverserio.us/repo/phuntoo:
-  Git instance contiaining Gentoo `.ebuild`s, provided by @phunyguy.
+  Git instance containing Gentoo `.ebuild`s, provided by @phunyguy.
   See https://www.phuntoo.org/surface for more information.
 
 
@@ -63,6 +64,8 @@ Please refer to the [[package repositories|Package-Repositories]] page for more 
 - https://github.com/linux-surface/surface-aggregator-module:
   Main development repository for the Surface Aggregator Module (SAM) driver (formerly surface-acpi).
   This repository contains patches containing Surface ACPI/Platform drivers and a module version of this driver, which contains additional debug functionality.
+- https://github.com/linux-surface/surface-ipts-firmware:
+  IPTS firmware packaging for the old IPTS driver (kernel 5.3 and older)
 
 ### Additional patchsets
 
@@ -72,13 +75,10 @@ Please refer to the [[package repositories|Package-Repositories]] page for more 
 
 ## Other
 
-- https://github.com/qzed/linux-surface-secure-boot-mok:
+- https://github.com/linux-surface/secureboot-mok:
   Debian and Arch Linux packages for automatic enrollment of the secure-boot key for binary releases of this kernel.
   Included in the respective binary package repositories.
 - https://github.com/linux-surface/libwacom:
   Libwacom fork with patches to support Microsoft Surface devices.
   Required for pen/touchscreen input rotation on Gnome.
   For pre-compiled packages refer to the package repositories and the Arch User Repository.
-- https://github.com/StollD/split-stylus:
-  Splits the stylus events into two seperate devices (pen + eraser). 
-  Required to restore eraser functionality on `libinput >= 1.14`

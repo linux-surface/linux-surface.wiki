@@ -12,9 +12,17 @@ If you get back any matches, your device is probably affected.
 
 After commit [linux-surface/kernel@264427b](https://github.com/linux-surface/kernel/commit/264427bb5816c913a1abab9de59639eec299d972#diff-b645af90396992a038c24ef0d70bd262), wifi power_save value is no longer automatically configured and you have to adjust it manually:
 
-- [The power_save mode is already disabled by a config file](https://github.com/linux-surface/linux-surface/blob/master/root/etc/NetworkManager/conf.d/99-surface.conf) if you use NetworkManager.
+- If you use NetworkManager:
+  create a file under `/etc/NetworkManager/conf.d/99-surface.conf` with the following contents:
+  ```
+  [connection]
+  wifi.powersave = 2
+  
+  [device]
+  wifi.scan-rand-mac-address=false
+  ```
 
-- You need to disable wifi power_save manually if you don't use NetworkManager:
+- If you don't use NetworkManager:
   ```bash
   # run command like this to disable wifi powersave after startup/suspend
   sudo iw dev mlan0 set power_save off

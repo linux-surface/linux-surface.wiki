@@ -33,7 +33,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Touchpad         | ✓    | ✓     | ✓          | ✓     | ✓    | ✓¹    | ✓¹       | ✓¹       | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     |
 |Tablet Mode      | ✓    | ✓     | ✓          | ✓     | N/A  | N/A   | N/A      | N/A      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     |
 |Touchscreen      | ✓¹   | ✓¹    | ✓⁵         | ✓     | ✓¹   | ✓¹    | ❌       | ❌       | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ❌    |
-|Pen              | ✓¹   | ✓¹    | ✓⁵         | ✓     | ✓¹   | ✓¹    | ❌       | ❌       | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ❌    |
+|Pen              | ✓¹   | ✓¹    | ✓⁵         | ✓     | ✓¹   | ✓¹    | ❌       | ✓⁶      | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ✓⁶    |
 |WiFi             | ✓    | ✓     | ✓          | ✓     | ✓    | ✓     | ✓        | ✓        | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     |
 |Bluetooth        | ✓    | ✓     | ✓          | ✓     | ✓    | ✓     | ✓        | ✓        | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     |
 |Speakers         | ✓    | ✓     | ✓⁵          | ✓     | ✓    | ✓     | ✓        | ✓        | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     |
@@ -53,3 +53,4 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ³ Also called "Modern Standby" / "Connected Standby"
 * ⁴ [Suspends, but only wakes up from external keyboard](https://github.com/archseer/arch-linux-surface/issues/4)
 * ⁵ Visit Surface 3 page for details: [Surface 3](Surface-3)
+* ⁶ Requires linux-surface kernel 5.5+

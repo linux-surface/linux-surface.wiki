@@ -4,7 +4,7 @@ To this end, the Debian, Arch Linux, and Fedora repositories provide the latest 
 
 ## Debian Repository
 
-The repository for Debian based distribution (including Ubuntu) is provided by @StollD (and updated by @StollD and @qzed) and can be found at https://pkg.surfacelinux.com/debian/.
+The repository for Debian based distribution (including Ubuntu) can be found at https://pkg.surfacelinux.com/debian/.
 
 Before adding the repository itself, you should import the keys we use to sign the packages.
 To do this, run the following two commands:
@@ -26,7 +26,7 @@ https://wiki.debian.org/SourcesList#Editing_software_sources.
 
 ## Arch Linux Repository
 
-The repository for Arch Linux based distribution is provided by @StollD and updated by @qzed, and can be found at https://pkg.surfacelinux.com/arch/.
+The repository for Arch Linux based distribution can be found at https://pkg.surfacelinux.com/arch/.
 
 This repository provides only binary kernel packages as well as the secure boot key.
 The utilities and tools (i.e. `surface-dtx-daemon`, `surface-control`, and `libwacom-surface`) can be found in the Arch user repository (AUR).
@@ -60,7 +60,7 @@ See https://wiki.archlinux.org/index.php/Pacman#Repositories_and_mirrors for det
 
 ## Fedora Repository
 
-The repository for Fedora based distributions is provided by @StollD and can be found at https://pkg.surfacelinux.com/fedora/.
+The repository for Fedora based distributions can be found at https://pkg.surfacelinux.com/fedora/.
 
 You can add and enable this repository by running
 

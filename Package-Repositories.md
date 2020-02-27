@@ -68,13 +68,6 @@ You can add and enable this repository by running
 sudo dnf config-manager \
     --add-repo=https://pkg.surfacelinux.com/fedora/linux-surface.repo
 ```
-and
-```
-sudo dnf config-manager --enablerepo linux-surface
-```
-
-For more information, please have a look at https://github.com/StollD/fedora-linux-surface#installing-the-repository.
-
 
 ## Gentoo Overlay
 

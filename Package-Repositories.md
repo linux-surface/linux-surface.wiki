@@ -20,6 +20,12 @@ After this, you can add the repository itself by running:
 echo "deb [arch=amd64] https://pkg.surfacelinux.com/debian release main" | sudo tee /etc/apt/sources.list.d/linux-surface.list
 ```
 
+Then update your local package lists:
+
+```
+sudo apt-get update
+```
+
 For more information on custom repositories, please have a look
 https://wiki.debian.org/SourcesList#Editing_software_sources.
 

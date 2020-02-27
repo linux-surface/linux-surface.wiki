@@ -92,6 +92,15 @@ After you've completed the installation process described above, there are a few
     - Surface DTX daemon, allowing you to better control the clipboard detachment system
     - `surface` command line utility via which you can control its discrete GPU.
 
+### Setting your clock to localtime to fix dual-boot time skew
+
+Windows stores the hardware clock as localtime, whereas Linux and other OS-es typically use UTC. When dual-booting this can cause the time to skew. The easiest way to fix this is by configuring Linux to use localtime:
+
+```
+sudo timedatectl set-local-rtc 1
+sudo hwclock --systohc --localtime
+```
+
 ### Touch controls
 If you want to use touchscreen gestures (touch scroll, pinch zoom etc), you'll need to know a few things:
 

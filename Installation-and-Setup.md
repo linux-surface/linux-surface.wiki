@@ -1,11 +1,11 @@
 This guide will take you through the process of installing Linux on a fresh Surface device, installing a patched kernel that will enable more functionality, then addressing device-specific quirks and issues.
 
-For some distributions, specialized instructions exist. You may want to look at one of the following repositories:
+Some distribution-specific instructions also exist. You may want to look at one of the following repositories:
 
 - Gentoo: https://www.phuntoo.org/surface
 - NixOS: https://github.com/hpfr/dotfiles/tree/master/.config/nixos
 
-In any case, it is recommended you run the [`setup.sh`][setup.sh] script to install the recommended configuration files as detailed in the next section. You should also read the [post-installation notes](#Post-Installation).
+You should also read the [post-installation notes](#Post-Installation).
 
 ## Prerequisites
 
@@ -34,56 +34,40 @@ Before you start, it's also heavily recommended to **update all firmware on Wind
 
 ## Surface Kernel Installation
 
-After the previous step, you now have a bootable Linux distribution on your device, but on newer devices, a lot of features might not be working at this point. In this step you'll install the patched kernel with Surface drivers (and firmware & config files which paper over some of the device-specific quirks). We're working towards upstreaming as much of the changes as possible. 
+After the previous step, you now have a bootable Linux distribution on your device, but on newer devices, a lot of features might not be working at this point. In this step you'll install the patched kernel with Surface drivers (and firmware). We're working towards upstreaming as much of the changes as possible.
 
 There are multiple ways in which you can install and set up the linux-surface kernel:
+- Use one of our [[binary package repositories|Package-Repositories]] (for Debian-, Arch- or Fedora-based distributions) which allows for automatic kernel updates via the package manager of your distribution.
+- Install one of the pre-built releases we provide in the [releases][releases] section of this repo (for Debian-, Arch- or Fedora-based distributions)
 - [[You can build it from source.|Compiling-the-Kernel-from-Source]]
-- Install one of the pre-built releases we provide in the [releases][releases] section of this repo (for Arch- and Debian-based distributions)
-- Use one of our [[binary package repositories|Package-Repositories]] (for Debian-, Arch- or Fedora-based distributions) which allows for automatic kernel updates via the package-manager of your distribution.
 
-The actual installation steps are as follows:
+The recommended route uses package repositories:
 
-1. Before you can start, you will need to install some required packages.
-   On Debian based distributions, you can do this by simply running
-   ```
-   sudo apt install git
-   ```
+1. **[[Add the package repository|Package-Repositories]].**
 
-2. **Clone the repository.**
-   To save some time, you can use the `--depth 1` flag.
-   ```
-   git clone --depth 1 https://github.com/linux-surface/linux-surface.git
-   ```
-   If you want to update this git repository later on, e.g. for re-running the `setup.sh` script, you can simply run `git pull` inside the repository.
-
-3. Next, change into the `linux-surface` directory (`cd linux-surface`) and **run the setup script** via
-   ```
-   ./setup.sh
-   ```
-   Follow the instructions and make your choices.
-
-4. **Download and install the required packages.**
-
-   You can use one of the [[package repositories|Package-Repositories]] to install the kernel and libwacom package.
-
-   Alternatively, you can also install them manually after
-   downloading these files from the [releases][releases] section of this repo.
-
-   For Debian:
-   ```
-   sudo dpkg -i linux-headers-[VERSION].deb linux-image-[VERSION].deb linux-libc-dev-[VERSION].deb
-   ```
+2. **Install the required packages.**
 
    For Arch:
    ```
-   sudo pacman -U linux-surface-headers-[VERSION]-x86_64.pkg.tar.xz linux-surface-[VERSION]-x86_64.pkg.tar.xz
+   sudo pacman -S linux-surface-headers linux-surface surface-ipts-firmware linux-surface-secureboot-mok
    ```
 
-5. **Update your bootloader to point to the new kernel.**
+   For Debian:
+   ```
+   sudo apt-get install linux-headers-surface linux-image-surface linux-libc-dev-surface surface-ipts-firmware linux-surface-secureboot-mok libwacom-surface
+   ```
+
+   For Fedora:
+   ```
+   sudo dnf install kernel-surface surface-firmware surface-secureboot
+   sudo dnf install --allowerasing libwacom-surface
+   ```
+
+3. **Update your bootloader to point to the new kernel.**
    By default, the kernel is installed alongside the mainline one provided by your distribution. This way you have a backup kernel you can use if something goes wrong.
    Please refer to the instructions provided by your bootloader and/or distribution on how to re-configure the bootloader to boot from a custom kernel.
 
-6. Finally, reboot your system and boot into the linux-surface kernel.
+4. Finally, reboot your system and boot into the linux-surface kernel.
    **Please make sure that you actually booted into the right kernel by checking `uname -a` before opening any issues.** This should give you a version string containing `surface`. If not, your bootloader was not properly configured and you're still running the normal kernel.
 
 
@@ -101,16 +85,24 @@ After you've completed the installation process described above, there are a few
 - **Each device comes with it's own set of quirks that need some tweaking. Visit the [[Hardware|Supported-Devices-and-Features]] page, and look at your device's wiki page to find more instructions.**
 - You should set up and re-enable secure-boot. See the [[Secure Boot|Secure-Boot]] page for details.
 - If you're having problems with wifi randomly failing, check [this known issue](https://github.com/linux-surface/linux-surface/wiki/Known-Issues#mwifiex-wifi-connection-issues).
+- If you're having problems with bluetooth waking the device up from suspend [add a sleep script](https://github.com/linux-surface/linux-surface/wiki/Known-Issues#sleep-script).
 - You may want to look at the additional [[Utilities and Packages|Utilities-and-Packages]].
-  Specifically, you may want to install `libwacom-surface` for better stylus and touch support e.g. in Gnome, and if you're using a Surface Book 2 you may also want to look at the Surface DTX daemon, allowing you to better control the clipboard detachment system, and the `surface` command line utility via which you can control its discrete GPU.
+  - Install `libwacom-surface` for better stylus and touch support e.g. in Gnome
+  - If using a Surface Book 2:
+    - Surface DTX daemon, allowing you to better control the clipboard detachment system
+    - `surface` command line utility via which you can control its discrete GPU.
 
 ### Touch controls
 If you want to use touchscreen gestures (touch scroll, pinch zoom etc), you'll need to know a few things:
-- At the time of writing, the latest kernel (5.4) breaks touchscreen support. You'll need to install a 5.3 series kernel if you want to use your touchscreen. You can use `dpkg` to remove the 5.4 kernel package on Debian-based systems, and manually download and install the [5.3 kernel release](https://github.com/linux-surface/linux-surface/releases/tag/v5.3.18-1) packages.
+
+- At the time of writing, the latest kernel (5.5) breaks multi-touch support. You'll need to install a 5.3 series kernel if you want to use multi-touch. You can use `dpkg` to remove the kernel package on Debian-based systems, and manually download and install the [5.3 kernel release](https://github.com/linux-surface/linux-surface/releases/tag/v5.3.18-1) packages.
+- The latest kernel works with either single-touch OR pen support (you have to choose one or the other). By default pen support is enabled. If you want to switch to single-touch create a file under `/etc/modprobe.d/ipts.conf`:
+   ```
+   options ipts singletouch=y
+   ```
 - You should make sure that you are running a Wayland desktop session, instead of an X11 / Xorg session. Wayland has native support for touch inputs, while Xorg essentially emulates a mouse pointer when you touch the screen. You can select the session type at your system's login screen.
 - Currently, there is no such thing as system-wide support for touch gestures - it's up to the authors of individual applications to support touch controls. As such, you'll need to set up touch gestures on a per-application basis. By default, the system will behave as if you've clicked at the point of a single touch, or mouse-button dragged when you single-finger drag.
   - **Firefox** is configured with the environment variable `MOZ_USE_XINPUT2=1`. You can enable it by copying that assignment into `/etc/environment` and restarting.
   - **Visual Studio Code** uses the command-line switch `--touch-events`. One way to enable this is by editing `/usr/share/applications/code.desktop` and adding the switch to the `Exec` lines. This might also work for other Electron-based applications.
 
 [releases]: https://github.com/linux-surface/linux-surface/releases
-[setup.sh]: https://github.com/linux-surface/linux-surface/blob/master/setup.sh

@@ -66,5 +66,5 @@ Example kernel configurations for Debian and Arch Linux can be found at https://
 
 ### For Arch-Based Systems
 
-Please refer to https://github.com/dmhacker/arch-linux-surface or have a look at the Arch Linux wiki.
+[Have a look at the PKGBUILDs we use for building the binary package releases.](https://github.com/linux-surface/linux-surface/tree/master/pkg/arch)
 

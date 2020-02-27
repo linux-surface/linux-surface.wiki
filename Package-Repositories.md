@@ -17,7 +17,7 @@ wget -qO - https://raw.githubusercontent.com/linux-surface/linux-surface/master/
 After this, you can add the repository itself by running:
 
 ```
-echo "deb https://pkg.surfacelinux.com/debian release main" | sudo tee /etc/apt/sources.list.d/linux-surface.list
+echo "deb [arch=amd64] https://pkg.surfacelinux.com/debian release main" | sudo tee /etc/apt/sources.list.d/linux-surface.list
 ```
 
 For more information on custom repositories, please have a look

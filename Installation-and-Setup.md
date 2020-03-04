@@ -36,6 +36,8 @@ Before you start, it's also heavily recommended to **update all firmware on Wind
 
 After the previous step, you now have a bootable Linux distribution on your device, but on newer devices, a lot of features might not be working at this point. In this step you'll install the patched kernel with Surface drivers (and firmware). We're working towards upstreaming as much of the changes as possible.
 
+Before installing the custom kernel, make sure that you have installed the DKMS version of any out-of-tree kernel module that you have installed (`zfs` -> `zfs-dkms`, `nvidia` -> `nvidia-dkms` etc.). Otherwise these modules will not work with the custom linux-surface kernel.
+
 There are multiple ways in which you can install and set up the linux-surface kernel:
 - Use one of our [[binary package repositories|Package-Repositories]] (for Debian-, Arch- or Fedora-based distributions) which allows for automatic kernel updates via the package manager of your distribution.
 - Install one of the pre-built releases we provide in the [releases][releases] section of this repo (for Debian-, Arch- or Fedora-based distributions)

@@ -34,6 +34,4 @@ $ grep . /sys/devices/virtual/dmi/id/* 2>/dev/null | grep OEM | grep -v -e modal
 
 In such a case, sound and surface3-wmi drivers will not work with the upstream kernel. The workaround is available on the linux-surface kernel ([surface3-oemb.patch](https://github.com/linux-surface/linux-surface/blob/2fb7e9ae91350098db9a280277f424272816a9ab/patches/5.5/0003-surface3-oemb.patch)).
 
-TODO: as of writing, prebuilt kernel with the patch is not released yet. Remove this line when released.
-
 See also: https://github.com/linux-surface/kernel/pull/29

@@ -13,6 +13,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [Knard](https://github.com/knard) | Surface Pro 6 | Arch Linux | Gnome 3 |
 | [fabwu](https://github.com/fabwu) | Surface Book 2 | Arch Linux | Gnome 3 |
 | [chrismin13](https://github.com/chrismin13) | Surface Pro 4 | Manjaro | Gnome 3 |
+| [thebitstick](https://github.com/thebitstick) | Surface Go 4GB | Manjaro | GNOME 3 |
 ### Contributing acpidumps
 
 You can also help out by submitting an acpidump [for devices we're still missing here](https://github.com/linux-surface/acpidumps).

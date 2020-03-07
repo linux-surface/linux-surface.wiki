@@ -117,3 +117,7 @@ If you want to use touchscreen gestures (touch scroll, pinch zoom etc), you'll n
   - **Visual Studio Code** uses the command-line switch `--touch-events`. One way to enable this is by editing `/usr/share/applications/code.desktop` and adding the switch to the `Exec` lines. This might also work for other Electron-based applications.
 
 [releases]: https://github.com/linux-surface/linux-surface/releases
+
+#### What devices use IPTS and what devices don't?
+- Note that as of writing, SP4/SP5/SP6/SP7, SB1/SB2,  SL1/SL2/SL3 and Surface Studio devices use IPTS driver (our non-upstream driver). Other devices such as SP1/SP2/SP3 and Surface 3 / Surface Go don't use IPTS and their touchscreen features are each supported upstream.
+  (FIXME: Does Surface Studio 2 use IPTS ?)

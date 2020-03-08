@@ -4,15 +4,15 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | GitHub Username                          | Device                   | Distribution | Desktop        |
 | ---------------------------------------- | ------------------------ | ------------ | -------------- |
 | [archseer](https://github.com/archseer)  | Surface Laptop 3 (Intel) | Arch Linux   | sway (Wayland) |
+| [benajminfaul2](https://github.com/benjaminfaul2) | Surface Pro 3 | Xubuntu 19.10 | Xfce 4.14 |
+| [chrismin13](https://github.com/chrismin13) | Surface Pro 4 | Manjaro | Gnome 3 |
 | [danielzgtg](https://github.com/danielzgtg)  | Surface Pro 7 | Ubuntu 19.10   | KDE Plasma 5 |
+| [fabwu](https://github.com/fabwu) | Surface Book 2 | Arch Linux | Gnome 3 |
 | [Fred-Barclay](https://github.com/Fred-Barclay) | Surface Pro 2017  | Ubuntu 19.10 | Gnome 3        |
 | [fxgsell](https://github.com/fxgsell) | Surface Laptop 3 (AMD)  | Ubuntu 20.04 | Gnome 3        |
-| [lecram1989](https://github.com/lecram1989) | Surface Laptop 2 (Intel) | Manjaro | KDE Plasma 5 |
-| [benajminfaul2](https://github.com/benjaminfaul2) | Surface Pro 3 | Xubuntu 19.10 | Xfce 4.14 |
-| [RussH](https://github.com/russh) | Surface Pro 3 | KDE Neon 19.10 | KDE Plasma 5 |
 | [Knard](https://github.com/knard) | Surface Pro 6 | Arch Linux | Gnome 3 |
-| [fabwu](https://github.com/fabwu) | Surface Book 2 | Arch Linux | Gnome 3 |
-| [chrismin13](https://github.com/chrismin13) | Surface Pro 4 | Manjaro | Gnome 3 |
+| [lecram1989](https://github.com/lecram1989) | Surface Laptop 2 (Intel) | Manjaro | KDE Plasma 5 |
+| [RussH](https://github.com/russh) | Surface Pro 3 | KDE Neon 19.10 | KDE Plasma 5 |
 | [thebitstick](https://github.com/thebitstick) | Surface Go 4GB | Manjaro | GNOME 3 |
 ### Contributing acpidumps
 

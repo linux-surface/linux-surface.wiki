@@ -35,6 +35,18 @@ After commit [linux-surface/kernel@264427b](https://github.com/linux-surface/ker
   ```
   (Assuming that marvell wifi device name is `mlan0` and iw executable is located under `/usr/bin/`)
 
+## mwifiex: module crashing
+### ASPM related issue (S3, SP5, and ???)
+
+If you are sure you have disabled wifi power_save but still mwifiex module crashes, try disabling some ASPM states for the wifi device.
+At least disabling ASPM L1 state is needed for my(@kitakar5525) Surface 3.
+
+Link to issues (including script to disable ASPM)
+- https://github.com/jakeday/linux-surface/issues/456#issuecomment-550276156
+- https://github.com/jakeday/linux-surface/issues/572#issuecomment-542115727
+
+However, on my(@kitakar5525) SB1, there is no need to do so. We don't know yet why some devices need it disabled and some other devices don't need it disabled.
+
 ## Eraser doesn't work
 
 Update to libinput 1.15.0 which [includes the fix](https://gitlab.freedesktop.org/libinput/libinput/commit/d20bbfa5cb56e8bc47da4a7a9ff8fe548514d2ac). You may have to manually build the package if it's not available yet for your distribution.

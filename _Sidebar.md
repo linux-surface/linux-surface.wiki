@@ -15,4 +15,3 @@
 - [[Links and Associated Projects|Links-and-Associated-Projects]]
 - [[Testers and Contributing|Testers-and-Contributing]]
 - [[Known Issues|Known-Issues]]
-  - [[mwifiex: wifi connection issues|Known-Issues#mwifiex-wifi-connection-issues]]

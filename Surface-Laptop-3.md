@@ -31,9 +31,18 @@ It supports both YUV and MJPEG input formats, but while YUV is the default, only
 
 ### iwlwifi: Direct firmware load for iwlwifi-QuQnj-b0-hr-b0-50.ucode failed with error -2
 
-(Arch: this patch is already applied to linux-firmware. Other: currently queued for upstream in iwlwifi/linux-firmware)
+Verify you have this issue with `dmesg | grep 'Direct firmware'`
 
-[Follow these steps](https://gitlab.com/emrose/xps13-7390_debian/issues/5#note_240886447) to add the missing firmware.
+(Arch Linux: this patch is already applied to linux-firmware. Other: currently queued for upstream in iwlwifi/linux-firmware)
+
+[Follow these steps](https://gitlab.com/emrose/xps13-7390_debian/issues/5#note_240886447) to add the missing firmware:
+
+    git clone https://chromium.googlesource.com/chromiumos/third_party/linux-firmware chromiumos-linux-firmware
+    cd chromiumos-linux-firmware
+    sudo cp -v -R /lib/firmware /lib/firmware.old 
+    sudo cp -v iwlwifi-* /lib/firmware/
+    cd /lib/firmware
+    sudo ln -s iwlwifi-Qu-c0-hr-b0-50.ucode iwlwifi-Qu-b0-hr-b0-50.ucode
 
 ### system randomly hangs, still allowing mouse movement
 `sudo nano /etc/default/grub`

@@ -49,21 +49,23 @@ The recommended route uses package repositories:
 
 2. **Install the required packages.**
 
-   For Arch:
-   ```
-   sudo pacman -S linux-surface-headers linux-surface surface-ipts-firmware linux-surface-secureboot-mok
-   ```
+   - For Arch:
+     ```
+     sudo pacman -S linux-surface-headers linux-surface surface-ipts-firmware linux-surface-secureboot-mok
+     ```
+     _Note:_ You will need an AUR helper (e.g. `yay`) to install the `linux-surface-secureboot-mok` package due to dependencies in AUR.
+     You will also need an AUR helper if you plan to install the `libwacom-surface`, `surface-dtx-daemon`, or `surface-control` packages as they are provided via AUR.
 
-   For Debian:
-   ```
-   sudo apt-get install linux-headers-surface linux-image-surface linux-libc-dev-surface surface-ipts-firmware linux-surface-secureboot-mok libwacom-surface
-   ```
+   - For Debian:
+     ```
+     sudo apt-get install linux-headers-surface linux-image-surface linux-libc-dev-surface surface-ipts-firmware linux-surface-secureboot-mok libwacom-surface
+     ```
 
-   For Fedora:
-   ```
-   sudo dnf install kernel-surface surface-firmware surface-secureboot
-   sudo dnf install --allowerasing libwacom-surface
-   ```
+   - For Fedora:
+     ```
+     sudo dnf install kernel-surface surface-firmware surface-secureboot
+     sudo dnf install --allowerasing libwacom-surface
+     ```
 
 3. **Update your bootloader to point to the new kernel.**
    By default, the kernel is installed alongside the mainline one provided by your distribution. This way you have a backup kernel you can use if something goes wrong.

@@ -67,6 +67,11 @@ The recommended route uses package repositories:
      sudo dnf install --allowerasing libwacom-surface
      ```
 
+     On Fedora, the last three versions of the stock kernel are kept around as a fallback in case a new update turns out to be broken. If you want the same behaviour for the surface kernel, run this command:
+     ```
+     sudo dnf config-manager --save --setopt='installonlypkgs=installonlypkg(kernel-surface)'
+     ```
+
 3. **Update your bootloader to point to the new kernel.**
    By default, the kernel is installed alongside the mainline one provided by your distribution. This way you have a backup kernel you can use if something goes wrong.
    Please refer to the instructions provided by your bootloader and/or distribution on how to re-configure the bootloader to boot from a custom kernel.

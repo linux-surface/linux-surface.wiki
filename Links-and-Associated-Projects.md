@@ -1,3 +1,10 @@
+## Chat
+- linux-surface/support ([Gitter](https://gitter.im/linux-surface/support), [Matrix](https://matrix.to/#/#gitter_linux-surface=2Fsupport:matrix.org))
+  - get help getting things working
+- linux-surface/community ([Gitter](https://gitter.im/linux-surface/community), [Matrix](https://matrix.to/#/#gitter_linux-surface=2Fcommunity:matrix.org))
+  - general
+- ##linux-surface ([IRC](https://webchat.freenode.net), [Matrix](https://matrix.to/#/#freenode_##linux-surface:matrix.org))
+  - linux-surface development
 ## Support for other Distributions
 
 This repository is mainly focused on Debian.
@@ -9,9 +16,8 @@ Additional support for other distributions is provided by the following projects
   Fedora support.
 - https://www.phuntoo.org/surface
   Gentoo support.
-- https://github.com/hpfr/dotfiles/tree/master/.config/nixos
-  NixOS support.
-
+- https://github.com/mexisme/nixos-hardware/tree/master/microsoft/surface
+  Preliminary NixOS support.
 
 ## Tools and Utilities
 
@@ -24,7 +30,6 @@ Please refer to the [[utilities and packages|Utilities-and-Packages]] page for m
   Detachment system (DTX) daemon for the Surface Book 2.
   This allows you to run scripts (e.g. for unmounting USB devices) before the clipboard can be detached from the base of the Surface Book 2.
   Also speeds up the detachment process as it, without this daemon, will wait for a time-out.
-
 
 ## Firmware
 
@@ -49,7 +54,6 @@ Please refer to the [[package repositories|Package-Repositories]] page for more 
   Git instance containing Gentoo `.ebuild`s, provided by @phunyguy.
   See https://www.phuntoo.org/surface for more information.
 
-
 ## Kernel and Kernel-Patches
 
 ### Patches included in this repository
@@ -71,7 +75,6 @@ Please refer to the [[package repositories|Package-Repositories]] page for more 
 
 - https://github.com/kitakar5525/linux-surface-patches:
   Customized patches by @kitakar5525, including patches for Chrome OS.
-
 
 ## Other
 

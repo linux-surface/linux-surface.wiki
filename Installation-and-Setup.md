@@ -113,8 +113,8 @@ sudo hwclock --systohc --localtime
 ### Touch controls
 If you want to use touchscreen gestures (touch scroll, pinch zoom etc), you'll need to know a few things:
 
-- At the time of writing, the latest kernel (5.5) breaks multi-touch support. You'll need to install either a 4.19 (LTS) kernel or a 5.3 series kernel if you want to use multi-touch (note that 5.3 is EOL, meaning you won't receive any security updates; 4.19 is a long-term-support release that will continue to receive security updates until end of 2020). The LTS kernel can be installed via the `-lts` suffix on the kernel packages (e.g. `linux-image-surface-lts`, `linux-headers-surface-lts`, and `linux-libc-dev-surface-lts` on Debian). If you choose to go with the 5.3 kernel, you'll have to manually download and install a [5.3 kernel release](https://github.com/linux-surface/linux-surface/releases/tag/v5.3.18-1).
-- The latest kernel works with either single-touch OR pen support (you have to choose one or the other). By default pen support is enabled. If you want to switch to single-touch create a file under `/etc/modprobe.d/ipts.conf`:
+- The latest kernel (5.5+) breaks multi-touch support. You'll need to install either a 4.19 (LTS) kernel or a 5.3 series kernel if you want to use multi-touch (note that 5.3 is EOL, meaning you won't receive any security updates; 4.19 is a long-term-support release that will continue to receive security updates until end of 2020). The LTS kernel can be installed via the `-lts` suffix on the kernel packages (e.g. `linux-image-surface-lts`, `linux-headers-surface-lts`, and `linux-libc-dev-surface-lts` on Debian). If you choose to go with the 5.3 kernel, you'll have to manually download and install a [5.3 kernel release](https://github.com/linux-surface/linux-surface/releases/tag/v5.3.18-1).
+- **The latest kernel works with either single-touch OR pen support (you have to choose one or the other). By default pen support is enabled.** If you want to switch to single-touch create a file under `/etc/modprobe.d/ipts.conf`:
    ```
    options ipts singletouch=y
    ```

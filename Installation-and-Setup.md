@@ -67,7 +67,9 @@ The recommended route uses package repositories:
      sudo dnf install --allowerasing libwacom-surface
      ```
 
-     On Fedora, the last three versions of the stock kernel are kept around as a fallback in case a new update turns out to be broken. If you want the same behaviour for the surface kernel, run this command:
+     On Fedora, the last three versions of the stock kernel are kept around as a fallback in case a new update turns out to be broken. If you want the same behaviour for the surface kernel, run the following command.
+
+     **Note**: This is **not** recommended as it can lead to unnormal behaviour by the package manager. Unless you know what you are doing you should only keep one version of the surface kernel around, and use the up to 4 stock kernels as a backup.
      ```
      sudo dnf config-manager --save --setopt='installonlypkgs=installonlypkg(kernel-surface)'
      ```

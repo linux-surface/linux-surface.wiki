@@ -3,7 +3,7 @@
   - get help getting things working
 - linux-surface/community ([Gitter](https://gitter.im/linux-surface/community), [Matrix](https://matrix.to/#/#gitter_linux-surface=2Fcommunity:matrix.org))
   - general
-- ##linux-surface ([IRC](https://webchat.freenode.net), [Matrix](https://matrix.to/#/#freenode_##linux-surface:matrix.org))
+- ##linux-surface ([IRC](https://webchat.freenode.net/##linux-surface), [Matrix](https://matrix.to/#/#freenode_##linux-surface:matrix.org))
   - linux-surface development
 ## Support for other Distributions
 

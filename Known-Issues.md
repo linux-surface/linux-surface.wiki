@@ -47,6 +47,33 @@ Link to issues (including script to disable ASPM)
 
 However, on my(@kitakar5525) SB1, there is no need to do so. We don't know yet why some devices need it disabled and some other devices don't need it disabled.
 
+#### Script-based method (which uses `setpci` internally): works with all versions of the kernel
+Take a look at those links to issues above.
+
+#### sysfs method: works with kernel 5.5 and later
+With kernel 5.5 and later, working with ASPM is much easier.
+
+See ASPM state of wifi device:
+```bash
+# example: my(@kitakar5525) Surface 3 default values
+$ grep . /sys/bus/pci/drivers/mwifiex_pcie/0000:0?:00.0/link/*
+/sys/bus/pci/drivers/mwifiex_pcie/0000:01:00.0/link/clkpm:1
+/sys/bus/pci/drivers/mwifiex_pcie/0000:01:00.0/link/l0s_aspm:1
+/sys/bus/pci/drivers/mwifiex_pcie/0000:01:00.0/link/l1_1_aspm:1
+/sys/bus/pci/drivers/mwifiex_pcie/0000:01:00.0/link/l1_1_pcipm:1
+/sys/bus/pci/drivers/mwifiex_pcie/0000:01:00.0/link/l1_2_aspm:1
+/sys/bus/pci/drivers/mwifiex_pcie/0000:01:00.0/link/l1_2_pcipm:1
+/sys/bus/pci/drivers/mwifiex_pcie/0000:01:00.0/link/l1_aspm:1
+```
+
+On my(@kitakar5525) S3, disabling ASPM L1 state is needed. So, write '0' to `link/l1_aspm`:
+```bash
+echo 0 | sudo tee /sys/bus/pci/drivers/mwifiex_pcie/0000:0?:00.0/link/l1_aspm
+```
+
+References:
+- https://www.kernel.org/doc/Documentation/ABI/testing/sysfs-bus-pci
+
 ## Eraser doesn't work
 
 Update to libinput 1.15.0 which [includes the fix](https://gitlab.freedesktop.org/libinput/libinput/commit/d20bbfa5cb56e8bc47da4a7a9ff8fe548514d2ac). You may have to manually build the package if it's not available yet for your distribution.

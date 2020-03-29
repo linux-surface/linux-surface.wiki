@@ -47,6 +47,8 @@ Link to issues (including script to disable ASPM)
 
 However, on my(@kitakar5525) SB1, there is no need to do so. We don't know yet why some devices need it disabled and some other devices don't need it disabled.
 
+**Note:** if you're going to disable (some) ASPM states, make sure to re-enable before suspend (to achieve S0ix, longer battery life).
+
 #### Script-based method (which uses `setpci` internally): works with all versions of the kernel
 Take a look at those links to issues above.
 

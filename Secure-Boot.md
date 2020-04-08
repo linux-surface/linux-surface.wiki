@@ -21,6 +21,8 @@ You can find the corresponding public key here: [`linux-surface/linux-surface/ke
 If you use/plan to use secure boot, please make sure that you have enrolled this key before attempting to boot the signed kernel.
 To help you enroll this key, we provide packages (`linux-surface-secureboot-mok` for Debian and Arch Linux based distributions or `linux-surface-secureboot` for Fedora based distributions) in the corresponding [[package repositories|Package-Repositories]], which install the key and guide you through the enrollment process.
 
+If you use Arch, or one of its derivates, you have to setup secureboot first, before you can enroll the linux-surface key. You need to install a signed `shim` binary from the AUR, generate a custom keypair to sign the bootloader with and enroll it before installing `linux-surface-secureboot-mok`. Please refer to the Arch Wiki entry about [secureboot](https://wiki.archlinux.org/index.php/Secure_Boot#shim) for more information.
+
 ### Manually Enrolling a Public Key
 
 To manually enroll a public key, we recommend using the `mokutil` tool (install `mokutil-git` for Arch Linux).

@@ -51,15 +51,26 @@ The recommended route uses package repositories:
 
    - For Arch:
      ```
-     sudo pacman -S linux-surface-headers linux-surface surface-ipts-firmware linux-surface-secureboot-mok
+     sudo pacman -S linux-surface-headers linux-surface surface-ipts-firmware
      ```
+     If you have Secure Boot set up, run this command for installing the signing key for linux-surface:
+     ```
+     sudo pacman -S linux-surface-secureboot-mok
+     ```
+     Do **not** run it if you don't have Secure Boot setup (i.e. if the stock kernel boots with Secure Boot set to "Microsoft + 3rd Party" in the UEFI)
+
      _Note:_ You will need an AUR helper (e.g. `yay`) to install the `linux-surface-secureboot-mok` package due to dependencies in AUR.
      You will also need an AUR helper if you plan to install the `libwacom-surface`, `surface-dtx-daemon`, or `surface-control` packages as they are provided via AUR.
 
    - For Debian:
      ```
-     sudo apt-get install linux-headers-surface linux-image-surface linux-libc-dev-surface surface-ipts-firmware linux-surface-secureboot-mok libwacom-surface
+     sudo apt-get install linux-headers-surface linux-image-surface linux-libc-dev-surface surface-ipts-firmware libwacom-surface
      ```
+     If your distribution supports Secure Boot, run this command for installing the signing key for linux-surface:
+     ```
+     sudo apt-get install linux-surface-secureboot-mok
+     ```
+     Do **not** run it if your distro doesn't support Secure Boot (i.e. if the stock kernel boots with Secure Boot set to "Microsoft + 3rd Party" in the UEFI)
 
    - For Fedora:
      ```

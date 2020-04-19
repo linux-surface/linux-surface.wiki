@@ -36,7 +36,7 @@ After commit [linux-surface/kernel@264427b](https://github.com/linux-surface/ker
   (Assuming that marvell wifi device name is `mlan0` and iw executable is located under `/usr/bin/`)
 
 ## mwifiex: module crashing
-### ASPM related issue (S3, SP5, and ???)
+### ASPM related issue (S3, SP3, SP5, and ???)
 
 If you are sure you have disabled wifi power_save but still mwifiex module crashes, try disabling some ASPM states for the wifi device.
 At least disabling ASPM L1 state is needed for my(@kitakar5525) Surface 3.

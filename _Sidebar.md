@@ -15,4 +15,4 @@
   - [[Surface Pro 7|Surface-Pro-7]]
 - [[Links and Associated Projects|Links-and-Associated-Projects]]
 - [[Testers and Contributing|Testers-and-Contributing]]
-- [[Known Issues|Known-Issues]]
+- [[Known Issues / FAQ|Known-Issues-and-FAQ]]

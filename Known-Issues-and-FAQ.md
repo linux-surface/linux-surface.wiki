@@ -175,3 +175,17 @@ So, a crash may happen in a different way (*after some use* or *immediately*) de
 
 Link to issue:
 - https://github.com/jakeday/linux-surface/issues/374
+
+## v5.6+: Only single-touch OR stylus works
+
+Unfortunately, the old IPTS driver does not work with the newer kernels, which forces us to implement a new driver.
+This means that, at the moment and on the latest kernels, only either stylus or single-touch mode works.
+If you want full touch and pen support, you should use the 4.19 LTS kernel for now.
+
+By default, the new driver is in "stylus" mode.
+You can switch between the two modes via the `singletouch` parameter, i.e. load the `ipts` module with `singletouch=y` to enable single-touch mode (e.g. run `sudo modprobe -r ipts && sudo modprobe ipts singletouch=y`).
+You can permanently change the mode by creating a new file `/etc/modprobe.d/ipts.conf` and adding
+```
+options ipts singletouch=y
+```
+For a simple script to change the mode, have a look at https://gist.github.com/StollD/52383a9e67a2dc8738348a8fb926db42.

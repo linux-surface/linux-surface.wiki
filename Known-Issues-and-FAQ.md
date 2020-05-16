@@ -132,31 +132,6 @@ esac
 #   change.
 ```
 
-## v4.19: IPTS (touchscreen driver) stops working (SP4 and SB1)
-### `no_feedback` parameter
-
-*This section applies to IPTS driver on 4.19 LTS kernel (that uses GuC submission). Not applicable to IPTS driver on 5.4+ kernels (that avoids using GuC submission)*
-
-The parameter `no_feedback` was introduced to fix touch input crashing *after some use* on some SP4/SB1.
-Currently, the parameter is enabled (`no_feedback=1`) by default on SP4/SB1.
-
-Later, it's reported that on some other SP4/SB1, enabling that parameter breaks touch input *immediately*.
-
-If your touch input stops working with the default parameter value, try changing the value using the following commands:
-```bash
-sudo modprobe -r ipts_surface
-sudo modprobe -r intel_ipts
-sudo modprobe intel_ipts no_feedback=0 # or no_feedback=1
-sudo modprobe ipts_surface
-```
-
-To make it permanent, take a look at archwiki (useful to other distribution users, of course!): https://wiki.archlinux.org/index.php/Kernel_module#Setting_module_options
-
-So, a crash may happen in a different way (*after some use* or *immediately*) depending on some device setup difference, but we can't figure out the difference yet.
-
-Link to issue:
-- https://github.com/jakeday/linux-surface/issues/374
-
 ## v5.6+: Only single-touch OR stylus works
 
 Unfortunately, the old IPTS driver does not work with the newer kernels, which forces us to implement a new driver.

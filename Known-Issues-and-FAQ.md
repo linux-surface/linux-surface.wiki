@@ -12,7 +12,7 @@ lsmod | grep -i mwifiex
 ```
 If you get back any matches, your device is probably affected.
 
-Since commit [linux-surface/kernel@7182ea0b4b5e9a](https://github.com/linux-surface/kernel/commit/7182ea0b4b5e9a089b5eef094501113b4556e4e4), power_save is disallowed by default. There have been many reports that configuring powr_save from userspace tools is not so reliable. Now, no need to configure manually.
+Since commit [linux-surface/kernel@7182ea0b4b5e9a](https://github.com/linux-surface/kernel/commit/7182ea0b4b5e9a089b5eef094501113b4556e4e4), power_save is disallowed by default. There have been many reports that configuring powr_save from userspace tools is not so reliable. Now, no need to configure it manually.
 
 If you want to try to allow power_save, pass `allow_ps_mode=Y` parameter to the mwifiex driver. This only allows it to be enabled. To actually enable it, run `sudo iw dev $devname set power_save on` or by any other tools and check if it's actually enabled by `sudo cat /sys/kernel/debug/mwifiex/mlan0/debug | grep "ps_"`
 

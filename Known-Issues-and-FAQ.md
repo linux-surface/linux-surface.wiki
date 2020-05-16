@@ -16,6 +16,16 @@ Since commit [linux-surface/kernel@7182ea0b4b5e9a](https://github.com/linux-surf
 
 If you want to try to allow power_save, pass `allow_ps_mode=Y` parameter to the mwifiex driver. This only allows it to be enabled. To actually enable it, run `sudo iw dev $devname set power_save on` or by any other tools and check if it's actually enabled by `sudo cat /sys/kernel/debug/mwifiex/mlan0/debug | grep "ps_"`
 
+### Disable bluetooth
+
+If the connection is still unstable after disabling power_save, you can try to disable bluetooth. Either disable the functionality in the UEFI setup, disable it through your desktop environment, or use `bluetoothctl`:
+
+```bash
+$ bluetoothctl power off
+```
+
+After doing so, your connection stability should improve vastly. But you will loose bluetooth functionality. Not all devices and / or networks appear to have this issue, so check if it works for you with bluetooth enabled first.
+
 ## mwifiex: module crashing
 ### ASPM related issue (S3, SP3, SP5, and ???)
 

@@ -19,10 +19,9 @@ If you want to try to allow power_save, pass `allow_ps_mode=Y` parameter to the 
 ## mwifiex: module crashing
 ### ASPM related issue (S3, SP3, SP5, and ???)
 
-If you are sure you have disabled wifi power_save but still mwifiex module crashes, try disabling some ASPM states for the wifi device.
-At least disabling ASPM L1 state is needed for my(@kitakar5525) Surface 3.
+If you're sure that wifi power_save is disabled but the mwifiex module still crashes, try disabling some ASPM states on your wifi device. my (@kitakar5525) Surface 3 needs at least ASPM L1 state disabled.
 
-However, on my(@kitakar5525) SB1, there is no need to do so. We don't know yet why some devices need it disabled and some other devices don't need it disabled.
+However, on my (@kitakar5525) SB1, this is not necessary at all if power_save is disabled. It's still unclear why some devices need it disabled and some don't need.
 
 **Note:** if you're going to disable ASPM L1 state, make sure to re-enable it before suspend (to achieve S0ix, longer battery life).
 

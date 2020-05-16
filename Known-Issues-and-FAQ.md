@@ -22,18 +22,38 @@ If you want to try to allow power_save, pass `allow_ps_mode=Y` parameter to the 
 If you are sure you have disabled wifi power_save but still mwifiex module crashes, try disabling some ASPM states for the wifi device.
 At least disabling ASPM L1 state is needed for my(@kitakar5525) Surface 3.
 
-Link to issues (including script to disable ASPM)
-- https://github.com/jakeday/linux-surface/issues/456#issuecomment-550276156
-- https://github.com/jakeday/linux-surface/issues/572#issuecomment-542115727
-
 However, on my(@kitakar5525) SB1, there is no need to do so. We don't know yet why some devices need it disabled and some other devices don't need it disabled.
 
-**Note:** if you're going to disable (some) ASPM states, make sure to re-enable before suspend (to achieve S0ix, longer battery life).
+**Note:** if you're going to disable ASPM L1 state, make sure to re-enable it before suspend (to achieve S0ix, longer battery life).
 
-#### Script-based method (which uses `setpci` internally): works with all versions of the kernel
-Take a look at those links to issues above.
+<details><summary>Script-based method (which uses `setpci` internally): works with all versions of the kernel</summary>
+<p>
 
-#### sysfs method: works with kernel 5.5 and later
+The Linux Wireless wiki has a handy script to configure ASPM per device: https://wireless.wiki.kernel.org/en/users/documentation/aspm#enabling_aspm_with_enable_aspm
+(I recommend reading the entire page)
+
+Use that script to disable some ASPM states (unlike the original script purpose).
+For example, `ROOT_COMPLEX` and `ENDPOINT` for Surface 3 are the following:
+```bash
+ROOT_COMPLEX="00:1c.0"
+ENDPOINT="01:00.0"
+```
+You can use `lspci` to get those locations.
+```bash
+# on Surface 3
+$ lspci -nnvt | grep "Marvell"
+           +-1c.0-[01]----00.0  Marvell Technology Group Ltd. 88W8897 [AVASTAR] 802.11ac Wireless [11ab:2b38]
+```
+Also, set the `ASPM_SETTING` value as described in the script.
+
+Note: as of 2020-05-17, the link to the script in the above link seems to be down. You can use Wayback Machine.
+
+</p>
+</details>
+
+<details><summary>sysfs method: works with kernel 5.5 and later</summary>
+<p>
+
 With kernel 5.5 and later, working with ASPM is much easier.
 
 See ASPM state of wifi device:
@@ -56,6 +76,13 @@ echo 0 | sudo tee /sys/bus/pci/drivers/mwifiex_pcie/0000:0?:00.0/link/l1_aspm
 
 References:
 - https://www.kernel.org/doc/Documentation/ABI/testing/sysfs-bus-pci
+
+</p>
+</details>
+
+Link to issues for reference.
+- https://github.com/jakeday/linux-surface/issues/456#issuecomment-550276156
+- https://github.com/jakeday/linux-surface/issues/572#issuecomment-542115727
 
 ## Eraser doesn't work
 

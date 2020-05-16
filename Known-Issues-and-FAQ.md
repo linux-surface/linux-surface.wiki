@@ -1,5 +1,7 @@
 ## mwifiex: wifi connection issues
 
+### power_save
+
 It's a known issue on Marvell PCIe 88W8897 chip that wifi power_save causes connection instability at least on 5GHz AP.
 ("connection instability" here means not crash, but networking stop, like ping not responding.)
 
@@ -10,30 +12,9 @@ lsmod | grep -i mwifiex
 ```
 If you get back any matches, your device is probably affected.
 
-After commit [linux-surface/kernel@264427b](https://github.com/linux-surface/kernel/commit/264427bb5816c913a1abab9de59639eec299d972#diff-b645af90396992a038c24ef0d70bd262), wifi power_save value is no longer automatically configured and you have to adjust it manually:
+Since commit [linux-surface/kernel@7182ea0b4b5e9a](https://github.com/linux-surface/kernel/commit/7182ea0b4b5e9a089b5eef094501113b4556e4e4), power_save is disallowed by default. There have been many reports that configuring powr_save from userspace tools is not so reliable. Now, no need to configure manually.
 
-- If you use NetworkManager:
-  create a file under `/etc/NetworkManager/conf.d/99-surface.conf` with the following contents:
-  ```
-  [connection]
-  wifi.powersave = 2
-  
-  [device]
-  wifi.scan-rand-mac-address=false
-  ```
-
-- If you don't use NetworkManager:
-  ```bash
-  # run command like this to disable wifi powersave after startup/suspend
-  sudo iw dev mlan0 set power_save off
-  ```
-
-  To automate this, create a udev rule. Make a file under `/etc/udev/rules.d/81-marvell-wifi-powersave-off.rules` with following contents:
-  ```bash
-  # https://wiki.archlinux.org/index.php/Power_management#Network_interfaces
-  ACTION=="add", SUBSYSTEM=="net", KERNEL=="mlan*", RUN+="/usr/bin/iw dev $name set power_save off"
-  ```
-  (Assuming that marvell wifi device name is `mlan0` and iw executable is located under `/usr/bin/`)
+If you want to try to allow power_save, pass `allow_ps_mode=Y` parameter to the mwifiex driver. This only allows it to be enabled. To actually enable it, run `sudo iw dev $devname set power_save on` or by any other tools and check if it's actually enabled by `sudo cat /sys/kernel/debug/mwifiex/mlan0/debug | grep "ps_"`
 
 ## mwifiex: module crashing
 ### ASPM related issue (S3, SP3, SP5, and ???)

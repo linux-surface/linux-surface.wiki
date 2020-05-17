@@ -27,7 +27,7 @@ $ bluetoothctl power off
 After doing so, your connection stability should improve vastly. But you will loose bluetooth functionality. Not all devices and / or networks appear to have this issue, so check if it works for you with bluetooth enabled first.
 
 ## mwifiex: module crashing
-### ASPM related issue (S3, SP3, SP5, and ???)
+### ASPM related issue
 
 If you're sure that wifi power_save is disabled but the mwifiex module still crashes, try disabling some ASPM states on your wifi device. Surface 3 needs ASPM L1 state disabled.
 

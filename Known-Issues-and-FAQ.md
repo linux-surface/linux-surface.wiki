@@ -37,6 +37,7 @@ Reportedly,
 - SP6 needs only L0s disabled 
 - (@kitakar5525) SB1 doesn't need any states disabled. However, interestingly, ignoring LTR values or resetting bridge of wifi suddenly started causing crashes.
 - SB2 doesn't need any states disabled
+- reported that SP3 also needs ASPM disabled. TODO(@kitakar5525): what exact state? if you know, edit here.
 - ??? (add here about your device!)
 
 <details><summary>Script-based method (which uses `setpci` internally): works with all versions of the kernel</summary>

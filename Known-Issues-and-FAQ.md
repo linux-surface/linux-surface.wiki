@@ -33,7 +33,7 @@ If you're sure that wifi power_save is disabled but the mwifiex module still cra
 
 Reportedly,
 - S3 needs L1 disabled
-- SP5 needs L1.2 disabled 
+- SP5 needs L1.2 (which is one of the L1 substates) disabled 
 - SP6 needs only L0s disabled 
 - SB1/SB2 don't need any states disabled. However, interestingly, ignoring LTR values or resetting bridge of wifi suddenly started causing crashes on SB1.
 
@@ -57,7 +57,8 @@ $ lspci -nnvt | grep "Marvell"
 ```
 Also, set the `ASPM_SETTING` value as described in the script.
 
-Note: as of 2020-05-17, the link to the script in the above link seems to be down. You can use Wayback Machine.
+Note 1: as of 2020-05-17, the link to the script in the above link seems to be down. You can use Wayback Machine.
+Note 2: You can't configure L1 substates by this method. You need to disable L1 to do so; its substates will be also disabled accordingly.
 
 </p>
 </details>
@@ -79,6 +80,7 @@ $ grep . /sys/bus/pci/drivers/mwifiex_pcie/0000:0?:00.0/link/*
 /sys/bus/pci/drivers/mwifiex_pcie/0000:01:00.0/link/l1_2_pcipm:1
 /sys/bus/pci/drivers/mwifiex_pcie/0000:01:00.0/link/l1_aspm:1
 ```
+(`l1_2` here means L1.2, and so is `l1_1`)
 
 On my(@kitakar5525) S3, disabling ASPM L1 state is needed. So, write '0' to `link/l1_aspm`:
 ```bash
@@ -91,7 +93,7 @@ References:
 </p>
 </details>
 
-**Note 1:** If you're going to disable ASPM L1 state, make sure to re-enable it before suspend (to achieve S0ix, longer battery life).
+**Note 1:** If you're going to disable ASPM L1 state, make sure to re-enable it before suspend (to achieve S0ix, longer battery life). (Reportedly, disabling L1 substates doesn't affect. Only L1 matters.)
 **Note 2:** Those two methods don't persist across boots, so configure ASPM on every boot.
 
 Link to issues for reference.

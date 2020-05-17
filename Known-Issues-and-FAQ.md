@@ -36,6 +36,7 @@ Reportedly,
 - SP5 needs L1.2 (which is one of the L1 substates) disabled 
 - SP6 needs only L0s disabled 
 - SB1/SB2 don't need any states disabled. However, interestingly, ignoring LTR values or resetting bridge of wifi suddenly started causing crashes on SB1.
+- ??? (add here about your device)
 
 <details><summary>Script-based method (which uses `setpci` internally): works with all versions of the kernel</summary>
 <p>

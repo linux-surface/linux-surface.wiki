@@ -29,11 +29,13 @@ After doing so, your connection stability should improve vastly. But you will lo
 ## mwifiex: module crashing
 ### ASPM related issue (S3, SP3, SP5, and ???)
 
-If you're sure that wifi power_save is disabled but the mwifiex module still crashes, try disabling some ASPM states on your wifi device. my (@kitakar5525) Surface 3 needs at least ASPM L1 state disabled.
+If you're sure that wifi power_save is disabled but the mwifiex module still crashes, try disabling some ASPM states on your wifi device. Surface 3 needs ASPM L1 state disabled.
 
-However, on my (@kitakar5525) SB1, this is not necessary at all if power_save is disabled. It's still unclear why some devices need it disabled and some don't need.
-
-**Note:** if you're going to disable ASPM L1 state, make sure to re-enable it before suspend (to achieve S0ix, longer battery life).
+Reportedly,
+- S3 needs L1 disabled
+- SP5 needs L1.2 disabled 
+- SP6 needs only L0s disabled 
+- SB1/SB2 don't need any states disabled. However, interestingly, ignoring LTR values or resetting bridge of wifi suddenly started causing crashes on SB1.
 
 <details><summary>Script-based method (which uses `setpci` internally): works with all versions of the kernel</summary>
 <p>
@@ -88,6 +90,9 @@ References:
 
 </p>
 </details>
+
+**Note 1:** If you're going to disable ASPM L1 state, make sure to re-enable it before suspend (to achieve S0ix, longer battery life).
+**Note 2:** Those two methods don't persist across boots, so configure ASPM on every boot.
 
 Link to issues for reference.
 - https://github.com/jakeday/linux-surface/issues/456#issuecomment-550276156

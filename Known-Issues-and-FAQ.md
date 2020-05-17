@@ -2,7 +2,7 @@
 
 ### power_save
 
-It's a known issue on Marvell PCIe 88W8897 chip that wifi power_save causes connection instability especially on 5GHz AP, then causes fw crashing (`Firmware wakeup failure`) eventually.
+It's a known issue on Marvell PCIe 88W8897 chip that wifi power_save causes connection instability especially on 5GHz AP, then causes fw crashing (`Firmware wakeup failed`) eventually.
 
 Firstly, check if your device is using a Marvell chip:
 

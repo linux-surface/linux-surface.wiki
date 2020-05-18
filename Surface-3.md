@@ -40,4 +40,14 @@ See also: https://github.com/linux-surface/kernel/pull/29
 
 When `i915` driver is built-in, display backlight adjustment is broken (always maximum brightness). To avoid this issue, if you build kernels yourself with config other than the one from distros supported by linux-surface (Arch/Debian/Fedora), check if `i915` is enabled as module (`CONFIG_DRM_I915=m`) until this issue is fixed.
 
-References: https://gitlab.freedesktop.org/drm/intel/issues/26
+For reference, on `5.6.13-arch1-1-surface` where adjustment works, the related kernel config that is pointed out [1] is like this:
+```bash
+CONFIG_PWM=y
+CONFIG_PWM_CRC=y
+CONFIG_I2C_DESIGNWARE_PLATFORM=y
+CONFIG_I2C_DESIGNWARE_PCI=m
+CONFIG_INTEL_SOC_PMIC=y
+CONFIG_DRM_I915=m
+```
+
+[1] https://gitlab.freedesktop.org/drm/intel/issues/26

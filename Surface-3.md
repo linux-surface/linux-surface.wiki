@@ -49,5 +49,6 @@ CONFIG_I2C_DESIGNWARE_PCI=m
 CONFIG_INTEL_SOC_PMIC=y
 CONFIG_DRM_I915=m
 ```
+(`CONFIG_I2C_DESIGNWARE_PCI` is `m` but still works)
 
 [1] https://gitlab.freedesktop.org/drm/intel/issues/26

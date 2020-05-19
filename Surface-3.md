@@ -76,3 +76,6 @@ Related commits:
 (There is the other enhancement for some Cherry Trail devices on v4.20:)
 - [torvalds/linux@1688c8717118f3](https://github.com/torvalds/linux/commit/1688c8717118f37191d824862a006c8373d261de) ("pwm: lpss: Add ACPI HID for second PWM controller on Cherry Trail devices") \
 But turned out that this commit is not needed for Surface 3. For details, take a look at [this comment](https://github.com/linux-surface/kernel/pull/49#issuecomment-626619993).
+
+References:
+- https://bugzilla.kernel.org/show_bug.cgi?id=196861#c8

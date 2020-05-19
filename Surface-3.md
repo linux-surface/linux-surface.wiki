@@ -103,3 +103,15 @@ But turned out that this commit is not needed for Surface 3. For details, take a
 
 References:
 - https://bugzilla.kernel.org/show_bug.cgi?id=196861#c8
+
+### (OLD) Internal display not configurable other than by `xrandr` on kernels below `v4.19.13`
+
+<details><summary>click to expand</summary>
+<p>
+
+The internal display shows up on `xrandr`, but not on GNOME settings `Display` section. What is worse, Chromium OS can't use it on kernels below `v4.19.13`.
+
+This issue was fixed exactly after `v4.19.13`. Now it appears on GNOME settings `Display` section. Chromium OS can now use it correctly. I am not sure what commit fixed this issue; if you know, edit here!
+
+</p>
+</details>

@@ -37,3 +37,18 @@ I found a similar issues on another NVMe disk:
 
 </p>
 </details>
+
+### (Upstream kernels) mwifiex: wifi not working after second s2idle
+
+<details><summary>click to expand</summary>
+<p>
+
+As of writing, mwifiex will crash after second suspend (s2idle). This issue is fixed on linux-surface kernels. If you need to try upstream kernels, I left note below.
+
+Disable d3cold on wifi:
+```bash
+echo 0 | sudo tee "/sys/bus/pci/devices/0000:03:00.0/d3cold_allowed" # wifi is located at `03:00.0` on SB1
+```
+
+</p>
+</details>

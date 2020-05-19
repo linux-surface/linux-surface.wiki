@@ -5,3 +5,30 @@ take a look at https://github.com/jakeday/linux-surface/issues/554
 ### dGPU not working
 
 take a look at https://github.com/linux-surface/linux-surface/issues/93
+
+### (Upstream kernels below 5.3) NVMe SSD not working after second s2idle
+
+<details><summary>click to expand</summary>
+<p>
+
+If you have Toshiba NVMe disk, you may need to disable D3 state of the disk to avoid SSD not working after second suspend (s2idle).
+Fixes are available after upstream v5.3. Also linux-surface backported patches for v4.19, so if you use linux-surface kernel, this issue is already fixed on v4.19 kernels, too.
+
+If you need to try upstream kernels below v5.3, I left note below. \
+Check if your SSD is Toshiba one:
+```bash
+lspci -nn | grep -i toshiba
+02:00.0 Non-Volatile memory controller [0108]: Toshiba America Info Systems NVMe Controller [1179:010f] (rev 01)
+
+sudo smartctl -a /dev/nvme0 | grep -e "Model Number:" -e "Firmware Version:"
+Model Number:                       THNSN5512GPU7 TOSHIBA
+Firmware Version:                   57MS4109
+```
+
+If so, disable d3cold:
+```bash
+echo 0 | sudo tee "/sys/bus/pci/devices/0000:02:00.0/d3cold_allowed" # nvme is located at `02:00.0` on SB1
+```
+
+</p>
+</details>

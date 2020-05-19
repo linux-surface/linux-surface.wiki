@@ -43,7 +43,7 @@ I found a similar issues on another NVMe disk:
 <details><summary>click to expand</summary>
 <p>
 
-As of writing, mwifiex will crash after second suspend (s2idle). This issue is fixed on linux-surface kernels. If you need to try upstream kernels, I left note below.
+As of writing, mwifiex will crash after second suspend (s2idle) on upstream kernels. This issue is fixed on linux-surface kernels. If you need to try upstream kernels, I left note below.
 
 Disable d3cold on wifi:
 ```bash

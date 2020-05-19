@@ -6,6 +6,7 @@
   - [[Secure Boot|Secure-Boot]]
   - [[Utilities and Packages|Utilities-and-Packages]]
 - [[Supported Devices and Features|Supported-Devices-and-Features]]
+  - [[Surface Book|Surface-Book]]
   - [[Surface Book 2|Surface-Book-2]]
   - [[Surface Laptop 2|Surface-Laptop-2]]
   - [[Surface Laptop 3|Surface-Laptop-3]]

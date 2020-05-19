@@ -11,7 +11,7 @@ lsmod | grep -i mwifiex
 ```
 If you get back any matches, your device is probably affected.
 
-Since commit [linux-surface/kernel@7182ea0b4b5e9a](https://github.com/linux-surface/kernel/commit/7182ea0b4b5e9a089b5eef094501113b4556e4e4), power_save is disallowed by default. There have been many reports that configuring powr_save from userspace tools is not so reliable. Now, no need to configure it manually.
+Since commit [linux-surface/kernel@7182ea0b4b5e9a](https://github.com/linux-surface/kernel/commit/7182ea0b4b5e9a089b5eef094501113b4556e4e4), power_save is disallowed by default. There have been many reports that configuring powr_save from userspace tools (e.g. via NetworkManager config file or udev rule) is not so solid. Now, no need to configure it manually.
 
 To check if power_save is disabled:
 ```bash

@@ -30,5 +30,10 @@ If so, disable d3cold:
 echo 0 | sudo tee "/sys/bus/pci/devices/0000:02:00.0/d3cold_allowed" # nvme is located at `02:00.0` on SB1
 ```
 
+References: \
+I found a similar issues on another NVMe disk:
+- [196907 – [Regression] s2idle does not work with PC300 NVMe SK hynix 512GB - Dell XPS 13 9360](https://bugzilla.kernel.org/show_bug.cgi?id=196907)
+- [199689 – s2idle does not work in Dell XPS 9370](https://bugzilla.kernel.org/show_bug.cgi?id=199689)
+
 </p>
 </details>

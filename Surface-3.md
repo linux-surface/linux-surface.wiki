@@ -52,3 +52,27 @@ CONFIG_DRM_I915=m
 (`CONFIG_I2C_DESIGNWARE_PCI` is `m` but still works)
 
 [1] https://gitlab.freedesktop.org/drm/intel/issues/26
+
+### S0ix states
+
+S0ix states on suspend (s2idle) works since v4.20 (and after v4.19.36 regarding v4.19 series). \
+For example, after suspend:
+```bash
+$ cat /sys/devices/system/cpu/cpuidle/low_power_idle_cpu_residency_us
+30
+
+$ sudo cat /sys/kernel/debug/pmc_atom/sleep_state
+S0IR Residency:32us
+S0I1 Residency:11456us
+S0I2 Residency:96us
+S0I3 Residency:7991840us
+S0   Residency:135887456us
+```
+
+Related commits:
+- [torvalds/linux@49ad712afa88c5](https://github.com/torvalds/linux/commit/49ad712afa88c502831d37f7089d98eac441fb80) ("platform/x86: Add Intel AtomISP2 dummy / power-management driver")
+- and backported on `v4.19.36` as [gregkh/linux@cb09e99b9ad3eb](https://github.com/gregkh/linux/commit/cb09e99b9ad3eb8aef7185747938ef815386fb59)
+
+(There is the other enhancement for some Cherry Trail devices on v4.20:)
+- [torvalds/linux@1688c8717118f3](https://github.com/torvalds/linux/commit/1688c8717118f37191d824862a006c8373d261de) ("pwm: lpss: Add ACPI HID for second PWM controller on Cherry Trail devices") \
+But turned out that this commit is not needed for Surface 3. For details, take a look at [this comment](https://github.com/linux-surface/kernel/pull/49#issuecomment-626619993).

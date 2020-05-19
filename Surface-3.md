@@ -36,6 +36,30 @@ In such a case, sound and surface3-wmi drivers will not work with the upstream k
 
 See also: https://github.com/linux-surface/kernel/pull/29
 
+<details><summary>Updating firmware with DMI-broken Surface 3</summary>
+<p>
+
+On Windows, firmware updates are usually done via Windows Update. However, DMI-broken Surface 3 will be recognized as "OEMB", not "Surface 3". Therefore, it can't be updated in the usual way.
+
+Get firmware update MSI installer from Microsoft:
+- [Download drivers and firmware for Surface](https://support.microsoft.com/en-us/help/4023482/surface-download-drivers-and-firmware-for-surface)
+
+At this point, you can't pass the product name check (it shows something like "your device is not Surface 3"). Edit the MSI installer. Using InstEd here.
+
+- InstEd->Tables->Property->InstallPrerequisites
+
+```diff
+# original string:
+-OSVersion=Win10;ProductName=Surface 3;SystemSKU=;OSBuild=18362;SystemModels=;SystemSKUs=Surface_3_ROW;PreventBitLockerNoSecureBoot=0
+
+# Replace `Surface 3` with `OEMB` and set `SystemSKUs` to empty.
+# So, it will look like this:
++OSVersion=Win10;ProductName=OEMB;SystemSKU=;OSBuild=18362;SystemModels=;SystemSKUs=;PreventBitLockerNoSecureBoot=0
+```
+
+</p>
+</details>
+
 ### (Display backlight adjustment): BYT/CHT: pwm vs i915 driver initialization order when i915 is builtin
 
 When `i915` driver is built-in, display backlight adjustment is broken (always maximum brightness). To avoid this issue, if you build kernels yourself with config other than the one from distros supported by linux-surface (Arch/Debian/Fedora), check if `i915` is enabled as module (`CONFIG_DRM_I915=m`) until this issue is fixed.

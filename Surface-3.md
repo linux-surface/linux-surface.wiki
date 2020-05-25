@@ -62,6 +62,9 @@ At this point, you can't pass the product name check (it shows something like "y
 
 ### (Display backlight adjustment): BYT/CHT: pwm vs i915 driver initialization order when i915 is builtin
 
+<details><summary>click to expand</summary>
+<p>
+
 When `i915` driver is built-in, display backlight adjustment is broken (always maximum brightness). To avoid this issue, if you build kernels yourself with config other than the one from distros supported by linux-surface (Arch/Debian/Fedora), check if `i915` is enabled as module (`CONFIG_DRM_I915=m`) until this issue is fixed.
 
 For reference, on `5.6.13-arch1-1-surface` where adjustment works, the related kernel config that is pointed out [1] is like this:
@@ -77,7 +80,13 @@ CONFIG_DRM_I915=m
 
 [1] https://gitlab.freedesktop.org/drm/intel/issues/26
 
+</p>
+</details>
+
 ### S0ix states
+
+<details><summary>click to expand</summary>
+<p>
 
 S0ix states on suspend (s2idle) works since v4.20 (and after v4.19.36 regarding v4.19 series). \
 For example, after suspend:
@@ -103,6 +112,9 @@ But turned out that this commit is not needed for Surface 3. For details, take a
 
 References:
 - https://bugzilla.kernel.org/show_bug.cgi?id=196861#c8
+
+</p>
+</details>
 
 ### (OLD) Internal display not configurable other than by `xrandr` on kernels below `v4.19.13`
 

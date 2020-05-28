@@ -3,6 +3,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 
 | GitHub Username                          | Device                   | Distribution | Desktop        |
 | ---------------------------------------- | ------------------------ | ------------ | -------------- |
+| [NickyTope](https://github.com/NickyTope) | Surface Book 3 (intel) | ubuntu/arch | xfce/bspwm |
 | [archseer](https://github.com/archseer)  | Surface Laptop 3 (Intel) | Arch Linux   | sway (Wayland) |
 | [benajminfaul2](https://github.com/benjaminfaul2) | Surface Pro 3 | Xubuntu 19.10 | Xfce 4.14 |
 | [chrismin13](https://github.com/chrismin13) | Surface Pro 4 | Manjaro | Gnome 3 |

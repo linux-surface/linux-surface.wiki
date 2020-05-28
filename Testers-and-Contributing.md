@@ -17,6 +17,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [RussH](https://github.com/russh) | Surface Pro 3 | KDE Neon 19.10 | KDE Plasma 5 |
 | [thebitstick](https://github.com/thebitstick) | Surface Go 4GB | Manjaro | GNOME 3 |
 | [sudosubin](https://github.com/sudosubin) | Surface Laptop 2 (Intel) | Ubuntu 18.04 | Cinnamon 4 |
+| [sphh](https://github.com/sphh) | Surface Pro 5 (2017) | Linux Mint 19.3 | Cinnamon |
 ### Contributing acpidumps
 
 You can also help out by submitting an acpidump [for devices we're still missing here](https://github.com/linux-surface/acpidumps).

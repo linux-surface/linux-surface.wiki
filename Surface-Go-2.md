@@ -23,4 +23,4 @@ The LTE version of the Surface Go 2 features the same _Qualcomm Snapdragon X16_ 
 [LTE / 4G / mobile support](https://github.com/jakeday/linux-surface/issues/306)
 
 ### Dual-Boot Linux and Windows
-Like the original Surface Go, the Surface Go 2 will not boot from _GRUB_ or _rEFInd_ after installing a Linux distribution alongside Windows 10. Use `efibootmgr` to set _GRUB_ or _rEFInd_ as the first boot option and to **disable** the _Windows Boot Manager_.
+Like the original Surface Go, the Surface Go 2 will not boot from _GRUB_ or _rEFInd_ after installing a Linux distribution alongside Windows 10. Use the `efibootmgr --bootorder` option to alter the boot order and set _GRUB_ or _rEFInd_ as the first boot option. Then **disable** the _Windows Boot Manager_ with the `efibootmgr --inactive` option. Both _GRUB_ and _rEFInd_ will auto-detect any Windows 10 installation and add it as a boot option in their boot menu.

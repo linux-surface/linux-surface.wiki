@@ -12,6 +12,7 @@
   - [[Surface Laptop 3|Surface-Laptop-3]]
   - [[Surface 3|Surface-3]]
   - [[Surface Go|Surface-Go]]
+  - [[Surface Go 2|Surface-Go-2]]
   - [[Surface Pro 4|Surface-Pro-4]]
   - [[Surface Pro 7|Surface-Pro-7]]
 - [[Links and Associated Projects|Links-and-Associated-Projects]]

@@ -3,7 +3,7 @@ This guide will take you through the process of installing Linux on a fresh Surf
 Some distribution-specific instructions also exist. You may want to look at one of the following repositories:
 
 - Gentoo: https://www.phuntoo.org/surface
-- NixOS: https://github.com/hpfr/dotfiles/tree/master/.config/nixos
+- NixOS: https://github.com/hpfr/system/blob/2e5b3b967b0436203d7add6adbd6b6f55e87cf3c/hosts/linux-surface.nix
 
 You should also read the [post-installation notes](#Post-Installation).
 

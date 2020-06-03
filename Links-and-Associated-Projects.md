@@ -16,8 +16,9 @@ Additional support for other distributions is provided by the following projects
   Fedora support.
 - https://www.phuntoo.org/surface
   Gentoo support.
+- https://github.com/hpfr/system/blob/2e5b3b967b0436203d7add6adbd6b6f55e87cf3c/hosts/linux-surface.nix NixOS overlay configuration
 - https://github.com/mexisme/nixos-hardware/tree/master/microsoft/surface
-  Preliminary NixOS support.
+  Preliminary nixos-hardware support.
 
 ## Tools and Utilities
 

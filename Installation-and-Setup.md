@@ -106,8 +106,8 @@ After you've completed the installation process described above, there are a few
   - Arch: `intel-ucode` or `amd-ucode`
 - **Each device comes with its own set of quirks that need some tweaking. Visit the [[Hardware|Supported-Devices-and-Features]] page, and look at your device's wiki page to find more instructions.**
 - You should set up and re-enable secure-boot. See the [[Secure Boot|Secure-Boot]] page for details.
-- If you're having problems with wifi randomly failing, check [this known issue](https://github.com/linux-surface/linux-surface/wiki/Known-Issues#mwifiex-wifi-connection-issues).
-- If you're having problems with bluetooth waking the device up from suspend [add a sleep script](https://github.com/linux-surface/linux-surface/wiki/Known-Issues#sleep-script).
+- If you're having problems with wifi randomly failing, check mwifiex related sections in [Known Issues and FAQ page](https://github.com/linux-surface/linux-surface/wiki/Known-Issues-and-FAQ).
+- If you're having problems with bluetooth waking the device up from suspend [add a sleep script](https://github.com/linux-surface/linux-surface/wiki/Known-Issues-and-FAQ#sleep-script).
 - You may want to look at the additional [[Utilities and Packages|Utilities-and-Packages]].
   - Install `libwacom-surface` for better stylus and touch support e.g. in Gnome
   - If using a Surface Book 2:

@@ -8,6 +8,7 @@
 - [[Supported Devices and Features|Supported-Devices-and-Features]]
   - [[Surface Book|Surface-Book]]
   - [[Surface Book 2|Surface-Book-2]]
+  - [[Surface Book 3|Surface-Book-3]]
   - [[Surface Laptop 2|Surface-Laptop-2]]
   - [[Surface Laptop 3|Surface-Laptop-3]]
   - [[Surface 3|Surface-3]]

@@ -1,6 +1,7 @@
 Devices supported by linux-surface:
 * [Surface Book](Surface-Book) (SB)
 * [Surface Book 2](Surface-Book-2) (SB2)
+* [Surface Book 3](Surface-Book-3) (SB3)
 * [Surface 3](Surface-3) (S3)
 * [Surface Go](Surface-Go) (SGO)
 * [Surface Go 2](Surface-Go-2) (SGO2)

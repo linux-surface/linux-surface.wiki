@@ -198,3 +198,8 @@ You can permanently change the mode by creating a new file `/etc/modprobe.d/ipts
 options ipts singletouch=y
 ```
 For a simple script to change the mode, have a look at https://gist.github.com/StollD/52383a9e67a2dc8738348a8fb926db42.
+
+## No right-click in Gnome with Type Cover
+
+Please install [Gnome Tweaks](https://wiki.gnome.org/Apps/Tweaks) via your distributions package manager.
+Start Tweaks and select _Keyboard & Mouse_ in the side panel. Scroll down to _Mouse Click Emulation_ and select _Area_.

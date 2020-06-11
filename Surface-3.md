@@ -1,3 +1,8 @@
+### Cameras not working
+
+Cameras (both front and rear) are not working.
+This issue is being tracked here: https://github.com/linux-surface/linux-surface/issues/209
+
 ### Touchscreen driver (surface3-spi)
 
 This driver is supported upstream, but known to be broken on some kernel config setup:

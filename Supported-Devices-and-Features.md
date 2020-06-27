@@ -37,7 +37,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Touchscreen      | ✓¹   | ✓¹    | ?     | ✓⁵   | ✓     | ✓     | ✓¹   | ✓¹    | ❌       | ✓⁶       | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ✓⁶    |
 |Pen              | ✓¹   | ✓¹    | ?     | ✓⁵   | ✓     | ✓     | ✓¹   | ✓¹    | ❌       | ❌      | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ❌    |
 |WiFi             | ✓    | ✓     | ✓     | ✓    | ✓     | ✓     | ✓    | ✓     | ✓        | ✓        | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     |
-|LTE              | N/A  | N/A   | N/A   | ?⁵   | ✓⁷    | ✓⁷    | N/A  | N/A   | N/A      | N/A      | N/A   | N/A   | N/A   | N/A   | N/A   | ✓⁷    | N/A   |
+|LTE              | N/A  | N/A   | N/A   | ?⁵   | ✓⁷    | ✓⁷    | N/A  | N/A   | N/A      | N/A      | N/A   | N/A   | N/A   | N/A   | ✓⁷    | N/A   | N/A   |
 |Bluetooth        | ✓    | ✓     | ✓     | ✓    | ✓     | ✓     | ✓    | ✓     | ✓        | ✓        | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     |
 |Speakers         | ✓    | ✓     | ✓     | ✓⁵   | ✓    | ✓      | ✓    | ✓     | ✓        | ✓        | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | 
 |Buttons          | ✓    | ✓     | ✓     | ✓    | ✓     | ✓     | ✓    | ✓     | ✓²       | ✓²       | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓²    |

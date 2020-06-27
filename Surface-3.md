@@ -25,6 +25,10 @@ But it seems that the relatively recent UEFI fiwmware is required
 
 See also: https://github.com/linux-surface/linux-surface/issues/60
 
+#### 2020-06-28 Update
+
+The driver is now upstream on v5.7 (https://github.com/torvalds/linux/blob/master/drivers/platform/x86/surface3_power.c)
+
 ### LTE models
 
 There are LTE models for S3. I (@kitakar5525) own LTE one but haven't tested if it's working. At least it's recognized and shown in GNOME Settings. If you know more about LTE support, Edit here!

@@ -58,3 +58,9 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ⁵ Visit Surface 3 page for details: [Surface 3](Surface-3)
 * ⁶ Requires linux-surface kernel 5.5+ (singletouch only)
 * ⁷ See [[this page|Surface-Go-2#enabling-the-lte-modem]] for setup information
+
+
+## Features provided by the Surface Aggregator Module
+
+Some features provided by the Surface Aggregator Module (specifically faster clipboard detachment, discrete GPU power control, and performance modes) may need additional configuration.
+For a documentation of those features and how to use them, please have a look at the [Surface Aggregator Module Wiki](https://github.com/linux-surface/surface-aggregator-module/wiki/Features#additional-information-for-features).

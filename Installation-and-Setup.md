@@ -57,7 +57,7 @@ The recommended route uses package repositories:
      ```
      sudo pacman -S linux-surface-secureboot-mok
      ```
-     Do **not** run it if you don't have Secure Boot setup (i.e. if the stock kernel boots with Secure Boot set to "Microsoft + 3rd Party" in the UEFI)
+     Do **not** run it if you don't have Secure Boot setup (i.e. only run it if the stock kernel boots with Secure Boot set to "Microsoft + 3rd Party" in the UEFI)
 
      _Note:_ You will need an AUR helper (e.g. `yay`) to install the `linux-surface-secureboot-mok` package due to dependencies in AUR.
      You will also need an AUR helper if you plan to install the `libwacom-surface`, `surface-dtx-daemon`, or `surface-control` packages as they are provided via AUR.
@@ -70,7 +70,7 @@ The recommended route uses package repositories:
      ```
      sudo apt-get install linux-surface-secureboot-mok
      ```
-     Do **not** run it if your distro doesn't support Secure Boot (i.e. if the stock kernel boots with Secure Boot set to "Microsoft + 3rd Party" in the UEFI)
+     Do **not** run it if your distro doesn't support Secure Boot (i.e. only run it if the stock kernel boots with Secure Boot set to "Microsoft + 3rd Party" in the UEFI)
 
    - For Fedora:
      ```

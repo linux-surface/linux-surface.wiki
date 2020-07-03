@@ -27,14 +27,14 @@ Cameras          | -                 | -
 * ³ Wifi is known to be unreliable when bluetooth is enabled. A workaround is to disable bluetooth in the BIOS.
 
 ### FAQ
-* Q: How to speed up detaching the keyboard after pressing the button?
+* **Q:** How to speed up detaching the keyboard after pressing the button?
   <br>
-  A: Install the [surface-dtx-daemon](https://github.com/linux-surface/surface-dtx-daemon). See [here](https://github.com/linux-surface/surface-aggregator-module/wiki/Clipboard-Detachment-for-Surface-Book-2-and-3) for more information.
+  **A:** Install the [surface-dtx-daemon](https://github.com/linux-surface/surface-dtx-daemon). See [here](https://github.com/linux-surface/surface-aggregator-module/wiki/Clipboard-Detachment-for-Surface-Book-2-and-3) for more information.
 
-* Q: How do I use the discrete GPU?
+* **Q:** How do I use the discrete GPU?
   <br>
-  A: Have a look at the [Surfae Aggregator Module Wiki](https://github.com/linux-surface/surface-aggregator-module/wiki/Discrete-GPU).
+  **A:** Have a look at the [Surfae Aggregator Module Wiki](https://github.com/linux-surface/surface-aggregator-module/wiki/Discrete-GPU).
 
-* Q: How do I prevent the dGPU from throttling?
+* **Q:** How do I prevent the dGPU from throttling?
   <br>
-  A: Change the performance mode. Consult the [Surfae Aggregator Module Wiki](https://github.com/linux-surface/surface-aggregator-module/wiki/Performance-Modes) for details. Note: This only works when the AC is connected.
+  **A:** Change the performance mode. Consult the [Surfae Aggregator Module Wiki](https://github.com/linux-surface/surface-aggregator-module/wiki/Performance-Modes) for details. Note: This only works when the AC is connected.

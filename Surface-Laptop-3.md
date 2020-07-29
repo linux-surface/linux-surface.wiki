@@ -44,13 +44,6 @@ Verify you have this issue with `dmesg | grep 'Direct firmware'`
     cd /lib/firmware
     sudo ln -s iwlwifi-Qu-c0-hr-b0-50.ucode iwlwifi-Qu-b0-hr-b0-50.ucode
 
-### system randomly hangs, still allowing mouse movement
-
-This seems to be caused by [various i915 issues upstream](https://github.com/linux-surface/linux-surface/issues/99) and might be fixed in 5.6.
-
-Some users report adding `intel_idle.max_cstate=1 i915.enable_dc=0` as an effective workaround. (Warning, only use temporarily as it [might increase power consumption](https://www.reddit.com/r/linuxquestions/comments/8u5gx5/what_does_intel_idlemax_cstate1_do_grub/))
-
-
 ## AMD
 
 ### WiFi firmware

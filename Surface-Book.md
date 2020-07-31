@@ -2,9 +2,17 @@
 
 take a look at https://github.com/jakeday/linux-surface/issues/554
 
-### dGPU not working
+### Controlling dGPU power state
 
-take a look at https://github.com/linux-surface/linux-surface/issues/93
+With kernels v5.7.11/v4.19.135 and later, the power state of the discrete GPU can be controlled via ACPI calls. Specifically, with the `acpi_call-dkms` (Arch Linux) / `acpi-call-dkms` (Ubuntu) package installed, run
+```sh
+echo "\_SB.PCI0.RP05.HGON" | sudo tee /proc/acpi/call
+```
+to turn on the dGPU and
+```sh
+echo "\_SB.PCI0.RP05.HGOF" | sudo tee /proc/acpi/call
+```
+to turn off the dGPU. By default the dGPU is off, this is controlled by the firmware.
 
 ### (Upstream kernels below 5.3) NVMe SSD not working after second s2idle
 

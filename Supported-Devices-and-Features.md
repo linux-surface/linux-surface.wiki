@@ -62,5 +62,5 @@ Not all features are supported equally on all devices. Please check the dedicate
 
 ## Features provided by the Surface Aggregator Module
 
-Some features provided by the Surface Aggregator Module (specifically faster clipboard detachment, discrete GPU power control, and performance modes) may need additional configuration.
+Some features provided by the Surface Aggregator Module (specifically faster clipboard detachment, discrete GPU power control on SB2/SB3, and performance modes) may need additional configuration.
 For a documentation of those features and how to use them, please have a look at the [Surface Aggregator Module Wiki](https://github.com/linux-surface/surface-aggregator-module/wiki/Features#additional-information-for-features).

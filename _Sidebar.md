@@ -16,6 +16,7 @@
   - [[Surface Go 2|Surface-Go-2]]
   - [[Surface Pro 4|Surface-Pro-4]]
   - [[Surface Pro 7|Surface-Pro-7]]
+  - [[Surface Dock|Surface-Dock]]
 - [[Links and Associated Projects|Links-and-Associated-Projects]]
 - [[Testers and Contributing|Testers-and-Contributing]]
 - [[Known Issues / FAQ|Known-Issues-and-FAQ]]

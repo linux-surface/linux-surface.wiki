@@ -19,7 +19,8 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [thebitstick](https://github.com/thebitstick) | Surface Go 4GB | Manjaro | GNOME 3 |
 | [sudosubin](https://github.com/sudosubin) | Surface Laptop 2 (Intel) | Ubuntu 18.04 | Cinnamon 4 |
 | [sphh](https://github.com/sphh) | Surface Pro 5 (2017) | Linux Mint 19.3 | Cinnamon |
-| [oscar-h64](https://github.com/oscar-h64) | Surface Go 2 (8GB) | Arch Linux | GNOME 3|
+| [oscar-h64](https://github.com/oscar-h64) | Surface Go 2 (8GB) | Arch Linux | GNOME 3 |
+| [raphtlw](https://github.com/raphtlw) | Surface Laptop 2 (8GB) Intel | Manjaro | KDE Plasma 5 |
 ### Contributing acpidumps
 
 You can also help out by submitting an acpidump [for devices we're still missing here](https://github.com/linux-surface/acpidumps).

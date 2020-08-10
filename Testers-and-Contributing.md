@@ -1,6 +1,5 @@
 We can only test the code on devices we own. Every once a while, we're looking for users on specific devices or distributions to verify specific fixes, config files or patches. If you're willing to help out and test potential changes, please add yourself to this list so we can potentially ping you in an open issue.
 
-
 | GitHub Username                          | Device                   | Distribution | Desktop        |
 | ---------------------------------------- | ------------------------ | ------------ | -------------- |
 | [NickyTope](https://github.com/NickyTope) | Surface Book 3 (intel) | ubuntu/arch | xfce/bspwm |
@@ -21,6 +20,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [sphh](https://github.com/sphh) | Surface Pro 5 (2017) | Linux Mint 19.3 | Cinnamon |
 | [oscar-h64](https://github.com/oscar-h64) | Surface Go 2 (8GB) | Arch Linux | GNOME 3 |
 | [raphtlw](https://github.com/raphtlw) | Surface Laptop 2 (8GB) Intel | Manjaro | KDE Plasma 5 |
+
 ### Contributing acpidumps
 
 You can also help out by submitting an acpidump [for devices we're still missing here](https://github.com/linux-surface/acpidumps).

@@ -20,6 +20,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [sphh](https://github.com/sphh) | Surface Pro 5 (2017) | Linux Mint 19.3 | Cinnamon |
 | [oscar-h64](https://github.com/oscar-h64) | Surface Go 2 (8GB) | Arch Linux | GNOME 3 |
 | [raphtlw](https://github.com/raphtlw) | Surface Laptop 2 (8GB) Intel | Manjaro | KDE Plasma 5 |
+| [cvandal](https://github.com/cvandal) | Surface Laptop 3 (Intel) | Fedora | GNOME 3 |
 
 ### Contributing acpidumps
 

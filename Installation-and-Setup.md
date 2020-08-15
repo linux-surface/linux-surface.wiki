@@ -85,6 +85,8 @@ The recommended route uses package repositories:
      sudo dnf config-manager --save --setopt='installonlypkgs=installonlypkg(kernel-surface)'
      ```
 
+   With kernel 5.8 and later, you also need to install `iptsd` for touch support and enable/start the iptsd daemon (`sudo systemctl enable --now iptsd.service`).
+
 3. **Update your bootloader to point to the new kernel.**
    By default, the kernel is installed alongside the mainline one provided by your distribution. This way you have a backup kernel you can use if something goes wrong.
    Please refer to the instructions provided by your bootloader and/or distribution on how to re-configure the bootloader to boot from a custom kernel.

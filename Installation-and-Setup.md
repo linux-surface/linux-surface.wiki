@@ -51,7 +51,7 @@ The recommended route uses package repositories:
 
    - For Arch:
      ```
-     sudo pacman -S linux-surface-headers linux-surface surface-ipts-firmware
+     sudo pacman -S linux-surface-headers linux-surface surface-ipts-firmware iptsd
      ```
      If you have Secure Boot set up, run this command for installing the signing key for linux-surface:
      ```
@@ -64,7 +64,7 @@ The recommended route uses package repositories:
 
    - For Debian:
      ```
-     sudo apt-get install linux-headers-surface linux-image-surface surface-ipts-firmware libwacom-surface
+     sudo apt-get install linux-headers-surface linux-image-surface surface-ipts-firmware libwacom-surface iptsd
      ```
      If your distribution supports Secure Boot, run this command for installing the signing key for linux-surface:
      ```
@@ -74,7 +74,7 @@ The recommended route uses package repositories:
 
    - For Fedora:
      ```
-     sudo dnf install kernel-surface surface-firmware surface-secureboot
+     sudo dnf install kernel-surface surface-firmware surface-secureboot iptsd
      sudo dnf install --allowerasing libwacom-surface
      ```
 
@@ -85,7 +85,7 @@ The recommended route uses package repositories:
      sudo dnf config-manager --save --setopt='installonlypkgs=installonlypkg(kernel-surface)'
      ```
 
-   With kernel 5.8 and later, you also need to install `iptsd` for touch support and enable/start the iptsd daemon (`sudo systemctl enable --now iptsd.service`).
+   With kernel 5.8 and later, you also need to install `iptsd` for touch support and **enable the iptsd daemon** (`sudo systemctl enable iptsd.service`).
 
 3. **Update your bootloader to point to the new kernel.**
    By default, the kernel is installed alongside the mainline one provided by your distribution. This way you have a backup kernel you can use if something goes wrong.

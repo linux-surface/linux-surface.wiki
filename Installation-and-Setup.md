@@ -127,11 +127,25 @@ sudo hwclock --systohc --localtime
 ### Touch controls
 If you want to use touchscreen gestures (touch scroll, pinch zoom etc), you'll need to know a few things:
 
-- The latest kernel (5.5+) breaks multi-touch support. You'll need to install either a 4.19 (LTS) kernel or a 5.3 series kernel if you want to use multi-touch (note that 5.3 is EOL, meaning you won't receive any security updates; 4.19 is a long-term-support release that will continue to receive security updates until end of 2020). The LTS kernel can be installed via the `-lts` suffix on the kernel packages (e.g. `linux-image-surface-lts` and `linux-headers-surface-lts` on Debian). If you choose to go with the 5.3 kernel, you'll have to manually download and install a [5.3 kernel release](https://github.com/linux-surface/linux-surface/releases/tag/v5.3.18-1).
-- **The latest kernel works with either single-touch OR pen support (you have to choose one or the other). By default pen support is enabled.** If you want to switch to single-touch create a file under `/etc/modprobe.d/ipts.conf`:
-   ```
-   options ipts singletouch=y
-   ```
+- Different kernel versions have different touch driver implementations and thus different levels of support, as, due to upstream kernel changes, we are not able to use the "original" IPTS implementation on v5.4 kernels and newer.
+  Specifically, touch support can be split into three categories:
+  - **On v5.8 and newer** kernels, we implemented support for multitouch via our [iptsd](https://github.com/linux-surface/iptsd/) daemon.
+    On these kernels, you will have to install the `iptsd` package and enable/start its systemd service (`systemctl start iptsd.service`) to enable touch and stylus support.
+    Unfortunately, 7th generation devices (Surface Book 3, Laptop 3, and Pro 7) still only have single-touch support, even with that daemon.
+    Note that you can revert to the single-touch/stylus-only driver found on kernels v5.4 to v5.7 by installing the module from https://github.com/linux-surface/intel-precise-touch/tree/old-driver.
+  - **On v5.4 up to and including v5.7** kernels, **only single-touch *or* stylus input is supported**.
+    By default, the stylus is enabled, but you can switch this mode by re-loading the `ipts` kernel module with the `singletouch=y` option.
+    To make this permanent, you can create `/etc/modprobe.d/ipts.conf` with the contents
+    ```
+    options ipts singletouch=y
+    ```
+    This driver does not require you to install any other packages.
+    Note that you can get `iptsd` support on these kernels by installing the `ipts` kernel module from https://github.com/linux-surface/intel-precise-touch/.
+  - **On v5.3 and earlier** (including v4.19), we are still able to use the "original" IPTS driver.
+    This driver provides full multi-touch and stylus support.
+    To use this driver, you will need to install the `surface-ipts-firmware` package (as well as the `linux-firmware` package of your distribution), on which it depends.
+    Note that this driver won't work on 7th generation devices (Surface Book 3, Laptop 3, and Pro 7), as their hardware interface has changed.
+    This level of support is present in the LTS kernels, which you can install by adding the `-lts` suffix to the kernel packages (e.g. `linux-image-surface-lts` and `linux-headers-surface-lts` for Debian).
 - You should make sure that you are running a Wayland desktop session, instead of an X11 / Xorg session. Wayland has native support for touch inputs, while Xorg essentially emulates a mouse pointer when you touch the screen. You can select the session type at your system's login screen.
 - Currently, there is no such thing as system-wide support for touch gestures - it's up to the authors of individual applications to support touch controls. As such, you'll need to set up touch gestures on a per-application basis. By default, the system will behave as if you've clicked at the point of a single touch, or mouse-button dragged when you single-finger drag.
   - **Firefox** is configured with the environment variable `MOZ_USE_XINPUT2=1`. You can enable it by copying that assignment into `/etc/environment` and restarting.

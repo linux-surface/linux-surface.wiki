@@ -140,5 +140,5 @@ If you want to use touchscreen gestures (touch scroll, pinch zoom etc), you'll n
 [releases]: https://github.com/linux-surface/linux-surface/releases
 
 #### What devices use IPTS and what devices don't?
-- Note that as of writing, SP4/SP5/SP6/SP7, SB1/SB2,  SL1/SL2/SL3 and Surface Studio 1 devices use IPTS driver (non-upstream driver supported by linux-surface kernel). Other devices such as SP1/SP2/SP3 and Surface 3 / Surface Go don't use IPTS and their touchscreen features are each supported upstream.
+- Note that as of writing, SP4/SP5/SP6/SP7, SB1/SB2/SB3,  SL1/SL2/SL3 and Surface Studio 1 devices use IPTS driver (non-upstream driver supported by linux-surface kernel). Other devices such as SP1/SP2/SP3 and Surface 3 / Surface Go / Surface Go 2 don't use IPTS and their touchscreen features are each supported upstream.
   (FIXME: Does Surface Studio 2 use IPTS ?)

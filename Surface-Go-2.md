@@ -6,10 +6,19 @@ Nevertheless, the device does have a few quirks probably made on purpose by Micr
 I recommend installing Linux alongside Windows, which makes it easier to install firmware updates on the device and configure some hardware devices such as the LTE modem.
 
 ### Installing Linux alongside Windows
-Power on the device while holding down the _VOLUME UP_ button to access the system's UEFI BIOS and disable _Secure Boot_ in the _Security_ tab. In the _Boot configuration_ tab, configure the boot device order to have "USB Storage" on top of the list and make sure "Enable Boot from USB Devices" is enabled. Then exit the UEFI and reboot into Windows.
 
+#### Shrink Windows partition
 In Windows, disable "Fast boot" in the _Power_ options and resize the Windows partition in _Disk Management_ to make room for Linux. Attempting to resize the Windows partition in Linux with partitioning tools such as _GParted_ or _GNOME Disks_ may break your Windows installation. You have been warned!
 
+#### Disable Bitlocker
+In Windows, open Start Menu > type Manage BitLocker in the search box. Alternatively, open Control Panel > System and Security > BitLocker Drive Encryption.
+
+Click Turn off Bitlocker. This can take a while.
+
+#### Disable Secure Boot & Set boot device order
+Power on the device while holding down the _VOLUME UP_ button to access the system's UEFI BIOS and disable _Secure Boot_ in the _Security_ tab. In the _Boot configuration_ tab, configure the boot device order to have "USB Storage" on top of the list and make sure "Enable Boot from USB Devices" is enabled.
+
+#### Install a Linux distribution
 To install a Linux distribution on the Surface Go 2, connect the USB installation media to the USB-C port and power on the device while holding down the _VOLUME DOWN_ button. This displays a Boot Menu which should include your USB installation media.
 
 Some distributions' USB installation media won't appear in the Boot Menu of the Surface Go 2. In this case, boot into Windows, then hold down the _SHIFT_ key while clicking on _Restart_ in the Start Menu. This brings up a few options, among them the option to "Use a device". Clicking on this option should present all bootable devices on your system and one of them should be your Linux distribution's USB installation media. 

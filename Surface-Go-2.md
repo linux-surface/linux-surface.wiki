@@ -7,8 +7,11 @@ I recommend installing Linux alongside Windows, which makes it easier to install
 
 ### Installing Linux alongside Windows
 
+#### Disable Fast Startup
+In Windows, disable "Fast startup" in the _Power options_ > _Choose what the power buttons do_
+
 #### Shrink Windows partition
-In Windows, disable "Fast boot" in the _Power_ options and resize the Windows partition in _Disk Management_ to make room for Linux. Attempting to resize the Windows partition in Linux with partitioning tools such as _GParted_ or _GNOME Disks_ may break your Windows installation. You have been warned!
+Resize the Windows partition in _Disk Management_ to make room for Linux. Attempting to resize the Windows partition in Linux with partitioning tools such as _GParted_ or _GNOME Disks_ may break your Windows installation. You have been warned!
 
 #### Disable Bitlocker
 In Windows, open Start Menu > type Manage BitLocker in the search box. Alternatively, open Control Panel > System and Security > BitLocker Drive Encryption.

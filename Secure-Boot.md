@@ -24,6 +24,9 @@ If you use Arch, or one of its derivates, you have to setup secureboot first, be
 
 ### Manually Enrolling a Public Key
 
+Note: `mokutil` may only work if you have secure-boot turned on.
+If you currently don't have secureboot turned on, you will have to copy the key you want to enroll to the EFI partition, reboot into MokManager, and add it manually.
+
 To manually enroll a public key, we recommend using the `mokutil` tool (install `mokutil-git` for Arch Linux).
 Via this, you can manage your trusted secure boot certificates, e.g. view, enroll, or delete them.
 To enroll a public key, you need it in x509 DER format (the links above already provide this format).

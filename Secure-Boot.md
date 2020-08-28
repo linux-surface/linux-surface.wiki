@@ -1,6 +1,5 @@
 This section details secure boot in combination with `shim` (usually provided via the `shim-signed` package).
 If you choose another method (e.g. via `PreLoader`), please refer to the instructions provided by your distribution.
-For instructions to use `PreLoader` with `HashTool` on Gentoo, have a look at https://www.phuntoo.org/surface#uefisecureboot.
 As of 2019-09-29, new binary kernel releases (for Debian and Arch Linux) will be signed with one of our secure boot certificates, to allow easier installation and updates.
 
 The idea of secure boot is to only allow trusted software to boot on your PC, and thus lock out potential viruses and rootkits that would otherwise be undetectable by our operating system.
@@ -19,7 +18,7 @@ For your convenience, future (as of 2019-09-29) binary kernel releases will be p
 You can find the corresponding public key here: [`linux-surface/linux-surface/keys/MOK.cer`][key-qzed]
 
 If you use/plan to use secure boot, please make sure that you have enrolled this key before attempting to boot the signed kernel.
-To help you enroll this key, we provide packages (`linux-surface-secureboot-mok` for Debian and Arch Linux based distributions or `linux-surface-secureboot` for Fedora based distributions) in the corresponding [[package repositories|Package-Repositories]], which install the key and guide you through the enrollment process.
+To help you enroll this key, we provide packages (`linux-surface-secureboot-mok` for Debian and Arch Linux based distributions or `linux-surface-secureboot` for Fedora based distributions) in the corresponding [[package repositories|Package-Repositories]], which install the key and guide you through the enrollment process. To use the automated setup, you must have secureboot enabled when installing the package. This likely means that you will have to boot into the kernel provided by your distribution for this step, if your distribution has secureboot set up already.
 
 If you use Arch, or one of its derivates, you have to setup secureboot first, before you can enroll the linux-surface key. You need to install a signed `shim` binary from the AUR, generate a custom keypair to sign the bootloader with and enroll it before installing `linux-surface-secureboot-mok`. Please refer to the Arch Wiki entry about [secureboot](https://wiki.archlinux.org/index.php/Secure_Boot#shim) for more information.
 

@@ -9,3 +9,7 @@ The upstream wifi firmware included in `linux-firmware` is buggy. To fix network
 ### LTE
 
 See [[this page|Surface-Go-2#enabling-the-lte-modem]] for setup information.
+
+### SD card reader causes higher power draw
+
+The SD card reader prevents the system from reaching s0ix power states.  If you're not using the SD card reader, you can disable it in the UEFI settings to save power.

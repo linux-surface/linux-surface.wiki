@@ -8,7 +8,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [chrismin13](https://github.com/chrismin13) | Surface Pro 4 | Manjaro | Gnome 3 |
 | [danielzgtg](https://github.com/danielzgtg)  | Surface Pro 7 | Ubuntu 19.10   | KDE Plasma 5 |
 | [fabwu](https://github.com/fabwu) | Surface Book 2 | Arch Linux | Gnome 3 |
-| [shieldwed](https://github.com/shieldwed) | Surface Book 2 | Arch Linux | Gnome 3 |
+| [shieldwed](https://github.com/shieldwed) | Surface Book 3 | Arch Linux | Gnome 3 |
 | [Fred-Barclay](https://github.com/Fred-Barclay) | Surface Pro 2017  | Ubuntu 19.10 | Gnome 3        |
 | [fxgsell](https://github.com/fxgsell) | Surface Laptop 3 (AMD)  | Ubuntu 20.04 | Gnome 3        |
 | [Knard](https://github.com/knard) | Surface Pro 6 | Arch Linux | Gnome 3 |

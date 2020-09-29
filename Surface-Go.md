@@ -15,8 +15,8 @@ See [[this page|Surface-Go-2#enabling-the-lte-modem]] for setup information.
 There is a report [1] that the SD card reader prevents the system from reaching S0ix power states, thus causes higher power draw during suspend (s2idle). If you're not using the SD card reader, you can disable it in the UEFI settings to save power.
 
 If you know more about this issue like the following:
-- confirmation that the SD reader really breaks S0ix
-- report that actually SD card doesn't break S0ix
+- confirmation that the SD card reader really breaks S0ix
+- report that actually SD card reader doesn't break S0ix
 - dmesg log
 - fix to this issue
 

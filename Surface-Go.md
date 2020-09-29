@@ -10,6 +10,19 @@ The upstream wifi firmware included in `linux-firmware` is buggy. To fix network
 
 See [[this page|Surface-Go-2#enabling-the-lte-modem]] for setup information.
 
-### SD card reader causes higher power draw
+### SD card reader breaks S0ix
 
-The SD card reader prevents the system from reaching s0ix power states.  If you're not using the SD card reader, you can disable it in the UEFI settings to save power.
+There is a report [1] that the SD card reader prevents the system from reaching S0ix power states, thus causes higher power draw during suspend (s2idle). If you're not using the SD card reader, you can disable it in the UEFI settings to save power.
+
+If you know more about this issue like the following:
+- confirmation that the SD reader really breaks S0ix
+- report that actually SD card doesn't break S0ix
+- dmesg log
+- fix to this issue
+
+let us know by opening an issue (or posting to the existing issue if already exists.) or IRC channel.
+
+To check the S0ix achievement, take a look at this FAQ
+- https://github.com/linux-surface/linux-surface/wiki/Known-Issues-and-FAQ#general-info-about-s0ix
+
+[1] https://github.com/jakeday/linux-surface/issues/554#issuecomment-682290246

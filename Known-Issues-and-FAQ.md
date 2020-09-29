@@ -203,3 +203,20 @@ For a simple script to change the mode, have a look at https://gist.github.com/S
 
 Please install [Gnome Tweaks](https://wiki.gnome.org/Apps/Tweaks) via your distributions package manager.
 Start Tweaks and select _Keyboard & Mouse_ in the side panel. Scroll down to _Mouse Click Emulation_ and select _Area_.
+
+## General info about S0ix
+
+You can check the S0ix achievement by one of the following:
+- `sudo cat /sys/kernel/debug/pmc_core/slp_s0_residency_usec`
+  (If your CPU is Core series)
+- `sudo cat /sys/kernel/debug/pmc_atom/sleep_state`
+  (If your CPU is earlier Atom series like Bay/Cherry Trail. In this case, check `S0I3` residency)
+- `sudo cat /sys/kernel/debug/telemetry/s0ix_residency_usec`
+   (If your CPU is Pentium series, I guess this works. If not, try the next one)
+- `sudo cat /sys/devices/system/cpu/cpuidle/low_power_idle_system_residency_us`
+  (CPU-independent, but may not exist below Skylake gen)
+
+The value should be non-zero after suspend (s2idle) if your device entered S0ix.
+
+Further info about S0ix on Linux from Intel:
+- https://01.org/blogs/qwang59/2020/linux-s0ix-troubleshooting

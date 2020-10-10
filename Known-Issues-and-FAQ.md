@@ -81,7 +81,7 @@ With kernel 5.5 and later, working with ASPM is much easier.
 See ASPM state of wifi device:
 ```bash
 # example: my(@kitakar5525) Surface 3 default values
-$ grep . /sys/bus/pci/drivers/mwifiex_pcie/0000:0?:00.0/link/*
+$ grep . /sys/bus/pci/drivers/mwifiex_pcie/*/link/*
 /sys/bus/pci/drivers/mwifiex_pcie/0000:01:00.0/link/clkpm:1
 /sys/bus/pci/drivers/mwifiex_pcie/0000:01:00.0/link/l0s_aspm:1
 /sys/bus/pci/drivers/mwifiex_pcie/0000:01:00.0/link/l1_1_aspm:1
@@ -94,7 +94,7 @@ $ grep . /sys/bus/pci/drivers/mwifiex_pcie/0000:0?:00.0/link/*
 
 On my(@kitakar5525) S3, disabling ASPM L1 state is needed. So, write '0' to `link/l1_aspm`:
 ```bash
-echo 0 | sudo tee /sys/bus/pci/drivers/mwifiex_pcie/0000:0?:00.0/link/l1_aspm
+echo 0 | sudo tee /sys/bus/pci/drivers/mwifiex_pcie/*/link/l1_aspm
 ```
 
 References:

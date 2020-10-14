@@ -89,6 +89,7 @@ The recommended route uses package repositories:
 3. **Update your bootloader to point to the new kernel.**
    By default, the kernel is installed alongside the mainline one provided by your distribution. This way you have a backup kernel you can use if something goes wrong.
    Please refer to the instructions provided by your bootloader and/or distribution on how to re-configure the bootloader to boot from a custom kernel.
+   If using rEFInd as boot manager, it may automatically pick up the custom surface kernel (reported on SB1 running POP!_OS 20.04).
 
 4. Finally, reboot your system and boot into the linux-surface kernel.
    **Please make sure that you actually booted into the right kernel by checking `uname -a` before opening any issues.** This should give you a version string containing `surface`. If not, your bootloader was not properly configured and you're still running the normal kernel.

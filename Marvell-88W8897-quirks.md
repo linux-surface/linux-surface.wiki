@@ -24,11 +24,11 @@ This is a list that tries to collect all the changes needed for each device usin
 
 ### Surface Laptop (SL)
 
-- Card reset needs PCI device to be put into D3cold state (https://github.com/linux-surface/kernel/pull/58)
+- [*needs confirmation*] Card reset needs PCI device to be put into D3cold state (https://github.com/linux-surface/kernel/pull/58)
 
 ### Surface Laptop 2 (SL2)
 
-- Card reset needs PCI device to be put into D3cold state (https://github.com/linux-surface/kernel/pull/58)
+- [*needs confirmation*] Card reset needs PCI device to be put into D3cold state (https://github.com/linux-surface/kernel/pull/58)
 
 ### Surface Pro 3 (SP3)
 
@@ -36,7 +36,7 @@ This is a list that tries to collect all the changes needed for each device usin
 
 ### Surface Pro 4 (SP4)
 
-- Card reset needs PCI device to be put into D3cold state (https://github.com/linux-surface/kernel/pull/58)
+- [*needs confirmation*] Card reset needs PCI device to be put into D3cold state (https://github.com/linux-surface/kernel/pull/58)
 
 ### Surface Pro 5 / 2017 (SP5)
 
@@ -46,4 +46,4 @@ This is a list that tries to collect all the changes needed for each device usin
 
 ### Surface Pro 6 (SP6)
 
-- Card reset needs PCI device to be put into D3cold state (https://github.com/linux-surface/kernel/pull/58)
+- [*needs confirmation*] Card reset needs PCI device to be put into D3cold state (https://github.com/linux-surface/kernel/pull/58)

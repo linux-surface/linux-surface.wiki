@@ -1,6 +1,6 @@
-The Surface devices using the Marvell 88W8897 PCIe wifi card all suffer from connection instability issues, firmware crashes and powersaving issues.
+The Surface devices using the Marvell 88W8897 PCIe wifi/bluetooth card all suffer from connection instability issues, firmware crashes and powersaving issues.
 
-This is a list that tries to collect all the changes needed for each device using that chip to get wifi working flawlessly:
+This is a list that tries to collect all the changes needed for each device using that chip to get wifi and bluetooth working flawlessly:
 
 ## Valid for all devices
 

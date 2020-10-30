@@ -1,0 +1,21 @@
+The Surface devices using the Marvell 88W8897 PCIe wifi card all suffer from connection instability issues, firmware crashes and powersaving issues.
+
+This is a list that tries to collect all the changes needed for each device using that chip to get wifi working flawlessly:
+
+### Surface Book (SB)
+
+### Surface Book 2 (SB2)
+
+### Surface 3 (S3)
+
+### Surface Pro 3 (SP3)
+
+### Surface Pro 4 (SP4)
+
+### Surface Pro 5 / 2017 (SP5)
+
+- Card reset needs PCI device to be put into D3cold state (https://github.com/linux-surface/kernel/pull/58)
+- PCI bridge device may not enter D3 state, otherwise driver crashes after suspend (https://github.com/linux-surface/kernel/pull/44/commits/028e378f453cd9ca6eeb0055ebb5b7b3b793b364)
+- To prevent AP-scanning from breaking after suspend and s0ix from breaking during suspend, card needs to be shut down instead of using host-sleep while suspended (https://github.com/linux-surface/kernel/pull/56)
+- To prevent random firmware crashes during runtime, ASPM L1.2 powersaving state has to be disabled
+- Opportunistic s0ix will only work after resetting the PCI bridge device, otherwise the card always reports a high LTR value.

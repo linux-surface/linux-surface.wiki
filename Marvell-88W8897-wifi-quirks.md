@@ -2,6 +2,15 @@ The Surface devices using the Marvell 88W8897 PCIe wifi card all suffer from con
 
 This is a list that tries to collect all the changes needed for each device using that chip to get wifi working flawlessly:
 
+## Valid for all devices
+
+- Card reset needs PCI device to be put into D3cold state (https://github.com/linux-surface/kernel/pull/58)
+- PCI bridge device may not enter D3 state, otherwise driver crashes after suspend (https://github.com/linux-surface/kernel/pull/44/commits/028e378f453cd9ca6eeb0055ebb5b7b3b793b364)
+- To prevent AP-scanning from breaking after suspend and s0ix from breaking during suspend, card needs to be shut down instead of using host-sleep while suspended (https://github.com/linux-surface/kernel/pull/56)
+- Bluetooth prevents powersaving if no Bluetooth-LE device is connected because of LE advertisement report spamming from the chip, can be fixed by disabling Bluetooth-LE. On older kernels this breaks suspending so bluetooth has to be disabled during suspend.
+
+## Valid for specific device
+
 ### Surface Book (SB)
 
 ### Surface Book 2 (SB2)
@@ -14,9 +23,5 @@ This is a list that tries to collect all the changes needed for each device usin
 
 ### Surface Pro 5 / 2017 (SP5)
 
-- Card reset needs PCI device to be put into D3cold state (https://github.com/linux-surface/kernel/pull/58)
-- PCI bridge device may not enter D3 state, otherwise driver crashes after suspend (https://github.com/linux-surface/kernel/pull/44/commits/028e378f453cd9ca6eeb0055ebb5b7b3b793b364)
-- To prevent AP-scanning from breaking after suspend and s0ix from breaking during suspend, card needs to be shut down instead of using host-sleep while suspended (https://github.com/linux-surface/kernel/pull/56)
 - To prevent random firmware crashes during runtime, ASPM L1.2 powersaving state has to be disabled
 - Opportunistic s0ix will only work after resetting the PCI bridge device, otherwise the card always reports a high LTR value.
-- Bluetooth prevents powersaving if no Bluetooth-LE device is connected because of LE advertisement report spamming from the chip, can be fixed by disabling Bluetooth-LE. On older kernels this breaks suspending so bluetooth has to be disabled during suspend.

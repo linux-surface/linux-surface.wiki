@@ -19,3 +19,4 @@ This is a list that tries to collect all the changes needed for each device usin
 - To prevent AP-scanning from breaking after suspend and s0ix from breaking during suspend, card needs to be shut down instead of using host-sleep while suspended (https://github.com/linux-surface/kernel/pull/56)
 - To prevent random firmware crashes during runtime, ASPM L1.2 powersaving state has to be disabled
 - Opportunistic s0ix will only work after resetting the PCI bridge device, otherwise the card always reports a high LTR value.
+- Bluetooth prevents powersaving if no Bluetooth-LE device is connected because of LE advertisement report spamming from the chip, can be fixed by disabling Bluetooth-LE. On older kernels this breaks suspending so bluetooth has to be disabled during suspend.

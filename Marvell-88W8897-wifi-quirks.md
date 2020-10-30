@@ -25,3 +25,5 @@ This is a list that tries to collect all the changes needed for each device usin
 
 - To prevent random firmware crashes during runtime, ASPM L1.2 powersaving state has to be disabled
 - Opportunistic s0ix will only work after resetting the PCI bridge device, otherwise the card always reports a high LTR value.
+
+### Surface Pro 6 (SP6)

@@ -17,6 +17,10 @@ This is a list that tries to collect all the changes needed for each device usin
 
 ### Surface 3 (S3)
 
+### Surface Laptop (SL)
+
+### Surface Laptop 2 (SL2)
+
 ### Surface Pro 3 (SP3)
 
 ### Surface Pro 4 (SP4)

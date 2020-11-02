@@ -49,3 +49,13 @@ This is a list that tries to collect all the changes needed for each device usin
 ### Surface Pro 6 (SP6)
 
 - [*needs confirmation*] Card reset needs PCI device to be put into D3cold state (https://github.com/linux-surface/kernel/pull/58)
+
+---
+
+## Various notes
+
+- Newer firmwares always report an excessively high LTR value (probably trying to work around performance problems), preventing the chipset from entering PC10 or S0ix powersaving during runtime
+- Disabling ASPM L1.2 or ASPM+PCIPM L1.2 has no impact on allowed powersaving states during both runtime and suspend
+- Disabling ASPM L1.1 makes the chipset inhibit S0ix powersaving during runtime
+- Disabling ASPM+PCIPM L1.1 makes the chipset inhibit S0ix powersaving during both runtime and suspend 
+- When the card gets reset, the firmware disables all ASPM L1 substates by itself. It only writes to its own PCI configuration space though, ignoring the configuration space of the parent device, that means the L1 substates on the bridge device are still enabled. This seems to trick the chipset into thinking all L1 substates are still enabled and thus it won't impose limits on the powersaving states the can be archived.

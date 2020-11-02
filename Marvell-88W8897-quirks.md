@@ -21,6 +21,7 @@ This is a list that tries to collect all the changes needed for each device usin
 ### Surface 3 (S3)
 
 - Card reset needs calling `_DSM` ACPI method (https://github.com/linux-surface/kernel/pull/58)
+- To prevent random firmware crashes during runtime, ASPM L1 and all L1 substates need to be disabled
 
 ### Surface Laptop (SL)
 

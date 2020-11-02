@@ -33,7 +33,7 @@ This is a list that tries to collect all the changes needed for each device usin
 ### Surface Pro 3 (SP3)
 
 - Card reset needs calling `_DSM` ACPI method (https://github.com/linux-surface/kernel/pull/58)
-- To prevent random firmware crashes during runtime, ASPM L1 and all substates need to be disabled
+- To prevent random firmware crashes during runtime, ASPM L1.1 and L1.2 substates need to be disabled
 
 ### Surface Pro 4 (SP4)
 

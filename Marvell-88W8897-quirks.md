@@ -44,7 +44,7 @@ This is a list that tries to collect all the changes needed for each device usin
 ### Surface Pro 5 / 2017 (SP5)
 
 - To prevent random firmware crashes during runtime, ASPM L1.2 powersaving state has to be disabled
-- pc10 powersaving state will only be entered when ignoring the LTR messages on SPA or after resetting the PCI bridge device, the card seems to always report a high LTR value.
+- pc10 powersaving state will only be entered when ignoring the LTR messages on SPA or after resetting the PCI bridge device, the card seems to always report an LTR latency that's lower than what we can archive.
 - Card reset needs PCI device to be put into D3cold state (https://github.com/linux-surface/kernel/pull/58)
 
 ### Surface Pro 6 (SP6)

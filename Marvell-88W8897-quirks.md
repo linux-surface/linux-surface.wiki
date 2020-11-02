@@ -16,6 +16,7 @@ This is a list that tries to collect all the changes needed for each device usin
 
 ### Surface Book 2 (SB2)
 
+- To prevent random firmware crashes during runtime, ASPM L1.2 powersaving state has to be disabled
 - Card reset needs PCI device to be put into D3cold state (https://github.com/linux-surface/kernel/pull/58)
 
 ### Surface 3 (S3)

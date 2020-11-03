@@ -6,7 +6,7 @@ This is a list that tries to collect all the changes needed for each device usin
 
 - PCI bridge device may not enter D3 state, otherwise driver crashes after suspend (https://github.com/linux-surface/kernel/pull/44/commits/028e378f453cd9ca6eeb0055ebb5b7b3b793b364)
 - To prevent AP-scanning from breaking after suspend and s0ix from breaking during suspend, card needs to be shut down instead of using host-sleep while suspended (https://github.com/linux-surface/kernel/pull/56)
-- Bluetooth prevents powersaving if no Bluetooth-LE device is connected because of LE advertisement report spamming from the chip, can be fixed by disabling Bluetooth-LE. On older kernels this breaks suspending, so bluetooth has to be disabled during suspend.
+- (seems to be completely fixed on kernel 5.9) Bluetooth prevents powersaving if no Bluetooth-LE device is connected because of LE advertisement report spam, can be fixed by disabling Bluetooth-LE. On older kernels this breaks suspending, so bluetooth has to be disabled during suspend.
 
 ## Valid for specific device
 

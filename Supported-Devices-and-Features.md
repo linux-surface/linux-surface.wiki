@@ -8,6 +8,7 @@ Devices supported by linux-surface:
 * [Surface Laptop](Surface-Laptop) (SL)
 * [Surface Laptop 2](Surface-Laptop-2) (SL2)
 * [Surface Laptop 3](Surface-Laptop-3) (SL3, SL3A = AMD, SL3I = Intel)
+* [Surface Laptop Go]() (SLG)
 * [Surface Pro 1](Surface-Pro-1) (SP1)
 * [Surface Pro 2](Surface-Pro-1) (SP2)
 * [Surface Pro 3](Surface-Pro-3) (SP3)
@@ -29,27 +30,27 @@ Not all features are supported equally on all devices. Please check the dedicate
 * `❌` - The feature is not supported and won't work
 * `N/A` - The feature is not applicable to the device because it lacks the hardware for it.
 
-|**Hardware**     |**SB**|**SB2**|**SB3**|**S3**|**SGO**|**SGO2**|**SL**|**SL2**|**SL3(A)**|**SL3(I)**|**SP1**|**SP2**|**SP3**|**SP4**|**SP5**|**SP6**|**SP7**|
-|:---------------:|:----:|:-----:|:-----:|:----:|:-----:|:-----:|:----:|:-----:|:--------:|:--------:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|Keyboard         | ✓    | ✓     | ✓¹    | ✓    | ✓     | ✓     | ✓    | ✓¹    | ✓¹       | ✓¹       | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     |
-|Touchpad         | ✓    | ✓     | ✓¹    | ✓    | ✓     | ✓     | ✓    | ✓¹    | ✓¹       | ✓¹       | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     |
-|Tablet Mode      | ✓    | ✓     | ✓     | ✓    | ✓     | ✓     | N/A  | N/A   | N/A      | N/A      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     |
-|Touchscreen      | ✓¹   | ✓¹    | ✓⁶    | ✓⁵   | ✓     | ✓     | ✓¹   | ✓¹    | ❌       | ✓⁶       | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ✓⁶    |
-|Pen              | ✓¹   | ✓¹    | ❌     | ✓⁵   | ✓     | ✓     | ✓¹   | ✓¹    | ❌       | ❌      | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ❌    |
-|WiFi             | ✓    | ✓     | ✓     | ✓    | ✓     | ✓     | ✓    | ✓     | ✓        | ✓        | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     |
-|LTE              | N/A  | N/A   | N/A   | ?⁵   | ✓⁷    | ✓⁷    | N/A  | N/A   | N/A      | N/A      | N/A   | N/A   | N/A   | N/A   | ✓⁷    | N/A   | N/A   |
-|Bluetooth        | ✓    | ✓     | ✓     | ✓    | ✓     | ✓     | ✓    | ✓     | ✓        | ✓        | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     |
-|Speakers         | ✓    | ✓     | ✓     | ✓⁵   | ✓    | ✓      | ✓    | ✓     | ✓        | ✓        | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | 
-|Buttons          | ✓    | ✓     | ✓     | ✓    | ✓     | ✓     | ✓    | ✓     | ✓²       | ✓²       | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓²    |
-|SD Card Reader   | ✓    | ✓     | ✓     | ✓    | ✓     | ✓     | N/A  | N/A   | N/A      | N/A      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     |
-|Suspend          | ✓    | ✓     | ✓     | ✓    | ✓     | ✓     | ✓    | ✓     | ⁴        | ✓        | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     |
-|Hibernate        | ✓    | ✓     | ✓     | ?    | ✓     | ?     | ✓    | ✓     | ✓        | ✓        | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     |
-|S0ix ³           | ?    | ✓¹    | ?     | ✓    | ?     | ✓     | ✓    | ✓     | ✓        | ✓        | N/A   | N/A   | ✓     | ?     | ✓     | ✓     | ?     |
-|Sensors          | ✓    | ✓     | ?     | ✓    | ✓     | ✓     | ✓    | ✓     | ✓        | ❌       | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?     |
-|Battery Status   | ✓    | ✓¹    | ✓¹    | ✓⁵   | ✓     | ✓     | ✓¹   | ✓¹    | ✓¹       | ✓¹       | ✓     | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | 
-|Performance Modes| ❌    | ✓¹    | ✓¹    | ❌   | ❌     | ?     | ?    | ?     | ✓¹       | ✓¹       | ❌     | ❌     | ❌    | ❌    | ✓¹    | ✓¹    | ✓¹    |
-|Dedicated GPU    | ✓¹   | ✓¹    | ✓¹    | N/A  | N/A   | N/A  | N/A  | N/A   | N/A      | N/A      | N/A   | N/A   | N/A   | N/A   | N/A   | N/A   | N/A   | 
-|Cameras          | ❌   | ❌    | ❌     | ❌   | ❌    | ❌     | ❌   | ❌    | ✓        | ✓        | ✓     | ✓     | ✓     | ❌    | ❌    | ❌    | ❌    |
+|**Hardware**     |**SB**|**SB2**|**SB3**|**S3**|**SGO**|**SGO2**|**SL**|**SL2**|**SL3(A)**|**SL3(I)**|**SP1**|**SP2**|**SP3**|**SP4**|**SP5**|**SP6**|**SP7**|**SLG**|
+|:---------------:|:----:|:-----:|:-----:|:----:|:-----:|:-----:|:----:|:-----:|:--------:|:--------:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:----:|
+|Keyboard         | ✓    | ✓     | ✓¹    | ✓    | ✓     | ✓     | ✓    | ✓¹    | ✓¹       | ✓¹       | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓    |
+|Touchpad         | ✓    | ✓     | ✓¹    | ✓    | ✓     | ✓     | ✓    | ✓¹    | ✓¹       | ✓¹       | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓    |
+|Tablet Mode      | ✓    | ✓     | ✓     | ✓    | ✓     | ✓     | N/A  | N/A   | N/A      | N/A      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | N/A    |
+|Touchscreen      | ✓¹   | ✓¹    | ✓⁶    | ✓⁵   | ✓     | ✓     | ✓¹   | ✓¹    | ❌       | ✓⁶       | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ✓⁶    | ❌    |
+|Pen              | ✓¹   | ✓¹    | ❌     | ✓⁵   | ✓     | ✓     | ✓¹   | ✓¹    | ❌       | ❌      | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ❌    | N/A    |
+|WiFi             | ✓    | ✓     | ✓     | ✓    | ✓     | ✓     | ✓    | ✓     | ✓        | ✓        | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓    |
+|LTE              | N/A  | N/A   | N/A   | ?⁵   | ✓⁷    | ✓⁷    | N/A  | N/A   | N/A      | N/A      | N/A   | N/A   | N/A   | N/A   | ✓⁷    | N/A   | N/A   | N/A    |
+|Bluetooth        | ✓    | ✓     | ✓     | ✓    | ✓     | ✓     | ✓    | ✓     | ✓        | ✓        | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓    |
+|Speakers         | ✓    | ✓     | ✓     | ✓⁵   | ✓    | ✓      | ✓    | ✓     | ✓        | ✓        | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓    |
+|Buttons          | ✓    | ✓     | ✓     | ✓    | ✓     | ✓     | ✓    | ✓     | ✓²       | ✓²       | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓²    | ?    |
+|SD Card Reader   | ✓    | ✓     | ✓     | ✓    | ✓     | ✓     | N/A  | N/A   | N/A      | N/A      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | N/A    |
+|Suspend          | ✓    | ✓     | ✓     | ✓    | ✓     | ✓     | ✓    | ✓     | ⁴        | ✓        | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓    |
+|Hibernate        | ✓    | ✓     | ✓     | ?    | ✓     | ?     | ✓    | ✓     | ✓        | ✓        | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?    |
+|S0ix ³           | ?    | ✓¹    | ?     | ✓    | ?     | ✓     | ✓    | ✓     | ✓        | ✓        | N/A   | N/A   | ✓     | ?     | ✓     | ✓     | ?     | ?    |
+|Sensors          | ✓    | ✓     | ?     | ✓    | ✓     | ✓     | ✓    | ✓     | ✓        | ❌       | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?     | ?    |
+|Battery Status   | ✓    | ✓¹    | ✓¹    | ✓⁵   | ✓     | ✓     | ✓¹   | ✓¹    | ✓¹       | ✓¹       | ✓     | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ❌    |
+|Performance Modes| ❌    | ✓¹    | ✓¹    | ❌   | ❌     | ?     | ?    | ?     | ✓¹       | ✓¹       | ❌     | ❌     | ❌    | ❌    | ✓¹    | ✓¹    | ✓¹    | ?    |
+|Dedicated GPU    | ✓¹   | ✓¹    | ✓¹    | N/A  | N/A   | N/A  | N/A  | N/A   | N/A      | N/A      | N/A   | N/A   | N/A   | N/A   | N/A   | N/A   | N/A   | N/A    |
+|Cameras          | ❌   | ❌    | ❌     | ❌   | ❌    | ❌     | ❌   | ❌    | ✓        | ✓        | ✓     | ✓     | ✓     | ❌    | ❌    | ❌    | ❌    | ?    |
 
 * ¹ Requires linux-surface kernel
 * ² Requires linux 5.4+

@@ -44,7 +44,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Buttons          | ✓    | ✓     | ✓     | ✓    | ✓     | ✓     | ✓    | ✓     | ✓²       | ✓²       | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓²    | ?    |
 |SD Card Reader   | ✓    | ✓     | ✓     | ✓    | ✓     | ✓     | N/A  | N/A   | N/A      | N/A      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | N/A    |
 |Suspend          | ✓    | ✓     | ✓     | ✓    | ✓     | ✓     | ✓    | ✓     | ⁴        | ✓        | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓    |
-|Hibernate        | ✓    | ✓     | ✓     | ?    | ✓     | ✓¹    | ✓    | ✓     | ✓        | ✓        | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?    |
+|Hibernate        | ✓    | ✓     | ✓     | ✓¹    | ✓     | ?    | ✓    | ✓     | ✓        | ✓        | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?    |
 |S0ix ³           | ?    | ✓¹    | ?     | ✓    | ?     | ✓     | ✓    | ✓     | ✓        | ✓        | N/A   | N/A   | ✓     | ?     | ✓     | ✓     | ?     | ?    |
 |Sensors          | ✓    | ✓     | ?     | ✓    | ✓     | ✓     | ✓    | ✓     | ✓        | ❌       | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?     | ?    |
 |Battery Status   | ✓    | ✓¹    | ✓¹    | ✓⁵   | ✓     | ✓     | ✓¹   | ✓¹    | ✓¹       | ✓¹       | ✓     | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ❌    |

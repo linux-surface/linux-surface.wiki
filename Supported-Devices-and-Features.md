@@ -50,7 +50,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Battery Status   | ✓    | ✓¹    | ✓¹    | ✓⁵   | ✓     | ✓     | ✓¹   | ✓¹    | ✓¹       | ✓¹       | ✓     | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ❌    |
 |Performance Modes| ❌    | ✓¹    | ✓¹    | ❌   | ❌     | ?     | ?    | ?     | ✓¹       | ✓¹       | ❌     | ❌     | ❌    | ❌    | ✓¹    | ✓¹    | ✓¹    | ?    |
 |Dedicated GPU    | ✓¹   | ✓¹    | ✓¹    | N/A  | N/A   | N/A  | N/A  | N/A   | N/A      | N/A      | N/A   | N/A   | N/A   | N/A   | N/A   | N/A   | N/A   | N/A    |
-|Cameras          | ❌   | ❌    | ❌     | ❌   | ❌    | ❌     | ❌   | ❌    | ✓        | ✓        | ✓     | ✓     | ✓     | ❌    | ❌    | ❌    | ❌    | ?    |
+|Cameras          | ❌   | ❌    | ❌     | ❌   | ❌    | ❌     | ❌   | ❌    | ✓        | ✓        | ✓     | ✓     | ✓     | ❌    | ❌    | ❌    | ❌    | ✓    |
 
 * ¹ Requires linux-surface kernel
 * ² Requires linux 5.4+

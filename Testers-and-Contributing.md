@@ -22,7 +22,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [raphtlw](https://github.com/raphtlw) | Surface Laptop 2 (8GB) Intel | Manjaro | KDE Plasma 5 |
 | [cvandal](https://github.com/cvandal) | Surface Laptop 3 (Intel) | Fedora | GNOME 3 |
 | [dplrs](https://github.com/dplrs) | Surface Pro 3 | Ubuntu 20.04.1 LTS | GNOME 3 |
-| [ckj996](https://github.com/ckj996) | Surface Laptop 3 (Intel 15") | Debian bullseye | GNOME 3 (Wayland) |
+| [ckj996](https://github.com/ckj996) | Surface Laptop 3 (Intel 15") | Debian bullseye | KDE Plasma 5 |
 | [SamLukeYes](https://github.com/SamLukeYes) | Surface Pro 6 (i7) | Manjaro unstable | GNOME 3 (Wayland) |
 
 ### Contributing acpidumps

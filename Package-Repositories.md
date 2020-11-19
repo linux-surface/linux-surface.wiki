@@ -11,7 +11,7 @@ To do this, run the following two commands:
 
 ```
 wget -qO - https://raw.githubusercontent.com/linux-surface/linux-surface/master/pkg/keys/surface.asc \
-    | sudo apt-key add -
+    | gpg --dearmor | sudo dd of=/etc/apt/trusted.gpg.d/linux-surface.gpg
 ```
 
 After this, you can add the repository itself by running:

@@ -81,8 +81,8 @@ See the [man pages](http://manpages.ubuntu.com/manpages/trusty/man5/thermal-conf
 
 * **Q:** How do I use the discrete GPU?
   <br>
-  **A:** Have a look at the [Surfae Aggregator Module Wiki](https://github.com/linux-surface/surface-aggregator-module/wiki/Discrete-GPU).
+  **A:** Have a look at the [Surface Aggregator Module Wiki](https://github.com/linux-surface/surface-aggregator-module/wiki/Discrete-GPU).
 
 * **Q:** How do I prevent the dGPU from throttling?
   <br>
-  **A:** Change the performance mode. Consult the [Surfae Aggregator Module Wiki](https://github.com/linux-surface/surface-aggregator-module/wiki/Performance-Modes) for details. Note: This only works when the AC is connected.
+  **A:** Change the performance mode. Consult the [Surface Aggregator Module Wiki](https://github.com/linux-surface/surface-aggregator-module/wiki/Performance-Modes) for details. Note: This only works when the AC is connected.

@@ -56,10 +56,6 @@ There is an easy workaround, though: **disable** the `Windows Boot Manager` with
 
 Both _GRUB_ and _rEFInd_ will auto-detect any Windows 10 installation and add it as a boot option in their boot menu, so you may still boot into Windows when you want or need to.
 
-**Alternative:** If these steps don't work, you can also tell the Windows boot loader to run a different EFI application. From a Windows Administrator command prompt:
-
-`# bcdedit /set "{bootmgr}" path "\EFI\ubuntu\shimx64.efi"`
-
 ### WiFi
 The Surface Go 2 comes with the _Intel WiFi 6 AX200 series_ adapter, which works out of the box on recent kernels.
 

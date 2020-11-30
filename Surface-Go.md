@@ -31,5 +31,5 @@ The Surface Go will probably not boot from GRUB or rEFInd after installing a Lin
 
 For more details about this problem, check the corresponding section in the Surface Go 2 Wiki page [2].
 
-[1] https://github.com/jakeday/linux-surface/issues/554#issuecomment-682290246
+[1] https://github.com/jakeday/linux-surface/issues/554#issuecomment-682290246  
 [2] https://github.com/linux-surface/linux-surface/wiki/Surface-Go-2#dual-booting-linux-and-windows

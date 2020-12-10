@@ -37,7 +37,7 @@ is required to be present at kernel boot time to support loading of the IPU3 IMG
 
 To test the cameras on the Surface devices we need [libcamera](https://libcamera.org) to provide the userspace support required to operate the cameras.
 
-First install the required dependencies ( **a '\' denotes the line is continued**)
+First install the required dependencies ( **a '\\' denotes the line is continued**)
 
 ```
 $ sudo apt install \

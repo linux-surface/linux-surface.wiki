@@ -18,6 +18,7 @@
   - [[Surface Pro 7|Surface-Pro-7]]
   - [[Surface Dock|Surface-Dock]]
 - [[Marvell 88W8897 quirks|Marvell-88W8897-quirks]]
+- [[Camera Support|Camera-Support]]
 - [[Links and Associated Projects|Links-and-Associated-Projects]]
 - [[Testers and Contributing|Testers-and-Contributing]]
 - [[Known Issues / FAQ|Known-Issues-and-FAQ]]

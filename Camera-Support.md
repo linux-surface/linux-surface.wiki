@@ -39,60 +39,55 @@ To test the cameras on the Surface devices we need [libcamera](https://libcamera
 
 First install the required dependencies ( **a '\' denotes the line is continued**)
 
-**$ sudo apt install \**
+```
+$ sudo apt install \
+    build-essential meson ninja-build pkg-config libgnutls28-dev openssl \
+    python3-pip python3-yaml python3-ply python3-jinja2 \
+    qtbase5-dev libqt5core5a libqt5gui5 libqt5widgets5 qttools5-dev-tools \
+    libtiff-dev libevent-dev \
+    clang libc++-dev libc++abi-dev
 
-**build-essential meson ninja-build pkg-config libgnutls28-dev openssl \
-python3-pip python3-yaml python3-ply python3-jinja2 \
-qtbase5-dev libqt5core5a libqt5gui5 libqt5widgets5 qttools5-dev-tools \
-libtiff-dev libevent-dev \
-clang libc++-dev libc++abi-dev**
-
-**$ pip3 install --user meson**
-
-**$ pip3 install --user --upgrade meson**
+$ pip3 install --user meson
+$ pip3 install --user --upgrade meson
+```
 
 And now obtain and build libcamera:
-
-**$ git clone** [https://git.libcamera.org/libcamera/libcamera.git](https://git.libcamera.org/libcamera/libcamera.git/) -b surface
-
-**$ cd libcamera**
+```
+$ git clone https://git.libcamera.org/libcamera/libcamera.git
+$ cd libcamera
+```
 
 Configure libcamera minimally for the Surface
-
-**$ CC=clang CXX=clang++ meson build -Dpipelines=uvcvideo,ipu3 -Dprefix=/usr**
-
-**$ ninja -C build**
-
-**$ sudo ninja -C build install**
+```
+$ CC=clang CXX=clang++ meson build -Dpipelines=uvcvideo,ipu3 -Dprefix=/usr
+$ ninja -C build
+$ sudo ninja -C build install
+```
 
 Running on a fresh system, I needed to run this, and it doesn't hurt to be sure (*but shouldn't be needed*):
 
-**$ ldconfig**
+`$ ldconfig`
 
 ### Ensure your user account has permissions
 
 Make sure your user is part of the 'video' group. (you only need to do this once on the machine)
-
-**$ sudo usermod -aG video $USER**
-
-**$ newgrp video**
+```
+$ sudo usermod -aG video $USER
+$ newgrp video
+```
 
 ### Test with 'cam'
 
 Now you can run cam --list and you should see the sensor listed
-
-**$ cam --list**
-
-**Available cameras:
-1: Internal front camera (\*SB*.PCI0.LNK1)**
+```
+$ cam --list
+Available cameras:
+1: Internal front camera (\*SB*.PCI0.LNK1)
+```
 
 and running qcam should (all being well) get you a view of the video capture.
 
-**$ qcam**
-
-
-
-# Testing
+`$ qcam`
 
 
 # Applications

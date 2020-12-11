@@ -5,6 +5,14 @@ This page will detail the steps required to be able to get the camera working on
 
 # Kernel Support
 
+Extended Kernel patches and drivers are required to be built to support  your device.
+These are currently being integrated through: https://github.com/linux-surface/kernel/pull/73 and should be available soon through 
+https://github.com/linux-surface/kernel
+
+Support for this is ongoing, and will be updated here.
+Follow https://github.com/linux-surface/linux-surface/issues/91 for the ongoing discussions.
+
+
 On a Surface Go 2 a workaround is required to enable the front camera support:
 ### I2C Workaround
 
@@ -31,15 +39,11 @@ The file:
 
 is required to be present at kernel boot time to support loading of the IPU3 IMGU device.
 
-Further more, extended Kernel patches and drivers are required to be built to support  your device.
-
-Support for this is ongoing, and will be updated here.
-Follow https://github.com/linux-surface/linux-surface/issues/91 for the ongoing discussions.
-
-
 # libcamera Support
 
 To test the cameras on the Surface devices we need [libcamera](https://libcamera.org) to provide the userspace support required to operate the cameras.
+
+Note the use of 'clang' to compile. This is optional, however required if you wish to build libcamera with Chromium.
 
 First install the required dependencies ( **a '\\' denotes the line is continued**)
 

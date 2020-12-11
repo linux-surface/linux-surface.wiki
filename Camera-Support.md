@@ -31,6 +31,10 @@ The file:
 
 is required to be present at kernel boot time to support loading of the IPU3 IMGU device.
 
+Further more, extended Kernel patches and drivers are required to be built to support  your device.
+
+Support for this is ongoing, and will be updated here.
+Follow https://github.com/linux-surface/linux-surface/issues/91 for the ongoing discussions.
 
 
 # libcamera Support

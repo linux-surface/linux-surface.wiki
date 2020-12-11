@@ -1,7 +1,14 @@
 Running the cameras on Surface is a work in progress.
 
+Please note that where your camera is marked as working (✅), the expected output is still likely to be an incorrectly coloured 'green-tinted' image until the image algorithms are implemented.
+
 This page will detail the steps required to be able to get the camera working on your device, with the current latest support.
 
+| Device 	| Front 	| Back 	 	| IR 	 	|
+|--------	|-------	|------	 	|----	 	|
+| Surface Go 2	|  OV5693 ✅   	| OV8865 🚫   	|  OV7251 🚫 	|
+|        	|       	|     	  	|    	 	|
+|        	|       	|      	 	|    	 	|
 
 # Kernel Support
 

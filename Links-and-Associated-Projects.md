@@ -25,11 +25,10 @@ Additional support for other distributions is provided by the following projects
 Please refer to the [[utilities and packages|Utilities-and-Packages]] page for more information.
 
 - https://github.com/linux-surface/surface-control:
-  The `surface` command-line tool for various purposes, such as controlling the dGPU and performance mode on the Surface Book 2.
-  Currently only relevant for the Surface Book 2.
+  The `surface` command-line tool for various purposes, such as controlling the performance mode.
 - https://github.com/linux-surface/surface-dtx-daemon:
   Detachment system (DTX) daemon for the Surface Book 2.
-  This allows you to run scripts (e.g. for unmounting USB devices) before the clipboard can be detached from the base of the Surface Book 2.
+  This allows you to run scripts (e.g. for unmounting USB devices) before the clipboard can be detached from the base of the Surface Book 2 and 3.
   Also speeds up the detachment process as it, without this daemon, will wait for a time-out.
 
 ## Firmware
@@ -45,16 +44,6 @@ Please refer to the [[utilities and packages|Utilities-and-Packages]] page for m
 
 Please refer to the [[package repositories|Package-Repositories]] page for more information and how to use them.
 
-- https://tmsp.io/git/linux-surface/debian:
-  Git instance for Debian binary package repository, provided by @StollD and updated by @StollD and @qzed.
-- https://tmsp.io/git/linux-surface/arch:
-  Git instance for Arch Linux binary package repository, provided by @StollD and updated by @StollD and @qzed.
-- https://github.com/StollD/fedora-linux-surface:
-  Git instance for Fedora repository and package `.spec` files provided by @StollD.
-- https://git.neverserio.us/repo/phuntoo:
-  Git instance containing Gentoo `.ebuild`s, provided by @phunyguy.
-  See https://www.phuntoo.org/surface for more information.
-
 ## Kernel and Kernel-Patches
 
 ### Patches included in this repository
@@ -62,15 +51,20 @@ Please refer to the [[package repositories|Package-Repositories]] page for more 
 - https://github.com/linux-surface/kernel:
   Main development repository.
   Patches will be developed there and moved over here if considered stable.
-- https://github.com/linux-surface/kernel-configs:
-  Repository for kernel configuration files.
-  Look here for configurations if you want to build your own kernel with the linux-surface patches.
-  Currently only Arch Linux and Debian configs are provided, which are based on the respective default configs of those distributions.
 - https://github.com/linux-surface/surface-aggregator-module:
   Main development repository for the Surface Aggregator Module (SAM) driver (formerly surface-acpi).
   This repository contains patches containing Surface ACPI/Platform drivers and a module version of this driver, which contains additional debug functionality.
 - https://github.com/linux-surface/intel-precise-touch:
   New IPTS driver without the requirement for GuC submission. (Used on kernel 5.5+) 
+- https://github.com/linux-surface/surface-gpe:
+  Enables wake-up from suspend by opening the lid.
+- https://github.com/linux-surface/surface-hotplug:
+  Enables D3cold and hotplug support for the dGPU on the Surface Book 2 and 3.
+
+### Camera Patches (Work in Progress)
+- https://github.com/djrscally/miix-510-cameras/
+- https://github.com/kitakar5525/surface-ipu3-cameras
+- https://github.com/djrscally/surface-ipu3-cameras
 
 ### Additional patchsets
 

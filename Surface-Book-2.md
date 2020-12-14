@@ -81,7 +81,7 @@ See the [man pages](http://manpages.ubuntu.com/manpages/trusty/man5/thermal-conf
 
 * **Q:** How do I use the discrete GPU?
   <br>
-  **A:** Have a look at the [Surface Aggregator Module Wiki](https://github.com/linux-surface/surface-aggregator-module/wiki/Discrete-GPU).
+  **A:** Have a look at the [Surface Hotplug Wiki](https://github.com/linux-surface/surface-hotplug/wiki).
 
 * **Q:** How do I prevent the dGPU from throttling?
   <br>

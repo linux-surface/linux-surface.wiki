@@ -13,9 +13,8 @@ Debian packages will also be published at https://github.com/linux-surface/libwa
 ## Surface Control Utility
 
 The [`surface`][surface-control] command line utility (`surface-control` package) aims to provide a unified command line interface to various aspects of Microsoft Surface devices.
-At the moment, this is utility is only relevant to the Surface Book 2.
-It allows you to control the power state of the discrete GPU (dGPU), change the performance mode (e.g. switch between _Default_, _Battery Saver_, _Better Performance_, and _Best Performance_) impacting the cooling behavior of the device, and control the clipboard latch (e.g. trigger undocking) directly from the command line.
-Note that all these aspects can be manually triggered, e.g. via sysfs (see [[1][surface-acpi-perfmode],[2][surface-dgpu]]), and this utility only aims to provide a central, easy to use interface for it.
+It allows you to change the performance mode (e.g. switch between _Default_, _Battery Saver_, _Better Performance_, and _Best Performance_) impacting the cooling behavior of the device, and, on the Surface Book 2 and 3, control the clipboard latch (e.g. trigger undocking) directly from the command line.
+Note that all these aspects can be manually triggered, e.g. via sysfs (see [[1][surface-acpi-perfmode]]), and this utility only aims to provide a central, easy to use interface for it.
 
 For more information, please refer to the help functionality of this utility, e.g. by running `surface --help` or `surface <command> --help`.
 
@@ -35,6 +34,5 @@ The per-user daemon takes care of notifications, i.e. it notifies you when the l
 
 [surface-control]: https://github.com/linux-surface/surface-control
 [surface-acpi-perfmode]: https://github.com/linux-surface/surface-aggregator-module#setting-the-performance-mode
-[surface-dgpu]: https://github.com/linux-surface/surface-aggregator-module#controlling-the-dgpu-power-state
 [surface-dtx-daemon]: https://github.com/linux-surface/surface-dtx-daemon
 [surface-fix-eraser]: https://github.com/linux-surface/surface-fix-eraser

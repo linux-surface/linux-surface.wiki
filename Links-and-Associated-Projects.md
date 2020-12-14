@@ -24,6 +24,9 @@ Additional support for other distributions is provided by the following projects
 
 Please refer to the [[utilities and packages|Utilities-and-Packages]] page for more information.
 
+- https://github.com/linux-surface/iptsd:
+  IPTS user-space daemon.
+  Responsible for processing raw touch input into a format that can be understood and handled by the kernel.
 - https://github.com/linux-surface/surface-control:
   The `surface` command-line tool for various purposes, such as controlling the performance mode.
 - https://github.com/linux-surface/surface-dtx-daemon:

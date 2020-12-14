@@ -6,15 +6,14 @@ In addition to the patched kernel, there are also some tools and packages you ma
 If you use the Gnome desktop environment, you should install the patched libwacom package.
 This allows Gnome to automatically detect your touchscreen and stylus input and rotate it along with the screen.
 To check if your device is identified correctly, you can run `libwacom-list-local-devices`.
-The patches can be found at https://github.com/linux-surface/libwacom-surface-patches, ready-to-install packages (`libwacom-surface`) in our [[package repositories|Package-Repositories]], or on the Arch user repository (AUR) for Arch Linux users.
-Debian packages will also be published at https://github.com/linux-surface/libwacom-surface-deb/releases.
+The patches can be found at https://github.com/linux-surface/libwacom-surface, ready-to-install packages (`libwacom-surface`) in our [[package repositories|Package-Repositories]], or on the Arch user repository (AUR) for Arch Linux users.
 
 
 ## Surface Control Utility
 
 The [`surface`][surface-control] command line utility (`surface-control` package) aims to provide a unified command line interface to various aspects of Microsoft Surface devices.
 It allows you to change the performance mode (e.g. switch between _Default_, _Battery Saver_, _Better Performance_, and _Best Performance_) impacting the cooling behavior of the device, and, on the Surface Book 2 and 3, control the clipboard latch (e.g. trigger undocking) directly from the command line.
-Note that all these aspects can be manually triggered, e.g. via sysfs (see [[1][surface-acpi-perfmode]]), and this utility only aims to provide a central, easy to use interface for it.
+Note that all these aspects can be manually triggered, e.g. via sysfs (see [Surface Aggregator Module wiki][surface-perfmode]), and this utility only aims to provide a central, easy to use interface for it.
 
 For more information, please refer to the help functionality of this utility, e.g. by running `surface --help` or `surface <command> --help`.
 
@@ -33,6 +32,5 @@ The per-user daemon takes care of notifications, i.e. it notifies you when the l
 
 
 [surface-control]: https://github.com/linux-surface/surface-control
-[surface-acpi-perfmode]: https://github.com/linux-surface/surface-aggregator-module#setting-the-performance-mode
+[surface-perfmode]: https://github.com/linux-surface/surface-aggregator-module/wiki/Performance-Modes
 [surface-dtx-daemon]: https://github.com/linux-surface/surface-dtx-daemon
-[surface-fix-eraser]: https://github.com/linux-surface/surface-fix-eraser

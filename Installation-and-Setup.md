@@ -114,7 +114,6 @@ After you've completed the installation process described above, there are a few
   - Install `libwacom-surface` for better stylus and touch support e.g. in Gnome
   - If using a Surface Book 2:
     - Surface DTX daemon, allowing you to better control the clipboard detachment system
-    - `surface` command line utility via which you can control its discrete GPU.
 
 ### Setting your clock to localtime to fix dual-boot time skew
 

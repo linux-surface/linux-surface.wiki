@@ -3,7 +3,7 @@
 :---------------:|:-----------------:|:----------------:
 Keyboard         | hid-generic       | hid-generic
 Touchpad         | hid-multitouch    | hid-multitouch
-Tablet Mode      | -                 | surface_sam
+Tablet Mode      | -                 | surface_dtx
 Touchscreen      | -                 | intel_ipts
 Pen              | -                 | intel_ipts
 WiFi             | mwifiex           | mwifiex ³
@@ -15,9 +15,9 @@ Suspend          | ✓²                | ✓
 Hibernate        | ✓                 | ✓
 S0ix             | -                 | ✓
 Sensors          | iio-sensor-proxy  | iio-sensor-proxy
-Battery Status   | -                 | surface_sam
-Performance Modes| -                 | surface_sam
-Dedicated GPU    | -                 | surface_sam
+Battery Status   | -                 | surface_acpi_notify
+Performance Modes| -                 | surface_perfmode
+Dedicated GPU    | -                 | surface_hotplug
 Cameras          | -                 | -
 
 * ¹ requires linux 5.4+

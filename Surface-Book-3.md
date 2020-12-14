@@ -9,7 +9,7 @@ Add `reboot=pci` to your kernel boot parameters.
 
 * **Q:** How do I use the discrete GPU?
   <br>
-  **A:** Have a look at the [Surfae Aggregator Module Wiki](https://github.com/linux-surface/surface-aggregator-module/wiki/Discrete-GPU).
+  **A:** Have a look at the [Surfae Hotplug Wiki](https://github.com/linux-surface/surface-hotplug/wiki).
 
 * **Q:** How do I prevent the dGPU from throttling?
   <br>

@@ -108,3 +108,27 @@ and running qcam should (all being well) get you a view of the video capture.
 # Applications
 
 ## Chromium
+
+
+
+# Development Information
+
+## Module IDs and Sensor Mappings
+
+| Device  | ISP   | Front Sensor | Front Module | Rear Sensor | Rear Module | IR Sensor | IR Module |
+|---------|-------|--------------|--------------|-------------|-------------|-----------|-----------|
+| SGo1    | IPU3  | OV5693       | YHCU         | OV8865      | YHCT        | OV7251    | YHCV      |
+| SGo2    | IPU3  | OV5693       | YHCU         | OV8865      | YHCT        | OV7251    | YHCV      |
+| SB1     | IPU3  | OV5693       | MSHW0070     | OV8865      | MSHW0071    | OV7251    | MSHW0072  |
+| SB2 13" | IPU3  | OV5693       | MSHW0140     | OV8865      | MSHW0141    | OV7251    | MSHW0142  |
+| SB2 15" | IPU3  | OV5693       | MSHW0150     | OV8865      | MSHW0151    | OV7251    | MSHW0152  |
+| SB3 13" | IPU4  | OV5693       | MSHW0210     | OV8865      | MSHW0211    | OV7251    | MSHW0212  |
+| SB3 15" | IPU4  | OV5693       | MSHW0200     | OV8865      | MSHW0201    | OV7251    | MSHW0202  |
+| SL1     | IPU3  | OV9734       | MSHW0073     | -           | -           | OV7251    | MSHW0074  |
+| SL2     | IPU3  | OV9734       | MSHW0073     | -           | -           | OV7251    | MSHW0074  |
+| SP4     | IPU3  | OV5693       | MSHW0070     | OV8865      | MSHW0071    | OV7251    | MSHW0072  |
+| SP5     | IPU3  | OV5693       | MSHW0120     | OV8865      | MSHW0121    | OV7251    | MSHW0122  |
+| SP6     | IPU3  | OV5693       | MSHW0120     | OV8865      | MSHW0121    | OV7251    | MSHW0122  |
+| SP7     | IPU4  | OV5693       | MSHW0190     | OV8865      | MSHW0191    | OV7251    | MSHW0192  |
+
+Note: SL3 and SLGo1 use generic USB cameras and work out of the box.

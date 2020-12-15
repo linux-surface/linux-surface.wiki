@@ -132,3 +132,19 @@ and running qcam should (all being well) get you a view of the video capture.
 | SP7     | IPU4  | OV5693       | MSHW0190     | OV8865      | MSHW0191    | OV7251    | MSHW0192  |
 
 Note: SL3 and SLGo1 use generic USB cameras and work out of the box.
+
+
+## ACPI Sensor IDs
+
+| Sensor ID | ACPI ID          |
+|-----------|------------------|
+| AR0330    | APTA0330         |
+| IMX135    | INT3471          |
+| OV2680    | OVTI2680         |
+| OV2740    | INT3474          |
+| OV5648    | OVTI5648         |
+| OV5693    | INT33BE          |
+| OV7251    | INT347E          |
+| OV8835    | OV8835, OVTI8835 |
+| OV8865    | INT347A          |
+| OV9734    | OVTI9734         |

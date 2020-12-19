@@ -110,94 +110,37 @@ Link to issues for reference.
 - https://github.com/jakeday/linux-surface/issues/456#issuecomment-550276156
 - https://github.com/jakeday/linux-surface/issues/572#issuecomment-542115727
 
-## Eraser doesn't work
-
-Update to libinput 1.15.0 which [includes the fix](https://gitlab.freedesktop.org/libinput/libinput/commit/d20bbfa5cb56e8bc47da4a7a9ff8fe548514d2ac). You may have to manually build the package if it's not available yet for your distribution.
-
 ## Sleep script
 
-This is now largely unnecessary, but some issues like IPTS not working after suspend (prior to 5.5 only) or bluetooth spontaneously waking up your device can be worked around with a sleep script.
+This is now largely unnecessary, but some issues like bluetooth spontaneously waking up your device can be worked around with a sleep script.
 
 `/lib/systemd/system-sleep/sleep`
 ``` bash
 #!/bin/sh
 
 case $1 in
-  pre)    # unload the modules before going to sleep
-
+  pre)
     # Disable bluetooth if no device is connected
     if ps cax | grep bluetoothd && ! bluetoothctl info; then
       bluetoothctl power off
     fi
 
-    ## Disable bluetooth regardless if devices are connected (see notes below)
+    ## If you have spontaneous wakeups, you may want to disable
+    ## bluetooth completely, regardless if any devices are connected or not.
+    ## Note that you may be required to re-connect your devices after resume
+    ## if you choose this change.
     # if ps cax | grep bluetoothd; then
     #   bluetoothctl power off
     # fi
-
-    ## IPTS: see notes below
-    ## > Remove IPTS from ME side
-    # modprobe -r ipts_surface
-    # modprobe -r intel_ipts
-    # modprobe -r mei_hdcp
-    # modprobe -r mei_me
-    # modprobe -r mei
-    ## > Remove IPTS from i915 side
-    # for i in $(find /sys/kernel/debug/dri -name i915_ipts_cleanup); do
-    #   echo 1 > $i
-    # done
     ;;
-  post)   # re-load modules after resume
-    ## IPTS: see notes below
-    ## > Load IPTS from i915 side
-    # for i in $(find /sys/kernel/debug/dri -name i915_ipts_init); do
-    #   echo 1 > $i
-    # done
-    ## > Load IPTS from ME side
-    # modprobe mei
-    # modprobe mei_me
-    # modprobe mei_hdcp
-    # modprobe intel_ipts
-    # modprobe ipts_surface
-
+  post)
     # Restart bluetooth
     if ps cax | grep bluetoothd; then
       bluetoothctl power on
     fi
     ;;
 esac
-
-# Notes:
-#
-# - For IPTS, see
-#   >  https://github.com/jakeday/linux-surface/issues/544#issuecomment-519126757
-#   for an explanation/discussion. We do not unload/reload modules for now as
-#   the IPTS drivers should be able to resume/suspend without this. If you
-#   experience any issues on suspend/resume, please file an appropriate issue or
-#   join the discussion linked above so that we can fix it. As a temporary
-#   workaround, you may want to uncomment the IPTS-related lines above.
-#
-# - For bluetooth: If you have spontaneous wakeups, you may want to disable
-#   bluetooth completely, regardless if any devices are connected or not, by
-#   removing the `! bluetoothctl info;` part as indicated in the comment (e.g.
-#   comment-out the original check and comment-in the one below). Note that you
-#   may be required to re-connect your devices after resume if you choose this
-#   change.
 ```
-
-## v5.6+: Only single-touch OR stylus works
-
-Unfortunately, the old IPTS driver does not work with the newer kernels, which forces us to implement a new driver.
-This means that, at the moment and on the latest kernels, only either stylus or single-touch mode works.
-If you want full touch and pen support, you should use the 4.19 LTS kernel for now.
-
-By default, the new driver is in "stylus" mode.
-You can switch between the two modes via the `singletouch` parameter, i.e. load the `ipts` module with `singletouch=y` to enable single-touch mode (e.g. run `sudo modprobe -r ipts && sudo modprobe ipts singletouch=y`).
-You can permanently change the mode by creating a new file `/etc/modprobe.d/ipts.conf` and adding
-```
-options ipts singletouch=y
-```
-For a simple script to change the mode, have a look at https://gist.github.com/StollD/52383a9e67a2dc8738348a8fb926db42.
 
 ## No right-click in Gnome with Type Cover
 

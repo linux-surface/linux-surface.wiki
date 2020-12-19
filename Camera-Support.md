@@ -1,8 +1,12 @@
-Running the cameras on Surface is a work in progress.
+Running the cameras on Surface is a work in progress. 
+Follow https://github.com/linux-surface/linux-surface/issues/91 for the ongoing discussions.
+
 
 Please note that where your camera is marked as working (✅), the expected output is still likely to be an incorrectly coloured 'green-tinted' image until the image algorithms are implemented.
 
 This page will detail the steps required to be able to get the camera working on your device, with the current latest support.
+
+If you have successfully enabled your camera on a device not yet in this table, please update it:
 
 | Device 	| Front 	| Back 	 	| IR 	 	|
 |--------	|-------	|------	 	|----	 	|
@@ -12,12 +16,10 @@ This page will detail the steps required to be able to get the camera working on
 
 # Kernel Support
 
-Extended Kernel patches and drivers are required to be built to support  your device.
-These are currently being integrated through: https://github.com/linux-surface/kernel/pull/73 and should be available soon through 
-https://github.com/linux-surface/kernel
+Extended Kernel patches and drivers are required to be built to support your device.
+The best way to obtain these for a Surface device is to build the latest released kernel from: https://github.com/linux-surface/kernel
 
-Support for this is ongoing, and will be updated here.
-Follow https://github.com/linux-surface/linux-surface/issues/91 for the ongoing discussions.
+Supporting the Camera on the Surface range requires extending the Intel IPU3 driver to support the Windows based ACPI definitions. This is being handled by an extension to the IPU3-CIO2 driver called the CIO2-Bridge.
 
 
 On a Surface Go 2 a workaround is required to enable the front camera support:
@@ -109,7 +111,8 @@ and running qcam should (all being well) get you a view of the video capture.
 
 ## Chromium
 
-
+Chromium integration is being developed, and a development tree is available at: https://github.com/libcamera-org/chromium/
+This is not yet available in a packaged form, and requires building Chromium from source. This is no small undertaking, community support in packaging this for a binary release is welcome.
 
 # Development Information
 

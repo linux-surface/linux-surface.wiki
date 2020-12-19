@@ -1,6 +1,9 @@
-This guide will take you through the process of installing Linux on a fresh Surface device, installing a patched kernel that will enable more functionality, then addressing device-specific quirks and issues.
+This guide will take you through the process of installing Linux on a fresh
+Surface device, installing a patched kernel that will enable more functionality,
+then addressing device-specific quirks and issues.
 
-Some distribution-specific instructions also exist. You may want to look at one of the following repositories:
+Some distribution-specific instructions also exist. You may want to look at one
+of the following repositories:
 
 - NixOS: https://github.com/hpfr/system/blob/2e5b3b967b0436203d7add6adbd6b6f55e87cf3c/hosts/linux-surface.nix
 
@@ -12,88 +15,301 @@ You will need:
 
 - A Surface device (of course!)
 - A USB drive to use as the install medium
-- For some devices where the keyboard doesn't work without the patched kernel: A spare keyboard (and mouse/USB hub if necessary) so you can install the distribution.
+- For Surface Laptops: A spare keyboard (and mouse/USB hub if necessary so you can
+  install Linux.
 
-Before you start, it's also heavily recommended to **update all firmware on Windows** via Windows Update. It should fix various hardware-level bugs.
+Before you start, it's also heavily recommended to **update all firmware on Windows**
+via Windows Update. It should fix various hardware-level bugs.
 
 ## Installation
 
-1. **Make a bootable USB**. Follow the your distribution's guide to make an install medium that will be used for installing Linux.
+1. **Make a bootable USB**
+    - Follow the your distribution's guide to make an install medium that will be used for installing Linux.
     - [Ubuntu instructions](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows)
     - [Arch instructions](https://wiki.archlinux.org/index.php/USB_flash_installation_media)
     - [Fedora instructions](https://docs.fedoraproject.org/en-US/fedora/f31/install-guide/install/Preparing_for_Installation/#sect-preparing-boot-media)
-2. **Shrink the windows partition**. (This step can be skipped if you don't want to keep a Windows install).
+
+2. **Shrink the windows partition**
+    - This step can be skipped if you don't want to keep a Windows install
     - Go to Control Panel -> System and Security -> Administrative Tools -> Computer Management -> Storage -> Disk Management.
     - Right click on the Windows partition and shrink the volume as much as you'd like (a minimum of 50 GB is recommended).
-3. **[Disable secure boot](https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/disabling-secure-boot)**. (Can be re-configured and re-enabled after installation, as detailed on the [[Secure Boot|Secure-Boot]] page).
+
+3. **[Disable secure boot](https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/disabling-secure-boot)**
+   - Only do this if your distribution doesn't support Secure Boot.
+   - Fedora and Debian / Ubuntu both support it, while Arch doesn't.
+   - If the USB doesn't boot because of verification errors, just disable it.
+
 4. **[Boot into UEFI to change the boot order to allow booting from USB](https://support.microsoft.com/en-us/help/4023511/surface-boot-surface-from-a-usb-device)**
+
 5. **Install your distribution via a bootable USB.**
-   - You can use the `toram` boot param on Ubuntu (or `copytoram=y` on Arch) which will copy the resouces to RAM, allowing you to disconnect the USB and plug in an external keyboard.
-    - gen7: If you are having issues with the boot process hanging (and your linux is older than 5.5), **temporarily** add `modprobe.blacklist=intel_lpss_pci` to the boot params (Press `e` on the bootloader screen) for the duration of the install. The custom kernel includes a patch for this issue, and **[forgetting to remove the parameter afterwards will break things](https://github.com/linux-surface/linux-surface/issues/53#issuecomment-581180000)**.
+   - You can use the `toram` boot param on Ubuntu (or `copytoram=y` on Arch) which will copy the resouces to RAM,
+     allowing you to disconnect the USB and plug in an external keyboard.
+   - gen7: If you are having issues with the boot process hanging (and your linux is older than 5.5),
+     **temporarily** add `modprobe.blacklist=intel_lpss_pci` to the boot params (Press `e` on the bootloader screen)
+	 for the duration of the install. The custom kernel includes a patch for this issue, and
+	 **[forgetting to remove the parameter afterwards will break things](https://github.com/linux-surface/linux-surface/issues/53#issuecomment-581180000)**.
 
 ## Surface Kernel Installation
 
-After the previous step, you now have a bootable Linux distribution on your device, but on newer devices, a lot of features might not be working at this point. In this step you'll install the patched kernel with Surface drivers (and firmware). We're working towards upstreaming as much of the changes as possible.
+After the previous step, you now have a bootable Linux distribution on your device,
+but on newer devices, a lot of features might not be working at this point. In this
+step you'll install the patched kernel with Surface drivers (and firmware). We're
+working towards upstreaming as much of the changes as possible.
 
-Before installing the custom kernel, make sure that you have installed the DKMS version of any out-of-tree kernel module that you have installed (`zfs` -> `zfs-dkms`, `nvidia` -> `nvidia-dkms` etc.). Otherwise these modules will not work with the custom linux-surface kernel.
+Before installing the custom kernel, make sure that you have installed the DKMS version
+of any out-of-tree kernel module that you have installed (`zfs` -> `zfs-dkms`, `nvidia` -> `nvidia-dkms` etc.).
+Otherwise these modules will not work with the custom linux-surface kernel.
 
 There are multiple ways in which you can install and set up the linux-surface kernel:
-- Use one of our [[binary package repositories|Package-Repositories]] (for Debian-, Arch- or Fedora-based distributions) which allows for automatic kernel updates via the package manager of your distribution.
-- Install one of the pre-built releases we provide in the [releases][releases] section of this repo (for Debian-, Arch- or Fedora-based distributions)
+- Use one of our [[binary package repositories|Package-Repositories]] which allows for automatic
+  kernel updates via the package manager of your distribution.
+- Install one of the pre-built releases we provide in the releases section of this repo.
 - [[You can build it from source.|Compiling-the-Kernel-from-Source]]
 
 The recommended route uses package repositories:
 
-1. **[[Add the package repository|Package-Repositories]].**
+- [Debian / Ubuntu](#Debian--Ubuntu)
+- [Arch](#Arch)
+- [Fedora](#Fedora)
+- [Fedora Silverblue](#Fedora-Silveblue)
 
-2. **Install the required packages.**
+### Debian / Ubuntu
+First you need to import the keys we use to sign packages.
 
-   - For Arch:
-     ```
-     sudo pacman -S linux-surface-headers linux-surface surface-ipts-firmware iptsd
-     ```
-     If you have Secure Boot set up, run this command for installing the signing key for linux-surface:
-     ```
-     sudo pacman -S linux-surface-secureboot-mok
-     ```
-     Do **not** run it if you don't have Secure Boot setup (i.e. only run it if the stock kernel boots with Secure Boot set to "Microsoft + 3rd Party" in the UEFI)
+```bash
+$ wget -qO - https://raw.githubusercontent.com/linux-surface/linux-surface/master/pkg/keys/surface.asc \
+    | gpg --dearmor | sudo dd of=/etc/apt/trusted.gpg.d/linux-surface.gpg
+```
 
-     _Note:_ You will need an AUR helper (e.g. `yay`) to install the `linux-surface-secureboot-mok` package due to dependencies in AUR.
-     You will also need an AUR helper if you plan to install the `libwacom-surface`, `surface-dtx-daemon`, or `surface-control` packages as they are provided via AUR.
+After this you can add the repository configuration and update APT.
 
-   - For Debian:
-     ```
-     sudo apt-get install linux-headers-surface linux-image-surface surface-ipts-firmware libwacom-surface iptsd
-     ```
-     If your distribution supports Secure Boot, run this command for installing the signing key for linux-surface:
-     ```
-     sudo apt-get install linux-surface-secureboot-mok
-     ```
-     Do **not** run it if your distro doesn't support Secure Boot (i.e. only run it if the stock kernel boots with Secure Boot set to "Microsoft + 3rd Party" in the UEFI)
+```bash
+$ echo "deb [arch=amd64] https://pkg.surfacelinux.com/debian release main" \
+	| sudo tee /etc/apt/sources.list.d/linux-surface.list
 
-   - For Fedora:
-     ```
-     sudo dnf install kernel-surface surface-firmware surface-secureboot iptsd
-     sudo dnf install --allowerasing libwacom-surface
-     ```
+$ sudo apt update
+```
 
-     On Fedora, the last three versions of the stock kernel are kept around as a fallback in case a new update turns out to be broken. If you want the same behaviour for the surface kernel, run the following command.
+Now you can install the linux-surface kernel and its dependencies. You should also
+enable the iptsd service for touchscreen support.
 
-     **Note**: This is **not** recommended as it can lead to unnormal behaviour by the package manager. Unless you know what you are doing you should only keep one version of the surface kernel around, and use the up to 4 stock kernels as a backup.
-     ```
-     sudo dnf config-manager --save --setopt='installonlypkgs=installonlypkg(kernel-surface)'
-     ```
+```bash
+$ sudo apt install linux-image-surface linux-headers-surface iptsd libwacom-surface
+$ sudo systemctl enable iptsd
+```
 
-   With kernel 5.8 and later, you also need to install `iptsd` for touch support and **enable the iptsd daemon** (`sudo systemctl enable iptsd.service`).
+After that you can install our secureboot key. This will import the key that the linux-surface
+kernel is signed with into your bootloader, so that the kernel is bootable without disabling
+secureboot. This package will print instructions to the terminal, so please install it on its
+own, not as part of a bigger batch of packages.
 
-3. **Update your bootloader to point to the new kernel.**
-   By default, the kernel is installed alongside the mainline one provided by your distribution. This way you have a backup kernel you can use if something goes wrong.
-   Please refer to the instructions provided by your bootloader and/or distribution on how to re-configure the bootloader to boot from a custom kernel.
-   If using rEFInd as boot manager, it may automatically pick up the custom surface kernel (reported on SB1 running POP!_OS 20.04).
+```bash
+$ sudo apt install linux-surface-secureboot-mok
+```
 
-4. Finally, reboot your system and boot into the linux-surface kernel.
-   **Please make sure that you actually booted into the right kernel by checking `uname -a` before opening any issues.** This should give you a version string containing `surface`. If not, your bootloader was not properly configured and you're still running the normal kernel.
+If your Debian derivate does not support secure boot, please skip the last step.
 
+The linux-surface kernel will be installed alongside the default kernel provided by
+the distribution. This way you have a backup kernel you can use if something goes wrong.
+The bootloader will pick up the kernel by default, but you should update its configuration
+to make sure it was recognized.
+
+```bash
+$ sudo update-grub
+```
+
+Finally, reboot your system and you should boot into the linux-surface kernel. Please make sure
+you are actually using the right kernel by checking if the output of `uname -a` contains the string
+`surface`. If it doesn't contain that string, you are still using the default kernel and need to
+configure your bootloader.
+
+### Arch
+First you need to import the keys we use to sign packages.
+
+```bash
+$ wget -qO - https://raw.githubusercontent.com/linux-surface/linux-surface/master/pkg/keys/surface.asc \
+    | sudo pacman-key --add -
+```
+
+It is recommended to check and verify the fingerprint of the key and then locally sign it.
+
+```bash
+$ sudo pacman-key --finger 56C464BAAC421453
+$ sudo pacman-key --lsign-key 56C464BAAC421453
+```
+
+You can now add the repository by adding the following to the end of `/etc/pacman.conf`
+
+```ini
+[linux-surface]
+Server = https://pkg.surfacelinux.com/arch/
+```
+
+After doing that you need to refresh the repository metadata, then you can install the
+linux-surface kernel and its dependencies. You should also enable the iptsd service for
+touchscreen support.
+
+**NOTE:** `libwacom-surface` is packaged through the AUR, so you need to install it from there.
+
+```bash
+$ sudo pacman -Sy
+$ sudo pacman -S linux-surface linux-surface-headers iptsd
+$ sudo systemctl enable iptsd
+```
+
+After that you can install our secureboot key. This will import the key that the linux-surface
+kernel is signed with into your bootloader, so that the kernel is bootable without disabling
+secureboot. This package will print instructions to the terminal, so please install it on its
+own, not as part of a bigger batch of packages.
+
+```bash
+$ sudo pacman -S linux-surface-secureboot-mok
+```
+
+**NOTE:** Arch by default is not set up for secureboot at all! It neither includes a signed bootloader,
+nor does it include a shim-loader that was signed by Microsoft. You can get some of these through the
+AUR, but you will definitly need to generate your own keys and add them to shim. Only run the above command
+if all of this has been done!
+
+For more information on secure boot, take a look at the [Arch Wiki](https://wiki.archlinux.org/index.php/Unified_Extensible_Firmware_Interface/Secure_Boot#shim)
+or our page about [[secure boot|Secure Boot]].
+
+The linux-surface kernel will be installed alongside the default kernel provided by
+the distribution. This way you have a backup kernel you can use if something goes wrong.
+GRUB will pick up the kernel by default, but you should update its configuration
+to make sure it was recognized. If you are not using GRUB, you might need to edit your
+bootloader configuration.
+
+```bash
+$ sudo grub-mkconfig -o /boot/grub/grub.cfg
+```
+
+Finally, reboot your system and you should boot into the linux-surface kernel. Please make sure
+you are actually using the right kernel by checking if the output of `uname -a` contains the string
+`surface`. If it doesn't contain that string, you are still using the default kernel and need to
+configure your bootloader.
+
+### Fedora
+You can add the repository through DNF.
+
+```bash
+$ sudo dnf config-manager \
+    --add-repo=https://pkg.surfacelinux.com/fedora/linux-surface.repo
+```
+
+After doing that you can install the linux-surface kernel and its dependencies.
+You should also enable the iptsd service for touchscreen support.
+
+```bash
+$ sudo dnf install --allowerasing kernel-surface iptsd libwacom-surface
+$ sudo systemctl enable iptsd
+```
+
+After that you can install our secureboot key. This will import the key that the linux-surface
+kernel is signed with into your bootloader, so that the kernel is bootable without disabling
+secureboot. This package will print instructions to the terminal, so please install it on its
+own, not as part of a bigger batch of packages.
+
+```bash
+$ sudo dnf install surface-secureboot
+```
+
+The linux-surface kernel will be installed alongside the default kernel provided by
+the distribution. This way you have a backup kernel you can use if something goes wrong.
+GRUB will pick up the kernel by default, you dont need to update the bootloader.
+
+However, if the default kernel has a higher version than the surface kernel it will
+override the surface kernel and get booted by default. You can use a systemd path unit to
+fix this:
+
+Put this into `/etc/systemd/system/default-kernel.path`
+
+```ini
+[Unit]
+Description=Fedora default kernel updater
+
+[Path]
+PathChanged=/boot
+
+[Install]
+WantedBy=default.target
+```
+
+And this into `/etc/systemd/system/default-kernel.service`
+
+```ini
+[Unit]
+Description=Fedora default kernel updater
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh -c "grubby --set-default /boot/vmlinuz*surface*"
+```
+
+Then enable the path unit, and the surface kernel will always stay the default boot option.
+
+```bash
+$ sudo systemctl enable default-kernel.path
+```
+
+Finally, reboot your system and you should boot into the linux-surface kernel. Please make sure
+you are actually using the right kernel by checking if the output of `uname -a` contains the string
+`surface`. If it doesn't contain that string, you are still using the default kernel.
+
+### Fedora Silverblue
+Since you dont have DNF in Fedora Silverblue, you need to add the repository manually.
+
+```bash
+$ sudo wget -O /etc/yum.repos.d/linux-surface.repo \
+    https://pkg.surfacelinux.com/fedora/linux-surface.repo
+```
+
+`rpm-ostree`, the package manager that is used by Silverblue is a bit different from normal DNF.
+It requires a package called `kernel` or `kernel-core` to be present, but its not possible to pull
+this package from a remote repo automatically, you need to download the rpm and install it from disk.
+
+However, this can be solved with an ugly and dirty hack: You can build a `kernel` dummy package, with a
+version number thats so high that it will always override the default kernel package. This dummy package
+then pulls in the `kernel-surface` package from our Fedora package repository.
+
+We already prepared a dummy package for you to use.
+
+```bash
+$ wget https://github.com/linux-surface/linux-surface/releases/download/silverblue-20201215-1/kernel-20201215-1.x86_64.rpm
+$ rpm-ostree override replace ./*.rpm \
+	--remove kernel-core \
+	--remove kernel-modules \
+	--remove kernel-modules-extra
+```
+
+You also need to layer the iptsd daemon for touchscreen support.
+
+```bash
+$ rpm-ostree install iptsd
+```
+
+After that you can install our secureboot key. This will import the key that the linux-surface
+kernel is signed with into your bootloader, so that the kernel is bootable without disabling
+secureboot. This package will print instructions to the terminal, so please install it on its
+own, not as part of a bigger batch of packages.
+
+**NOTE:** This is currently untested on silverblue. While it should theoretically work, it might
+also fail outright. If it doesnt work, you might need to import the key manually, or install the
+package from a normal Fedora install or live disk. The key will persist across reinstalls.
+
+```bash
+$ rpm-ostree install surface-secureboot
+```
+
+Finally, reboot your system and you should boot into the linux-surface kernel. Please make sure
+you are actually using the right kernel by checking if the output of `uname -a` contains the string
+`surface`. If it doesn't contain that string, you are still using the default kernel.
+
+After rebooting you can also enable the iptsd service for touchscreen support.
+
+```bash
+$ sudo systemctl enable --now iptsd
+```
 
 ## Post-Installation
 
@@ -101,58 +317,47 @@ Congratulations! You now have a Surface device running Linux.
 
 After you've completed the installation process described above, there are a few things you may want to consider:
 
-- You should install the proprietary firmware package of your distribution.
-  This is usually called `linux-firmware` and is **required** for some of the functionality provided by this kernel (e.g. the touchscreen).
 - You should install CPU microcode firmware for the latest CPU updates.
   - Debian/Ubuntu: `intel-microcode` or `amd64-microcode`
   - Arch: `intel-ucode` or `amd-ucode`
-- **Each device comes with its own set of quirks that need some tweaking. Visit the [[Hardware|Supported-Devices-and-Features]] page, and look at your device's wiki page to find more instructions.**
-- You should set up and re-enable secure-boot. See the [[Secure Boot|Secure-Boot]] page for details.
-- If you're having problems with wifi randomly failing, check mwifiex related sections in [Known Issues and FAQ page](https://github.com/linux-surface/linux-surface/wiki/Known-Issues-and-FAQ).
-- If you're having problems with bluetooth waking the device up from suspend [add a sleep script](https://github.com/linux-surface/linux-surface/wiki/Known-Issues-and-FAQ#sleep-script).
+- **Each device comes with its own set of quirks that need some tweaking. Visit the [[Hardware|Supported-Devices-and-Features]]
+  page, and look at your device's wiki page to find more instructions.**
+- If you're having problems with wifi randomly failing, check mwifiex related sections
+  - [[Marvell 88W8897 Quirks|Marvell-88W8897-quirks]]
+  - [[Known Issues and FAQ|Known-Issues-and-FAQ]]
 - You may want to look at the additional [[Utilities and Packages|Utilities-and-Packages]].
   - Install `libwacom-surface` for better stylus and touch support e.g. in Gnome
   - If using a Surface Book 2:
-    - Surface DTX daemon, allowing you to better control the clipboard detachment system
+    - `surface-dtx-daemon`, allowing you to better control the clipboard detachment system
+	- `surface-control`, allowing control of the dGPU
 
 ### Setting your clock to localtime to fix dual-boot time skew
 
-Windows stores the hardware clock as localtime, whereas Linux and other OS-es typically use UTC. When dual-booting this can cause the time to skew. The easiest way to fix this is by configuring Linux to use localtime:
+Windows stores the hardware clock as localtime, whereas Linux and other OS-es typically use UTC. When dual-booting this can
+cause the time to skew. The easiest way to fix this is by configuring Linux to use localtime:
 
-```
-sudo timedatectl set-local-rtc 1
-sudo hwclock --systohc --localtime
+```bash
+$ sudo timedatectl set-local-rtc 1
+$ sudo hwclock --systohc --localtime
 ```
 
 ### Touch controls
 If you want to use touchscreen gestures (touch scroll, pinch zoom etc), you'll need to know a few things:
 
-- Different kernel versions have different touch driver implementations and thus different levels of support, as, due to upstream kernel changes, we are not able to use the "original" IPTS implementation on v5.4 kernels and newer.
-  Specifically, touch support can be split into three categories:
-  - **On v5.8 and newer** kernels, we implemented support for multitouch via our [iptsd](https://github.com/linux-surface/iptsd/) daemon.
-    On these kernels, you will have to install the `iptsd` package and enable/start its systemd service (`systemctl start iptsd.service`) to enable touch and stylus support.
-    Unfortunately, 7th generation devices (Surface Book 3, Laptop 3, and Pro 7) still only have single-touch support, even with that daemon.
-    Note that you can revert to the single-touch/stylus-only driver found on kernels v5.4 to v5.7 by installing the module from https://github.com/linux-surface/intel-precise-touch/tree/old-driver.
-  - **On v5.4 up to and including v5.7** kernels, **only single-touch *or* stylus input is supported**.
-    By default, the stylus is enabled, but you can switch this mode by re-loading the `ipts` kernel module with the `singletouch=y` option.
-    To make this permanent, you can create `/etc/modprobe.d/ipts.conf` with the contents
-    ```
-    options ipts singletouch=y
-    ```
-    This driver does not require you to install any other packages.
-    Note that you can get `iptsd` support on these kernels by installing the `ipts` kernel module from https://github.com/linux-surface/intel-precise-touch/.
-  - **On v5.3 and earlier** (including v4.19), we are still able to use the "original" IPTS driver.
-    This driver provides full multi-touch and stylus support.
-    To use this driver, you will need to install the `surface-ipts-firmware` package (as well as the `linux-firmware` package of your distribution), on which it depends.
-    Note that this driver won't work on 7th generation devices (Surface Book 3, Laptop 3, and Pro 7), as their hardware interface has changed.
-    This level of support is present in the LTS kernels, which you can install by adding the `-lts` suffix to the kernel packages (e.g. `linux-image-surface-lts` and `linux-headers-surface-lts` for Debian).
-- You should make sure that you are running a Wayland desktop session, instead of an X11 / Xorg session. Wayland has native support for touch inputs, while Xorg essentially emulates a mouse pointer when you touch the screen. You can select the session type at your system's login screen.
-- Currently, there is no such thing as system-wide support for touch gestures - it's up to the authors of individual applications to support touch controls. As such, you'll need to set up touch gestures on a per-application basis. By default, the system will behave as if you've clicked at the point of a single touch, or mouse-button dragged when you single-finger drag.
-  - **Firefox** is configured with the environment variable `MOZ_USE_XINPUT2=1`. You can enable it by copying that assignment into `/etc/environment` and restarting.
-  - **Visual Studio Code** uses the command-line switch `--touch-events`. One way to enable this is by editing `/usr/share/applications/code.desktop` and adding the switch to the `Exec` lines. This might also work for other Electron-based applications.
+The touchscreen on most surfaces is called Intel Precise Touch & Stylus, or short IPTS. All devices from Surface Pro 4 upwards
+use IPTS, except for the Surface Go lineup and the Surface Laptop 3 AMD.
 
-[releases]: https://github.com/linux-surface/linux-surface/releases
-
-#### What devices use IPTS and what devices don't?
-- Note that as of writing, SP4/SP5/SP6/SP7, SB1/SB2/SB3,  SL1/SL2/SL3 and Surface Studio 1 devices use IPTS driver (non-upstream driver supported by linux-surface kernel). Other devices such as SP1/SP2/SP3 and Surface 3 / Surface Go / Surface Go 2 don't use IPTS and their touchscreen features are each supported upstream.
-  (FIXME: Does Surface Studio 2 use IPTS ?)
+- Different kernel versions have different touch driver implementations and thus different levels of support, as, due to
+  upstream kernel changes, we are not able to use the "original" IPTS implementation on v5.4 kernels and newer.
+- You should make sure that you are running a Wayland desktop session, instead of an X11 / Xorg session. Wayland has native
+  support for touch inputs, while Xorg essentially emulates a mouse pointer when you touch the screen. You can select the
+  session type at your system's login screen.
+- Currently, there is no such thing as system-wide support for touch gestures - it's up to the authors of individual applications
+  to support touch controls. As such, you'll need to set up touch gestures on a per-application basis. By default, the system will
+  behave as if you've clicked at the point of a single touch, or mouse-button dragged when you single-finger drag.
+  - **Firefox** is configured with the environment variable `MOZ_USE_XINPUT2=1`. You can enable it by copying that assignment into
+    `/etc/environment` and restarting. This is only required if Firefox uses X11. If it uses Wayland, touch will work by default.
+	To improve the zoom behaviour you can enable `apz.allow_zoom` in `about:config`.
+  - **Visual Studio Code** uses the command-line switch `--touch-events`. One way to enable this is by editing
+    `/usr/share/applications/code.desktop` and adding the switch to the `Exec` lines. This might also work for other
+	Electron-based applications.

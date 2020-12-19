@@ -71,7 +71,7 @@ The recommended route uses package repositories:
 - [Debian / Ubuntu](#Debian--Ubuntu)
 - [Arch](#Arch)
 - [Fedora](#Fedora)
-- [Fedora Silverblue](#Fedora-Silveblue)
+- [Fedora Silverblue](#Fedora-Silverblue)
 
 ### Debian / Ubuntu
 First you need to import the keys we use to sign packages.

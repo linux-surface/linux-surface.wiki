@@ -4,14 +4,14 @@
 Keyboard         | hid-generic       | hid-generic
 Touchpad         | hid-multitouch    | hid-multitouch
 Tablet Mode      | -                 | surface_dtx
-Touchscreen      | -                 | intel_ipts
-Pen              | -                 | intel_ipts
-WiFi             | mwifiex           | mwifiex ³
+Touchscreen      | -                 | ipts
+Pen              | -                 | ipts
+WiFi             | mwifiex           | mwifiex ²
 Bluetooth        | btusb             | btusb
 Speakers         | snd_hda_intel     | snd_hda_intel
 Buttons          | soc_button_array¹ | soc_button_array
 SD Card Reader   | ✓                 | ✓
-Suspend          | ✓²                | ✓
+Suspend          | ✓                 | ✓
 Hibernate        | ✓                 | ✓
 S0ix             | -                 | ✓
 Sensors          | iio-sensor-proxy  | iio-sensor-proxy
@@ -21,16 +21,15 @@ Dedicated GPU    | -                 | surface_hotplug
 Cameras          | -                 | -
 
 * ¹ requires linux 5.4+
-* ² Technically, suspend works fine, but it is impossible to wake up
-    the computer after it suspended, as the buttons don't work
-    (before linux 5.4)
-* ³ Wifi is known to be unreliable when bluetooth is enabled. A workaround is to disable bluetooth in the BIOS.
+* ² Wifi is known to be unreliable when bluetooth is enabled. A workaround is to disable bluetooth in the BIOS.
 
 ### thermald
 
 To avoid hardware-based throttling when the CPU overheats, which can severely limit performance, effectively reducing the CPU frequency to 400MHz for a prolonged time until the CPU has cooled down again, `thermald` can be used. Via `thermald`, the CPU is throttled earlier but not as hard, similar to the behavior on Windows.
 
-A minimal `thermald` configuration for the Surface Book 2, with the goal of keeping the maximum sustained CPU temperature at about 65°C, can be obtained with the following two files:
+If your version of `thermald` supports the `--adaptive` switch it you don't need to configure it as it will load and parse the OEM configuration from ACPI. On older versions of `thermald` you can use the [`dptfxtract`](https://github.com/intel/dptfxtract) tool to automatically generate a configuration for `thermald`. 
+
+A custom minimal `thermald` configuration for the Surface Book 2, with the goal of keeping the maximum sustained CPU temperature at about 65°C, can be obtained with the following two files:
 - `/etc/thermald/thermal-conf.xml`:
   ```xml
   <?xml version="1.0"?>

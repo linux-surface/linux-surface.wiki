@@ -1,7 +1,7 @@
 ## Chat
-- linux-surface/support ([Gitter](https://gitter.im/linux-surface/support), [Matrix](https://matrix.to/#/#gitter_linux-surface=2Fsupport:matrix.org))
+- linux-surface/support ([Gitter](https://gitter.im/linux-surface/support), [Matrix](https://matrix.to/#/#linux-surface_support:gitter.im))
   - get help getting things working
-- linux-surface/community ([Gitter](https://gitter.im/linux-surface/community), [Matrix](https://matrix.to/#/#gitter_linux-surface=2Fcommunity:matrix.org))
+- linux-surface/community ([Gitter](https://gitter.im/linux-surface/community), [Matrix](https://matrix.to/#/#linux-surface_community:gitter.im))
   - general
 - ##linux-surface ([IRC](https://webchat.freenode.net/##linux-surface), [Matrix](https://matrix.to/#/#freenode_##linux-surface:matrix.org))
   - linux-surface development
@@ -12,11 +12,10 @@ Additional support for other distributions is provided by the following projects
 
 - https://github.com/dmhacker/arch-linux-surface:
   Arch Linux support.
-- https://github.com/StollD/fedora-linux-surface:
-  Fedora support.
 - https://www.phuntoo.org/surface
   Gentoo support.
-- https://github.com/hpfr/system/blob/2e5b3b967b0436203d7add6adbd6b6f55e87cf3c/hosts/linux-surface.nix NixOS overlay configuration
+- https://github.com/hpfr/system/blob/2e5b3b967b0436203d7add6adbd6b6f55e87cf3c/hosts/linux-surface.nix
+  NixOS overlay configuration
 - https://github.com/mexisme/nixos-hardware/tree/master/microsoft/surface
   Preliminary nixos-hardware support.
 
@@ -31,15 +30,14 @@ Please refer to the [[utilities and packages|Utilities-and-Packages]] page for m
   The `surface` command-line tool for various purposes, such as controlling the performance mode.
 - https://github.com/linux-surface/surface-dtx-daemon:
   Detachment system (DTX) daemon for the Surface Book 2.
-  This allows you to run scripts (e.g. for unmounting USB devices) before the clipboard can be detached from the base of the Surface Book 2 and 3.
-  Also speeds up the detachment process as it, without this daemon, will wait for a time-out.
+  This allows you to run scripts (e.g. for unmounting USB devices) before the clipboard can be 
+  detached from the base of the Surface Book 2 and 3. Also speeds up the detachment process as it,
+  without this daemon, will wait for a time-out.
 
 ## Firmware
 
-- https://github.com/StollD/linux-surface-firmware:
-  Firmware for various Surface devices.
+- https://github.com/linux-surface/surface-uefi-firmware:
   Allows you to update the firmware of your Surface device from Linux via the `fwupd` utility.
-  Also provides a repository for automatic firmware updates.
   **Please look at the README before attempting to update the firmware.
   Use at your own risk.**
 
@@ -56,7 +54,8 @@ Please refer to the [[package repositories|Package-Repositories]] page for more 
   Patches will be developed there and moved over here if considered stable.
 - https://github.com/linux-surface/surface-aggregator-module:
   Main development repository for the Surface Aggregator Module (SAM) driver (formerly surface-acpi).
-  This repository contains patches containing Surface ACPI/Platform drivers and a module version of this driver, which contains additional debug functionality.
+  This repository contains patches containing Surface ACPI/Platform drivers and a module version of this driver,
+  which contains additional debug functionality.
 - https://github.com/linux-surface/intel-precise-touch:
   New IPTS driver without the requirement for GuC submission. (Used on kernel 5.5+) 
 - https://github.com/linux-surface/surface-gpe:
@@ -77,11 +76,10 @@ Please refer to the [[package repositories|Package-Repositories]] page for more 
 ## Other
 
 - https://github.com/linux-surface/secureboot-mok:
-  Debian and Arch Linux packages for automatic enrollment of the secure-boot key for binary releases of this kernel.
+  Packages for automatic enrollment of the secure-boot key for binary releases of this kernel.
   Included in the respective binary package repositories.
 - https://github.com/linux-surface/libwacom:
   Libwacom fork with patches to support Microsoft Surface devices.
-  Required for pen/touchscreen input rotation on Gnome.
   For pre-compiled packages refer to the package repositories and the Arch User Repository.
 - https://github.com/linux-surface/surface-ipts-firmware:
   IPTS firmware packaging for the old IPTS driver (kernel 5.3 and older)

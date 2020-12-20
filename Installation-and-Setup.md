@@ -44,10 +44,6 @@ via Windows Update. It should fix various hardware-level bugs.
 5. **Install your distribution via a bootable USB.**
    - You can use the `toram` boot param on Ubuntu (or `copytoram=y` on Arch) which will copy the resouces to RAM,
      allowing you to disconnect the USB and plug in an external keyboard.
-   - gen7: If you are having issues with the boot process hanging (and your linux is older than 5.5),
-     **temporarily** add `modprobe.blacklist=intel_lpss_pci` to the boot params (Press `e` on the bootloader screen)
-	 for the duration of the install. The custom kernel includes a patch for this issue, and
-	 **[forgetting to remove the parameter afterwards will break things](https://github.com/linux-surface/linux-surface/issues/53#issuecomment-581180000)**.
 
 ## Surface Kernel Installation
 

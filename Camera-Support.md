@@ -109,6 +109,10 @@ and running qcam should (all being well) get you a view of the video capture.
 
 # Applications
 
+## Cheese
+
+Cheese uses Gstreamer to read from cameras, but we have reports that it currently fails due to trying to instantiate two IPA managers. This is a bug in libcamera, and is under investigation. It is not expected to work until this bug is resolved.
+
 ## Chromium
 
 Chromium integration is being developed, and a development tree is available at: https://github.com/libcamera-org/chromium/

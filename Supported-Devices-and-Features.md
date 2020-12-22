@@ -18,8 +18,7 @@ Devices supported by linux-surface:
 * [Surface Pro 7](Surface-Pro-7) (SP7)
 
 Unsupported:
-* Surface RT 1 (UEFI Secure Boot can be disabled, but so far, only a partially functional GRUB package has been ported to this specific NVidia Tegra 3 SoC. I wouldn't expect anything coming for it soon.)
-* Surface RT 2 (UEFI Secure Boot can be disabled, but so far, only a partially functional GRUB package has been ported to this specific NVidia Tegra 4 SoC. I wouldn't expect anything coming for it soon.)
+* Surface RT 1, Surface RT 2 (See [Open Surface RT]( https://openrt.gitbook.io/open-surfacert/) instead.)
 * [Surface Pro X](Surface-Pro-X) (SPX) ([see here](https://github.com/Sonicadvance1/linux/issues/27) for ongoing work) 
 
 ## Feature Matrix

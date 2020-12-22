@@ -9,6 +9,8 @@ of the following repositories:
 
 You should also read the [post-installation notes](#Post-Installation).
 
+For Surface RT devices, see [Open Surface RT](https://openrt.gitbook.io/open-surfacert/) instead.
+
 ## Prerequisites
 
 You will need:

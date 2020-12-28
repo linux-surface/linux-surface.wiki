@@ -46,7 +46,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Hibernate        | ✓    | ✓     | ✓     | ✓¹    | ✓     | ?    | ✓    | ✓     | ✓        | ✓        | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?    |
 |S0ix ³           | ?    | ✓¹    | ?     | ✓    | ?     | ✓     | ✓    | ✓     | ✓        | ✓        | N/A   | N/A   | ✓     | ?     | ✓     | ✓     | ?     | ?    |
 |Sensors          | ✓    | ✓     | ?     | ✓    | ✓     | ✓     | ✓    | ✓     | ✓        | ❌       | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?     | ?    |
-|Battery Status   | ✓    | ✓¹    | ✓¹    | ✓⁵   | ✓     | ✓     | ✓¹   | ✓¹    | ✓¹       | ✓¹       | ✓     | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ❌    |
+|Battery Status   | ✓    | ✓¹    | ✓¹    | ✓⁵   | ✓     | ✓     | ✓¹   | ✓¹    | ✓¹       | ✓¹       | ✓     | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ✓    |
 |Performance Modes| ❌    | ✓¹    | ✓¹    | ❌   | ❌     | ?     | ?    | ?     | ✓¹       | ✓¹       | ❌     | ❌     | ❌    | ❌    | ✓¹    | ✓¹    | ✓¹    | ?    |
 |Dedicated GPU    | ✓¹   | ✓¹    | ✓¹    | N/A  | N/A   | N/A  | N/A  | N/A   | N/A      | N/A      | N/A   | N/A   | N/A   | N/A   | N/A   | N/A   | N/A   | N/A    |
 |Cameras          | ❌   | ❌    | ❌     | ❌   | ❌    | ❌     | ❌   | ❌    | ✓        | ✓        | ✓     | ✓     | ✓     | ❌    | ❌    | ❌    | ❌    | ✓    |

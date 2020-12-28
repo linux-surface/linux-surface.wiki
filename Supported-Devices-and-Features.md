@@ -45,7 +45,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Suspend          | ✓    | ✓     | ✓     | ✓    | ✓     | ✓     | ✓    | ✓     | ⁴        | ✓        | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓    |
 |Hibernate        | ✓    | ✓     | ✓     | ✓¹    | ✓     | ?    | ✓    | ✓     | ✓        | ✓        | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?    |
 |S0ix ³           | ?    | ✓¹    | ?     | ✓    | ?     | ✓     | ✓    | ✓     | ✓        | ✓        | N/A   | N/A   | ✓     | ?     | ✓     | ✓     | ?     | ?    |
-|Sensors          | ✓    | ✓     | ?     | ✓    | ✓     | ✓     | ✓    | ✓     | ✓        | ❌       | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?     | ?    |
+|Sensors          | ✓    | ✓     | ?     | ✓    | ✓     | ✓     | ✓    | ✓     | ✓        | ❌       | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?     | ✓    |
 |Battery Status   | ✓    | ✓¹    | ✓¹    | ✓⁵   | ✓     | ✓     | ✓¹   | ✓¹    | ✓¹       | ✓¹       | ✓     | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ✓    |
 |Performance Modes| ❌    | ✓¹    | ✓¹    | ❌   | ❌     | ?     | ?    | ?     | ✓¹       | ✓¹       | ❌     | ❌     | ❌    | ❌    | ✓¹    | ✓¹    | ✓¹    | ?    |
 |Dedicated GPU    | ✓¹   | ✓¹    | ✓¹    | N/A  | N/A   | N/A  | N/A  | N/A   | N/A      | N/A      | N/A   | N/A   | N/A   | N/A   | N/A   | N/A   | N/A   | N/A    |

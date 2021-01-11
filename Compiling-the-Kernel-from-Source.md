@@ -39,14 +39,14 @@ Example kernel configurations for Debian and Arch Linux can be found at https://
    ```
 
 5. Configure your kernel.
-   For Debian, you can use one of the configurations provided in https://github.com/linux-surface/kernel-configs.
-   Check out the different branches for different kernel versions.
-   For Debian based systems, you should choose the `debian-[version].config`
-   If you choose one of the configurations from the repo, copy it to `.config`, e.g. via
-   ```
-   cp ~/linux-surface-kernel-configs/debian-5.3-x86_64.config .config
-   ```
-   If you did not choose a config from that repo, you should run one of the config targets in the makefile, e.g. via `make menuconfig`.
+   
+   You can get a base config from any up-to-date kernel package on the release page by extracting it (e.g `linux-image-<version>` for Debian/Ubuntu based distributions).
+   For Debian based distributions, you can also find a config at `/boot/config-<version>`.
+   In both cases, you should choose a version that is close to the version you intend to build.
+   To ensure that all Surface related options are set, you should merge this base config with one of the surface config fragments in `linux-surface/configs/`.
+   For example, for kernel 5.10 run `./scripts/kconfig/merge_config.sh <base-config> ~/linux-surface/configs/surface-5.10.config` from inside the kernel source directory, with `<base-config>` being a path to the base configuration you chose.
+   
+   If you want more control, have a look at the specific configuration targets e.g. `make menuconfig` or `make olddefconfig`.
 
    By completing this step, you have set up the kernel sources and the configuration.
    The steps until here should be fairly similar on non-Debian based distributions.
@@ -57,6 +57,13 @@ Example kernel configurations for Debian and Arch Linux can be found at https://
    ```
    make -j `getconf _NPROCESSORS_ONLN` deb-pkg LOCALVERSION=-linux-surface
    ```
+   If you intend to apply changes and re-build the kernel later on (or in case of errors), you may instead want to run
+   ```
+   make -j `getconf _NPROCESSORS_ONLN` bindeb-pkg LOCALVERSION=-linux-surface
+   ```
+   This skips creation of the source package, which you most likely won't need.
+   Feel free to adjust the `LOCALVERSION` to your liking.
+   This is essentially the name/flavor of the kernel and should not collide with any other kernel that you intend to keep (it will replace the kernel with the same `LOCALVERSION` and version, e.g. `5.10.5-linux-surface` will be the full suffix for a v5.10.5 source).
 
 7. Install the kernel packages, e.g. via
    ```

@@ -323,6 +323,7 @@ After you've completed the installation process described above, there are a few
 - If you're having problems with wifi randomly failing, check mwifiex related sections
   - [[Marvell 88W8897 Quirks|Marvell-88W8897-quirks]]
   - [[Known Issues and FAQ|Known-Issues-and-FAQ]]
+- If you have issues with lower quality audio, you likely need to adjust your PulseAudio config: in `/etc/pulse/daemon.conf` set `speex-float-5`.
 - You may want to look at the additional [[Utilities and Packages|Utilities-and-Packages]].
   - Install `libwacom-surface` for better stylus and touch support e.g. in Gnome
   - If using a Surface Book 2:

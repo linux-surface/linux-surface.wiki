@@ -48,7 +48,7 @@ The upstream wifi firmware included in `linux-firmware` is buggy. To fix network
 
 - Remove `/usr/lib/firmware/ath10k/QCA6174/board-2.bin`
 - Replace `/usr/lib/firmware/ath10k/QCA6174/board.bin` with http://www.killernetworking.com/support/K1535_Debian/board.bin
-- Specify `options ath10k_core skip_otp=y` in `/etc/modprobe.d/ath10k.conf`
+- Specify `options ath10k_core skip_otp=y` in `/etc/modprobe.d/ath10k.conf` (This file might be missing for some units, and does not need to be completed)
 
 ### Displaylink drivers (Kernel 5.4.x)
 Considering the limited USBC ports on the surface laptop, you'll probably want to connect to a displaylink monitor.

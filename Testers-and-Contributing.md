@@ -36,7 +36,6 @@ We're currently still missing:
 
 - Surface 1
 - Surface 2
-- Surface Pro 1
 - Surface Pro 2
 - Surface Laptop 1
 - Surface Studio

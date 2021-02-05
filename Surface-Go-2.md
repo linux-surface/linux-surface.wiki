@@ -75,7 +75,9 @@ The system returns:
 
 The Surface Go 2 defaults to `s2idle`, which means _Modern Standby_. If you'd prefer your system to _Suspend_ and consume less battery during standby, add `mem_sleep_default=deep` to your kernel parameters.
 
-As of kernel 5.6.15, _Suspend_ seems to be broken, with the system getting stuck at the Surface Logo on resume from standby. A possible, atm unverified fix is to add `resume=pci` to the kernel parameters.
+As of kernel 5.6.15, _Suspend_ seems to be broken, with the system getting stuck at the Surface Logo on resume from standby. ~~A possible, atm unverified fix is to add `resume=pci` to the kernel parameters.~~ [Update 2021-02-05: There is no evidence that the kernel does or ever did support a "resume=pci" parameter. Not sure what this workaround was intended to be, but this definitely does _not_ work.]
+
+If you are seeing a significant power-draw during s2idle/_Modern Standby_, your S2GO may not be entering S0ix sleep state due to some PCIe devices not sleeping. (The CPU/"package" may enter the S0ix state, but the rest of the "platform" doesn't.) In my case, debugging revealed that the device held in power gating status was the Micro-SD card controller. Disabling the Micro-SD card slot in the EFI Setup allows the S2GO to properly enter full platform S0ix state and consume significantly less power during s2idle sleep, so if you don't need the Micro-SD slot, this may be an option for you rather than waiting for "deep" sleep mode to be fixed. [ref: https://01.org/blogs/qwang59/2020/linux-s0ix-troubleshooting]
 
 ### Enabling the LTE modem
 The LTE version of the Surface Go 2 features the same _Qualcomm Snapdragon X16_ modem as the Surface Pro 2017 with LTE and the original Surface Go with LTE. The following thread is dedicated to enabling the LTE modem of those systems on Linux:

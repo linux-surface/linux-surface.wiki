@@ -279,13 +279,16 @@ $ wget https://github.com/linux-surface/linux-surface/releases/download/silverbl
 $ rpm-ostree override replace ./*.rpm \
 	--remove kernel-core \
 	--remove kernel-modules \
-	--remove kernel-modules-extra
+	--remove kernel-modules-extra \
+	--install kernel-surface \
+	--install iptsd
 ```
 
-You also need to layer the iptsd daemon for touchscreen support.
+As of **rpm-ostree 2021.1** it appears to be also possible to install the surface kernel normally, and afterwards remove the default kernel without the use of a dummy package. This is the more elegant solution but it is unclear at the moment if that is only caused by a bug in rpm-ostree.
 
 ```bash
-$ rpm-ostree install iptsd
+rpm-ostree install kernel-surface iptsd
+rpm-ostree override remove kernel kernel-core kernel-modules kernel-modules-extra kernel-devel
 ```
 
 After that you can install our secureboot key. This will import the key that the linux-surface

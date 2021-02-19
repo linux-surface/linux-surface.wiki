@@ -51,12 +51,12 @@ The upstream wifi firmware included in `linux-firmware` is buggy. To fix network
 - Create a file `/etc/modprobe.d/ath10k.conf` with `options ath10k_core skip_otp=y`.
 
 Firmware installation procedure for Surface Laptop 3 (AMD) with Atheros QCA6174:
-`
-cp -r /lib/firmware/ath10k/QCA6174/ ~/
-sudo wget http://www.killernetworking.com/support/K1535_Debian/board.bin -O /lib/firmware/ath10k/QCA6174/hw3.0/board.bin
-sudo wget https://github.com/kvalo/ath10k-firmware/raw/master/QCA6174/hw3.0/4.4.1/firmware-6.bin_WLAN.RM.4.4.1-00132-QCARMSWP-1 -O /lib/firmware/ath10k/QCA6174/hw3.0/firmware-6.bin
-sudo rm /lib/firmware/ath10k/QCA6174/hw3.0/board-2.bin
-`
+
+    cp -r /lib/firmware/ath10k/QCA6174/ ~/
+    sudo wget http://www.killernetworking.com/support/K1535_Debian/board.bin -O /lib/firmware/ath10k/QCA6174/hw3.0/board.bin
+    sudo wget https://github.com/kvalo/ath10k-firmware/raw/master/QCA6174/hw3.0/4.4.1/firmware-6.bin_WLAN.RM.4.4.1-00132-QCARMSWP-1 -O /lib/firmware/ath10k/QCA6174/hw3.0/firmware-6.bin
+    sudo rm /lib/firmware/ath10k/QCA6174/hw3.0/board-2.bin
+
 Reboot your machine for changes to take effect.
 
 ### Displaylink drivers (Kernel 5.4.x)

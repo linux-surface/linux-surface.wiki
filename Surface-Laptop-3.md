@@ -42,15 +42,11 @@ Verify you have this issue with `dmesg | grep 'Direct firmware'`
 
 ## AMD
 
-### WiFi firmware
+### Atheros QCA6174 WiFi firmware
 
-The upstream wifi firmware included in `linux-firmware` is buggy. To fix networking, you have to replace the firmware (same steps as for Surface Go, same chip):
+The upstream wifi firmware included in `linux-firmware` is buggy. To fix this, you will have to replace the firmware. Installing the new firmware dramatically improves signal reception and wifi performance.
 
-- Remove `/usr/lib/firmware/ath10k/QCA6174/board-2.bin`
-- Replace `/usr/lib/firmware/ath10k/QCA6174/board.bin` with http://www.killernetworking.com/support/K1535_Debian/board.bin
-- Create a file `/etc/modprobe.d/ath10k.conf` with `options ath10k_core skip_otp=y`.
-
-Firmware installation procedure for Surface Laptop 3 (AMD) with Atheros QCA6174:
+Firmware installation procedure (same steps as for Surface Go, same chip):
 
     cp -r /lib/firmware/ath10k/QCA6174/ ~/
     sudo wget http://www.killernetworking.com/support/K1535_Debian/board.bin -O /lib/firmware/ath10k/QCA6174/hw3.0/board.bin

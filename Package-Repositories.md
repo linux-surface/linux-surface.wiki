@@ -42,7 +42,7 @@ Before adding this repository, you should first add the key used to sign the pac
 You can do this by running the following commands:
 
 ```
-wget -qO - https://raw.githubusercontent.com/linux-surface/linux-surface/master/pkg/keys/surface.asc \
+curl -s https://raw.githubusercontent.com/linux-surface/linux-surface/master/pkg/keys/surface.asc \
     | sudo pacman-key --add -
 ```
 It is recommended that you now fingerprint it by running

@@ -60,7 +60,7 @@ Both _GRUB_ and _rEFInd_ will auto-detect any Windows 10 installation and add it
 The Surface Go 2 comes with the _Intel WiFi 6 AX200 series_ adapter, which works out of the box on recent kernels.
 
 ### Accelerometers, light sensors, compass and automatic screen rotation
-If you wish to enable your system's ambient light sensors, accelerometers and compass and have the screen rotate automatically, install the `iio-sensors-proxy` package through your distribution's package manager.
+If you wish to enable your system's ambient light sensors, accelerometers and compass and have the screen rotate automatically, install the `iio-sensor-proxy` package through your distribution's package manager.
 
 ### Suspend (S3 Sleep) / Modern Standby (S0iX)
 _Suspend_ (S3 Sleep) and _Modern Standby_ (S0iX) are both available on the Surface Go 2. _Suspend_ consumes less battery than _Modern Standby_, but takes slightly longer to resume from standby. _Modern Standby_ resumes almost immediately when opening the Type Cover, whereas _Suspend_ needs the power button to be pressed to resume from standby.

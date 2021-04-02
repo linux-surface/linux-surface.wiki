@@ -127,7 +127,7 @@ configure your bootloader.
 First you need to import the keys we use to sign packages.
 
 ```bash
-$ wget -qO - https://raw.githubusercontent.com/linux-surface/linux-surface/master/pkg/keys/surface.asc \
+$ curl -s https://raw.githubusercontent.com/linux-surface/linux-surface/master/pkg/keys/surface.asc \
     | sudo pacman-key --add -
 ```
 
@@ -152,7 +152,7 @@ touchscreen support.
 **NOTE:** `libwacom-surface` is packaged through the AUR, so you need to install it from there.
 
 ```bash
-$ sudo pacman -Sy
+$ sudo pacman -Syu
 $ sudo pacman -S linux-surface linux-surface-headers iptsd
 $ sudo systemctl enable iptsd
 ```

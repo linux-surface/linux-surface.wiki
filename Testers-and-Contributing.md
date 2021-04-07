@@ -29,6 +29,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [buchwasa](https://github.com/buchwasa) | Surface Pro 7 (i5) | Pop!_OS/Arch | GNOME 3 (Wayland) |
 | [keplersj](https://github.com/keplersj) | Surface Go (1st Generation) | Manjaro | GNOME 3 |
 | [keplersj](https://github.com/keplersj) | Surface Laptop 3 (15"/AMD) | Manjaro | GNOME 3 |
+| [bbvcs](https://github.com/bbvcs) | Surface 3 4GB | openSUSE Tumbleweed | GNOME 3 |
 
 
 ### Contributing acpidumps

@@ -29,49 +29,7 @@ To avoid hardware-based throttling when the CPU overheats, which can severely li
 
 If your version of `thermald` supports the `--adaptive` switch it you don't need to configure it as it will load and parse the OEM configuration from ACPI. On older versions of `thermald` you can use the [`dptfxtract`](https://github.com/intel/dptfxtract) tool to automatically generate a configuration for `thermald`. 
 
-A custom minimal `thermald` configuration for the Surface Book 2, with the goal of keeping the maximum sustained CPU temperature at about 65°C, can be obtained with the following two files:
-- `/etc/thermald/thermal-conf.xml`:
-  ```xml
-  <?xml version="1.0"?>
-  <ThermalConfiguration>
-     <Platform>
-        <Name>Intel Powered Laptop</Name>
-        <ProductName>*</ProductName>
-        <Preference>QUIET</Preference>
-        <ThermalZones>
-           <ThermalZone>
-              <Type>cpu</Type>
-              <TripPoints>
-                 <TripPoint>
-                    <SensorType>x86_pkg_temp</SensorType>
-                    <Temperature>65000</Temperature>
-                    <type>passive</type>
-                    <ControlType>SEQUENTIAL</ControlType>
-                    <CoolingDevice>
-                       <index>1</index>
-                       <type>rapl_controller</type>
-                       <influence>100</influence>
-                       <SamplingPeriod>5</SamplingPeriod>
-                    </CoolingDevice>
-                 </TripPoint>
-              </TripPoints>
-           </ThermalZone>
-        </ThermalZones>
-     </Platform>
-  </ThermalConfiguration>
-  ```
-- `/etc/thermald/thermal-cpu-cdev-order.xml`:
-  ```xml
-  <CoolingDeviceOrder>
-      <!-- Specify Cooling device order -->
-      <CoolingDevice>rapl_controller</CoolingDevice>
-      <CoolingDevice>intel_pstate</CoolingDevice>
-      <CoolingDevice>intel_powerclamp</CoolingDevice>
-      <CoolingDevice>cpufreq</CoolingDevice>
-      <CoolingDevice>Processor</CoolingDevice>
-  </CoolingDeviceOrder>
-  ```
-See the [man pages](http://manpages.ubuntu.com/manpages/trusty/man5/thermal-conf.xml.5.html) for more info on how to configure thermald.
+A custom minimal `thermald` configuration for the Surface Book 2 can be found at [`contrib/thermald`](https://github.com/linux-surface/linux-surface/tree/master/contrib/thermald).
 
 ### FAQ
 * **Q:** How to speed up detaching the keyboard after pressing the button?

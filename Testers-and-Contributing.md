@@ -45,6 +45,7 @@ We're currently still missing:
 - Surface 2
 - Surface Pro 2
 - Surface Laptop 1
+- Surface Laptop 4 (both Intel and AMD)
 - Surface Studio
 
 

@@ -32,6 +32,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [bbvcs](https://github.com/bbvcs) | Surface 3 4GB | openSUSE Tumbleweed | GNOME 3 |
 | [taivlam](https://github.com/taivlam) | Surface Pro 1 | Manjaro | Xfce |
 | [taivlam](https://github.com/taivlam) | Surface Pro 4 (i5, 8 GB) | Parrot OS Home | MATE |
+| [cowboycodur](https://github.com/cowboycodur) | Surface Laptop 4 (AMD 7, 16 GB) | Elementary OS | Pantheon |
 
 
 ### Contributing acpidumps

@@ -77,7 +77,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 
 ### Surface Laptops
 
-|**Hardware**     |**SL**|**SL2**|**SL3(A)**|**SL3(I)**|**SL4(A)**|**SL4(A)**|**SLG**|
+|**Hardware**     |**SL**|**SL2**|**SL3(A)**|**SL3(I)**|**SL4(I)**|**SL4(A)**|**SLG**|
 |:---------------:|:----:|:-----:|:--------:|:--------:|:--------:|:--------:|:-----:|
 |Keyboard         | ✓¹   | ✓¹    | ✓¹       | ✓¹       | ?        | ❌        | ✓     |
 |Touchpad         | ✓    | ✓     | ✓¹       | ✓¹       | ?        | ❌        | ✓     |
@@ -90,7 +90,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Suspend          | ✓    | ✓     | ⁴        | ✓        | ?        | ?        | ✓     |
 |Hibernate        | ✓    | ✓     | ✓        | ✓        | ?        | ?        | ?     |
 |S0ix ³           | ✓    | ✓     | ✓        | ✓        | ?        | ?        | ?     |
-|Sensors          | ✓    | ✓     | ✓        | ❌        | ?        | ?        | ✓     |
+|Sensors          | ✓    | ✓     | ✓        | ❌        | ?        | ❌        | ✓     |
 |Battery Status   | ✓¹   | ✓¹    | ✓¹       | ✓¹       | ?        | ?        | ✓¹    |
 |Performance Modes| ✓¹   | ✓¹    | ✓¹       | ✓¹       | ?        | ?        | ✓¹    |
 |Cameras          | ❌    | ❌     | ✓        | ✓        | ?        | ✓¹        | ✓     |

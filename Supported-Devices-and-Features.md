@@ -91,7 +91,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Hibernate        | ✓    | ✓     | ✓        | ✓        | ?        | ?        | ?     |
 |S0ix ³           | ✓    | ✓     | ✓        | ✓        | ?        | ?        | ?     |
 |Sensors          | ✓    | ✓     | ✓        | ❌        | ?        | ❌        | ✓     |
-|Battery Status   | ✓¹   | ✓¹    | ✓¹       | ✓¹       | ?        | ?        | ✓¹    |
+|Battery Status   | ✓¹   | ✓¹    | ✓¹       | ✓¹       | ?        | ❌        | ✓¹    |
 |Performance Modes| ✓¹   | ✓¹    | ✓¹       | ✓¹       | ?        | ?        | ✓¹    |
 |Cameras          | ❌    | ❌     | ✓        | ✓        | ?        | ✓¹        | ✓     |
 

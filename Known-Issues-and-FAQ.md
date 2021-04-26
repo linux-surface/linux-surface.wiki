@@ -1,3 +1,12 @@
+## Speaker noise when headphones plugged in
+When audio is played through the headphones the speakers of many devices start making hiss-sounds. The sound goes away a few seconds after the media has stopped.
+
+### fix: disable 'auto-mute mode'
+```
+sudo amixer sset "Auto-Mute Mode" Disabled
+```
+
+
 ## mwifiex: wifi connection issues
 
 ### power_save

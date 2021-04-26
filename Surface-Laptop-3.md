@@ -15,7 +15,7 @@ You need to ensure that the following modules are included in the initramfs/init
 Add `reboot=pci` to your kernel boot parameters. (This may no longer be necessary on 5.10).
 
 ### Hiss sound through speakers when headphones plugged in
-`amixer -c 0 sset 'Auto-Mute Mode' Disabled && sudo alsactl store` [source](https://github.com/jakeday/linux-surface/issues/187) 
+This issue has moved to [Known Issues and FAQ](https://github.com/linux-surface/linux-surface/wiki/Known-Issues-and-FAQ#speaker-noise-when-headphones-plugged-in).
 
 ### Webcam
 

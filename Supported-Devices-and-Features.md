@@ -83,9 +83,9 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Touchpad         | ✓    | ✓     | ✓¹       | ✓¹       | ?        | ❌        | ✓     |
 |Touchscreen      | ✓¹   | ✓¹    | ❌        | ✓⁶       | ?        | ❌        | ✓     |
 |Pen              | ✓¹   | ✓¹    | ❌        | ❌        | ?        | ?        | N/A   |
-|WiFi             | ✓    | ✓     | ✓        | ✓        | ?        | ✓¹        | ✓     |
-|Bluetooth        | ✓    | ✓     | ✓        | ✓        | ?        | ✓¹        | ✓     |
-|Speakers         | ✓    | ✓     | ✓        | ✓        | ?        | ✓¹        | ✓     |
+|WiFi             | ✓    | ✓     | ✓        | ✓        | ?        | ✓        | ✓     |
+|Bluetooth        | ✓    | ✓     | ✓        | ✓        | ?        | ✓        | ✓     |
+|Speakers         | ✓    | ✓     | ✓        | ✓        | ?        | ✓        | ✓     |
 |Buttons          | ✓    | ✓     | ✓²       | ✓²       | ?        | ?        | ✓     |
 |Suspend          | ✓    | ✓     | ⁴        | ✓        | ?        | ?        | ✓     |
 |Hibernate        | ✓    | ✓     | ✓        | ✓        | ?        | ?        | ?     |
@@ -93,7 +93,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Sensors          | ✓    | ✓     | ✓        | ❌        | ?        | ❌        | ✓     |
 |Battery Status   | ✓¹   | ✓¹    | ✓¹       | ✓¹       | ?        | ❌        | ✓¹    |
 |Performance Modes| ✓¹   | ✓¹    | ✓¹       | ✓¹       | ?        | ?        | ✓¹    |
-|Cameras          | ❌    | ❌     | ✓        | ✓        | ?        | ✓¹        | ✓     |
+|Cameras          | ❌    | ❌     | ✓        | ✓        | ?        | ✓        | ✓     |
 
 
 

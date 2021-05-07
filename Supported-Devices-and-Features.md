@@ -77,23 +77,23 @@ Not all features are supported equally on all devices. Please check the dedicate
 
 ### Surface Laptops
 
-|**Hardware**     |**SL**|**SL2**|**SL3(A)**|**SL3(I)**|**SL4(I)**|**SL4(A)**|**SLG**|
+|**Hardware**     |**SL**|**SL2**|**SL3(A)**|**SL3(I)**|**SL4(A)**|**SL4(I)**|**SLG**|
 |:---------------:|:----:|:-----:|:--------:|:--------:|:--------:|:--------:|:-----:|
-|Keyboard         | ✓¹   | ✓¹    | ✓¹       | ✓¹       | ?        | ❌        | ✓     |
-|Touchpad         | ✓    | ✓     | ✓¹       | ✓¹       | ?        | ❌        | ✓     |
-|Touchscreen      | ✓¹   | ✓¹    | ❌        | ✓⁶       | ?        | ❌        | ✓     |
+|Keyboard         | ✓¹   | ✓¹    | ✓¹       | ✓¹       | ❌        | ?        | ✓     |
+|Touchpad         | ✓    | ✓     | ✓¹       | ✓¹       | ❌        | ?        | ✓     |
+|Touchscreen      | ✓¹   | ✓¹    | ❌        | ✓⁶       | ❌        | ?        | ✓     |
 |Pen              | ✓¹   | ✓¹    | ❌        | ❌        | ?        | ?        | N/A   |
-|WiFi             | ✓    | ✓     | ✓        | ✓        | ?        | ✓        | ✓     |
-|Bluetooth        | ✓    | ✓     | ✓        | ✓        | ?        | ✓        | ✓     |
-|Speakers         | ✓    | ✓     | ✓        | ✓        | ?        | ✓        | ✓     |
+|WiFi             | ✓    | ✓     | ✓        | ✓        | ✓        | ?        | ✓     |
+|Bluetooth        | ✓    | ✓     | ✓        | ✓        | ✓        | ?        | ✓     |
+|Speakers         | ✓    | ✓     | ✓        | ✓        | ✓        | ?        | ✓     |
 |Buttons          | ✓    | ✓     | ✓²       | ✓²       | ?        | ?        | ✓     |
 |Suspend          | ✓    | ✓     | ⁴        | ✓        | ?        | ?        | ✓     |
 |Hibernate        | ✓    | ✓     | ✓        | ✓        | ?        | ?        | ?     |
 |S0ix ³           | ✓    | ✓     | ✓        | ✓        | ?        | ?        | ?     |
-|Sensors          | ✓    | ✓     | ✓        | ❌        | ?        | ❌        | ✓     |
-|Battery Status   | ✓¹   | ✓¹    | ✓¹       | ✓¹       | ?        | ❌        | ✓¹    |
+|Sensors          | ✓    | ✓     | ✓        | ❌        | ❌       | ?        | ✓     |
+|Battery Status   | ✓¹   | ✓¹    | ✓¹       | ✓¹       | ❌       | ?        | ✓¹    |
 |Performance Modes| ✓¹   | ✓¹    | ✓¹       | ✓¹       | ?        | ?        | ✓¹    |
-|Cameras          | ❌    | ❌     | ✓        | ✓        | ?        | ✓        | ✓     |
+|Cameras          | ❌    | ❌     | ✓        | ✓        | ✓        | ?        | ✓     |
 
 
 

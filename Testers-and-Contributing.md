@@ -36,6 +36,8 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [cowboycodur](https://github.com/cowboycodur) | Surface Laptop 4 (AMD 7, 16 GB) | Elementary OS | Pantheon |
 | [cowboycodur](https://github.com/cowboycodur) | Surface Dock 2 | Elementary OS | Pantheon |
 | [ceckertz](https://github.com/ceckertz)| Surface Laptop 1 (Intel, 8GB)| Fedora | Gnome/ KDE|
+| [nakato](https://github.com/nakato) | Surface Laptop 4 (15"/AMD R7) | Arch Linux | Plasma (Wayland) |
+| [nakato](https://github.com/nakato) | Surface Pro 4 (i7, 16G) | Arch Linux | Plasma (Wayland) |
 
 ### Contributing acpidumps
 

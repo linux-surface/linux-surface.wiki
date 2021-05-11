@@ -54,10 +54,10 @@ We're currently still missing:
 - Surface Studio
 
 
-[Open an issue](https://github.com/linux-surface/acpidumps/issues/new) with your device model and attach an `acpidump.out` file:
+[Open an issue](https://github.com/linux-surface/acpidumps/issues/new) with your device model and attach an `acpidump.txt` file:
 
 ```bash
-$ sudo acpidump | perl -pe 'BEGIN{undef $/;} s|MSDM.*?\n\n||sgm' > acpidump.out
+$ sudo acpidump | perl -pe 'BEGIN{undef $/;} s|MSDM.*?\n\n||sgm' > acpidump.txt
 ```
 
 You might have to install the `acpica` or `acpica-tools` package first.
@@ -65,5 +65,5 @@ You might have to install the `acpica` or `acpica-tools` package first.
 **IMPORTANT:** You have to run the perl command from above, to remove the embedded Windows license from the ACPI table. Please don't submit an acpidump still containing it. If the following command returns nothing, the key was sucessfully removed.
 
 ```bash
-$ grep 'MSDM' acpidump.out
+$ grep 'MSDM' acpidump.txt
 ```

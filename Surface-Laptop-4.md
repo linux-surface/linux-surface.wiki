@@ -2,8 +2,12 @@
 
 ## AMD
 
-Surface-aggregator module is not loading due to pinctrl-amd not loading.  Assistance debugging is required, see issue [#425](https://github.com/linux-surface/linux-surface/issues/425).
-Until this is resolved, keyboard, trackpad, battery status, etc will not function.
+The Surface Laptop 4 15" AMD requires the latest linux-surface kernel as of 2021-05-12 for Keyboard, Trackpad, and battery support.
+
+There is a device specific patch in the i8259 driver for device SKU "Surface_Laptop_4_1952:1953", this will likely need to be updated for other 15" models as well as 13" models.  [code](https://github.com/linux-surface/kernel/blob/0c2ae615636518c3975e7b907623caf114f925e6/arch/x86/kernel/i8259.c#L309)
+
+You will need to open an issue with the output of `dmidecode -t system` or file a pull request.
+
 
 ### Screen freezes with corruption on boot
 
@@ -13,6 +17,7 @@ AMDGPU driver is not loading due to a IOMMU violation<sup>[ref](https://gitlab.f
 
 Audio works, but if you reboot from windows into Linux without fully powering off something about the audio is left in a state Linux does not know how to get out of.
 
+
 ## Intel
 
-No details currently available, if you have a SL4 Intel start with providing ACPI dumps as per [Contributing acpidumps](https://github.com/linux-surface/linux-surface/wiki/Testers-and-Contributing#contributing-acpidumps).
+No details currently available.

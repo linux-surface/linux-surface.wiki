@@ -79,19 +79,19 @@ Not all features are supported equally on all devices. Please check the dedicate
 
 |**Hardware**     |**SL**|**SL2**|**SL3(A)**|**SL3(I)**|**SL4(A)**|**SL4(I)**|**SLG**|
 |:---------------:|:----:|:-----:|:--------:|:--------:|:--------:|:--------:|:-----:|
-|Keyboard         | ✓¹   | ✓¹    | ✓¹       | ✓¹       | ❌        | ?        | ✓     |
-|Touchpad         | ✓    | ✓     | ✓¹       | ✓¹       | ❌        | ?        | ✓     |
+|Keyboard         | ✓¹   | ✓¹    | ✓¹       | ✓¹       | ✓¹        | ?        | ✓     |
+|Touchpad         | ✓    | ✓     | ✓¹       | ✓¹       | ✓¹        | ?        | ✓     |
 |Touchscreen      | ✓¹   | ✓¹    | ❌        | ✓⁶       | ❌        | ?        | ✓     |
 |Pen              | ✓¹   | ✓¹    | ❌        | ❌        | ❌        | ?        | N/A   |
 |WiFi             | ✓    | ✓     | ✓        | ✓        | ✓        | ?        | ✓     |
 |Bluetooth        | ✓    | ✓     | ✓        | ✓        | ✓        | ?        | ✓     |
 |Speakers         | ✓    | ✓     | ✓        | ✓        | ✓        | ?        | ✓     |
 |Buttons          | ✓    | ✓     | ✓²       | ✓²       | ?        | ?        | ✓     |
-|Suspend          | ✓    | ✓     | ⁴        | ✓        | ?        | ?        | ✓     |
+|Suspend          | ✓    | ✓     | ⁴        | ✓        | ❌        | ?        | ✓     |
 |Hibernate        | ✓    | ✓     | ✓        | ✓        | ?        | ?        | ?     |
 |S0ix ³           | ✓    | ✓     | ✓        | ✓        | ?        | ?        | ?     |
-|Sensors          | ✓    | ✓     | ✓        | ❌        | ❌       | ?        | ✓     |
-|Battery Status   | ✓¹   | ✓¹    | ✓¹       | ✓¹       | ❌       | ?        | ✓¹    |
+|Sensors          | ✓    | ✓     | ✓        | ❌        | ✓       | ?        | ✓     |
+|Battery Status   | ✓¹   | ✓¹    | ✓¹       | ✓¹       | ✓¹       | ?        | ✓¹    |
 |Performance Modes| ✓¹   | ✓¹    | ✓¹       | ✓¹       | ?        | ?        | ✓¹    |
 |Cameras          | ❌    | ❌     | ✓        | ✓        | ✓        | ?        | ✓     |
 

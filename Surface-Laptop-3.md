@@ -44,12 +44,14 @@ Verify you have this issue with `dmesg | grep 'Direct firmware'`
 
 ### Atheros QCA6174 WiFi firmware
 
-The upstream wifi firmware included in `linux-firmware` is buggy. To fix this, you will have to replace the firmware. Installing the new firmware dramatically improves signal reception and wifi performance.
+The upstream wifi firmware included in `linux-firmware` is buggy. To fix this, you will have to replace the firmware. Installing the new firmware dramatically improves signal reception and wifi performance. This can be done in two ways:
 
-Firmware installation procedure (same steps as for Surface Go, same chip):
+We provide a workaround that does this for you in the `surface-ath10k-firmware-override` package. Simply installing this package and booting with a Surface kernel should fix any WiFi issues. If you're interested in the details, have a look at the [repository](https://github.com/linux-surface/ath10k-firmware-override) of the package.
+
+Your second option is to manually replace and remove the existing board files:
 
     cp -r /lib/firmware/ath10k/QCA6174/ ~/
-    sudo wget http://www.killernetworking.com/support/K1535_Debian/board.bin -O /lib/firmware/ath10k/QCA6174/hw3.0/board.bin
+    sudo wget https://raw.githubusercontent.com/linux-surface/ath10k-firmware-override/main/board.bin -O /lib/firmware/ath10k/QCA6174/hw3.0/board.bin
     sudo wget https://github.com/kvalo/ath10k-firmware/raw/master/QCA6174/hw3.0/4.4.1/firmware-6.bin_WLAN.RM.4.4.1-00132-QCARMSWP-1 -O /lib/firmware/ath10k/QCA6174/hw3.0/firmware-6.bin
     sudo rm /lib/firmware/ath10k/QCA6174/hw3.0/board-2.bin
 

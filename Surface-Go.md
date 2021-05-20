@@ -1,9 +1,13 @@
 ### WiFi firmware
 
-The upstream wifi firmware included in `linux-firmware` is buggy. To fix networking, you have to replace the firmware:
+The upstream wifi firmware included in `linux-firmware` is buggy. To fix networking, you have to replace or override the firmware. This can be done in two ways:
+
+We provide a workaround that does this for you in the `surface-ath10k-firmware-override` package. Simply installing this package and booting with a Surface kernel should fix any WiFi issues. Wile the Surface Go works well without any special kernels, the packaged workaround unfortunately requires a patch that is not (and likely never will be as it is a workaround) upstream. If you're interested in the details, have a look at the [repository](https://github.com/linux-surface/ath10k-firmware-override) of the package.
+
+Your second option is to manually replace and remove the existing board files:
 
 - Remove `/usr/lib/firmware/ath10k/QCA6174/hw{2.1,3.0}/board-2.bin`
-- Replace `/usr/lib/firmware/ath10k/QCA6174/hw{2.1,3.0}/board.bin` with http://www.killernetworking.com/support/K1535_Debian/board.bin
+- Replace `/usr/lib/firmware/ath10k/QCA6174/hw{2.1,3.0}/board.bin` with https://raw.githubusercontent.com/linux-surface/ath10k-firmware-override/main/board.bin
 - Specify `options ath10k_core skip_otp=y` in `/etc/modprobe.d/ath10k.conf`
 
 ### LTE

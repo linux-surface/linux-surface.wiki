@@ -104,7 +104,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ⁵ Visit Surface 3 page for details: [Surface 3](Surface-3)
 * ⁶ Requires linux-surface kernel 5.5+ (singletouch only)
 * ⁷ See [[this page|Surface-Go-2#enabling-the-lte-modem]] for setup information
-* ⁸ Requires linux-surface kernel or linux 5.12+
+* ⁸ Requires linux 5.12+ or linux-surface kernel
 
 
 ## Features provided by the Surface Aggregator Module

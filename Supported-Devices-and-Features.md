@@ -48,7 +48,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Hibernate        | ✓¹   | ✓     | ?      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      |
 |S0ix ³           | ✓    | ?     | ✓      | N/A   | N/A   | ✓     | ?     | ✓     | ✓     | ?     | ?      |
 |Sensors          | ✓    | ✓     | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?     | ?      |
-|Battery Status   | ✓⁵   | ✓     | ✓      | ✓     | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ✓¹     |
+|Battery Status   | ✓⁵   | ✓     | ✓      | ✓     | ✓     | ✓     | ✓     | ✓⁸    | ✓⁸    | ✓¹    | ✓¹     |
 |Performance Modes| ❌    | ❌     | ❌      | ❌     | ❌     | ❌     | ❌     | ✓¹    | ✓¹    | ✓¹    | ✓¹     |
 |Cameras          | ❌    | ❌     | ❌      | ✓     | ✓     | ✓     | ❌     | ❌     | ❌     | ❌     | ❌      |
 
@@ -70,7 +70,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Hibernate        | ✓    | ✓     | ✓     |
 |S0ix ³           | ?    | ✓¹    | ?     |
 |Sensors          | ✓    | ✓     | ?     |
-|Battery Status   | ✓    | ✓¹    | ✓¹    |
+|Battery Status   | ✓    | ✓⁸    | ✓¹    |
 |Performance Modes| ❌    | ✓¹    | ✓¹    |
 |Dedicated GPU    | ✓¹   | ✓¹    | ✓¹    |
 |Cameras          | ❌    | ❌     | ❌     |
@@ -91,7 +91,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Hibernate        | ✓    | ✓     | ✓        | ✓        | ?        | ?        | ?     |
 |S0ix ³           | ✓    | ✓     | ✓        | ✓        | ?        | ?        | ?     |
 |Sensors          | ✓    | ✓     | ✓        | ❌        | ✓       | ?        | ✓     |
-|Battery Status   | ✓¹   | ✓¹    | ✓¹       | ✓¹       | ✓¹       | ✓¹       | ✓¹    |
+|Battery Status   | ✓⁸   | ✓⁸    | ✓¹       | ✓¹       | ✓¹       | ✓¹       | ✓¹    |
 |Performance Modes| ✓¹   | ✓¹    | ✓¹       | ✓¹       | ?        | ?        | ✓¹    |
 |Cameras          | ❌    | ❌     | ✓        | ✓        | ✓        | ✓        | ✓     |
 
@@ -104,6 +104,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ⁵ Visit Surface 3 page for details: [Surface 3](Surface-3)
 * ⁶ Requires linux-surface kernel 5.5+ (singletouch only)
 * ⁷ See [[this page|Surface-Go-2#enabling-the-lte-modem]] for setup information
+* ⁸ Requires linux-surface kernel or linux 5.12+
 
 
 ## Features provided by the Surface Aggregator Module

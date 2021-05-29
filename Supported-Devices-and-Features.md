@@ -92,7 +92,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |S0ix ³           | ✓    | ✓     | ✓        | ✓        | ?        | ?        | ?     |
 |Sensors          | ✓    | ✓     | ✓        | ❌        | ✓       | ?        | ✓     |
 |Battery Status   | ✓⁸   | ✓⁸    | ✓¹       | ✓¹       | ✓¹       | ✓¹       | ✓¹    |
-|Performance Modes| ✓⁸   | ✓⁸    | ✓¹       | ✓¹       | ?        | ?        | ✓¹    |
+|Performance Modes| ✓⁸   | ✓⁸    | ✓¹       | ✓¹       | ✓⁹        | ?        | ✓¹    |
 |Cameras          | ❌    | ❌     | ✓        | ✓        | ✓        | ✓        | ✓     |
 
 
@@ -105,6 +105,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ⁶ Requires linux-surface kernel 5.5+ (singletouch only)
 * ⁷ See [[this page|Surface-Go-2#enabling-the-lte-modem]] for setup information
 * ⁸ Requires linux 5.12+ or linux-surface kernel
+* ⁹ Requires linux 5.13+ or linux-surface kernel
 
 
 ## Features provided by the Surface Aggregator Module

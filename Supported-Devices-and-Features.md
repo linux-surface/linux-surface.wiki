@@ -49,7 +49,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |S0ix ³           | ✓    | ?     | ✓      | N/A   | N/A   | ✓     | ?     | ✓     | ✓     | ?     | ?      |
 |Sensors          | ✓    | ✓     | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?     | ?      |
 |Battery Status   | ✓⁵   | ✓     | ✓      | ✓     | ✓     | ✓     | ✓     | ✓⁸    | ✓⁸    | ✓¹    | ✓¹     |
-|Performance Modes| ❌    | ❌     | ❌      | ❌     | ❌     | ❌     | ❌     | ✓¹    | ✓¹    | ✓¹    | ✓¹     |
+|Performance Modes| ❌    | ❌     | ❌      | ❌     | ❌     | ❌     | ❌     | ✓⁸    | ✓⁸    | ✓¹    | ✓¹     |
 |Cameras          | ❌    | ❌     | ❌      | ✓     | ✓     | ✓     | ❌     | ❌     | ❌     | ❌     | ❌      |
 
 ### Surface Books
@@ -71,7 +71,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |S0ix ³           | ?    | ✓¹    | ?     |
 |Sensors          | ✓    | ✓     | ?     |
 |Battery Status   | ✓    | ✓⁸    | ✓¹    |
-|Performance Modes| ❌    | ✓¹    | ✓¹    |
+|Performance Modes| ❌    | ✓⁸    | ✓¹    |
 |Dedicated GPU    | ✓¹   | ✓¹    | ✓¹    |
 |Cameras          | ❌    | ❌     | ❌     |
 
@@ -92,7 +92,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |S0ix ³           | ✓    | ✓     | ✓        | ✓        | ?        | ?        | ?     |
 |Sensors          | ✓    | ✓     | ✓        | ❌        | ✓       | ?        | ✓     |
 |Battery Status   | ✓⁸   | ✓⁸    | ✓¹       | ✓¹       | ✓¹       | ✓¹       | ✓¹    |
-|Performance Modes| ✓¹   | ✓¹    | ✓¹       | ✓¹       | ?        | ?        | ✓¹    |
+|Performance Modes| ✓⁸   | ✓⁸    | ✓¹       | ✓¹       | ?        | ?        | ✓¹    |
 |Cameras          | ❌    | ❌     | ✓        | ✓        | ✓        | ✓        | ✓     |
 
 

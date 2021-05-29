@@ -86,7 +86,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |WiFi             | ✓    | ✓     | ✓        | ✓        | ✓        | ✓        | ✓     |
 |Bluetooth        | ✓    | ✓     | ✓        | ✓        | ✓        | ✓        | ✓     |
 |Speakers         | ✓    | ✓     | ✓        | ✓        | ✓        | ✓        | ✓     |
-|Buttons          | ✓    | ✓     | ✓²       | ✓²       | ?        | ✓¹       | ✓     |
+|Buttons          | ✓    | ✓     | ✓²       | ✓²       | ✓¹       | ✓¹       | ✓     |
 |Suspend          | ✓    | ✓     | ⁴        | ✓        | ❌        | ?        | ✓     |
 |Hibernate        | ✓    | ✓     | ✓        | ✓        | ?        | ?        | ?     |
 |S0ix ³           | ✓    | ✓     | ✓        | ✓        | ?        | ?        | ?     |

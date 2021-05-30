@@ -21,9 +21,11 @@ The following patches are required for additional functionality:
 
 If the screen freezes during boot with some horizontal line corruption, it is possible the amdgpu driver is encountering an IOMMU violation<sup>[ref](https://gitlab.freedesktop.org/drm/amd/-/issues/1204)</sup>.
 
-By setting nomodeset, the amdgpu driver will be prevented from loading.  
-By setting `pci=noats` the system appears to function for a while, but appears to freeze later.  
-By disabling the IOMMU security feature `amd_iommu=off` and `iommu=off`.  
+Setting `amd_iommu=force_isolation` appears to result in a functional system, a crash has not yet been observed.
+
+Alternatively, `nomodeset` will cause the amdgpu driver to be prevented from loading.
+Disabling the IOMMU security feature with `amd_iommu=off iommu=off` also appears to work.
+Setting `pci=noats` the system appears to function for a while, but graphics locks up later, maybe PM related, tends to occur after screen turning off.  
 
 ### Quiet static instead of audio
 

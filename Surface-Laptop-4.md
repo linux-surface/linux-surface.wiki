@@ -1,23 +1,36 @@
-# Current State
+# AMD
 
-## AMD
+See [Supported-Devices-and-Features](https://github.com/linux-surface/linux-surface/wiki/Supported-Devices-and-Features)
+for current feature matrix.
 
-The Surface Laptop 4 15" AMD requires the latest linux-surface kernel as of 2021-05-12 for Keyboard, Trackpad, and battery support.
+## Kernel
 
-There is a device specific patch in the i8259 driver for device SKU "Surface_Laptop_4_1952:1953", this will likely need to be updated for other 15" models as well as 13" models.  [code](https://github.com/linux-surface/kernel/blob/0c2ae615636518c3975e7b907623caf114f925e6/arch/x86/kernel/i8259.c#L309)
+The linux-surface kernel is currently required for the Surface Laptop 4 AMD 15" to function.
 
-You will need to open an issue with the output of `dmidecode -t system` or file a pull request.
+The following patches are required:
+* pinctrl-amd HID
+* Quirk providing IRQ7 override supporting pinctrl-amd interrupt
 
+The following patches are required for additional functionality:
+* Suspend
+  * TODO
+
+## Issues and Workarounds
 
 ### Screen freezes with corruption on boot
 
-AMDGPU driver is not loading due to a IOMMU violation<sup>[ref](https://gitlab.freedesktop.org/drm/amd/-/issues/1204)</sup>, this can be worked around in a couple of ways.  One is setting `nomodeset` on boot, another is setting `iommu=off`.  By disabling the IOMMU you are disabling a security feature.
+If the screen freezes during boot with some horizontal line corruption, it is possible the amdgpu driver is encountering an IOMMU violation<sup>[ref](https://gitlab.freedesktop.org/drm/amd/-/issues/1204)</sup>.
+
+By setting nomodeset, the amdgpu driver will be prevented from loading.  
+By setting `pci=noats` the system appears to function for a while, but appears to freeze later.  
+By disabling the IOMMU security feature `amd_iommu=off` and `iommu=off`.  
 
 ### Quiet static instead of audio
 
-Audio works, but if you reboot from windows into Linux without fully powering off something about the audio is left in a state Linux does not know how to get out of.
+It has been observed that this occurs if Windows is booted before rebooting to Linux.
+Fully turn off the system and boot directly into Linux and try again.
 
 
-## Intel
+# Intel
 
 No details currently available.

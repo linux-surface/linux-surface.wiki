@@ -18,6 +18,8 @@ For the internal sound card to work, PulseAudio v11.99.1 or later is required (a
 
 See also: https://github.com/linux-surface/linux-surface/issues/60
 
+On newer kernels (after 5.6 or so) you may need the sof-firmware package to make the correct audio device appear. Try installing it if the rt5645 device is missing.
+
 ### Battery status reading
 
 It's supported by linux-surface kernel ([surface3-power.patch](https://github.com/linux-surface/linux-surface/blob/2fb7e9ae91350098db9a280277f424272816a9ab/patches/5.5/0001-surface3-power.patch)).

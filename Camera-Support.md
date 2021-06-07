@@ -2,7 +2,7 @@ Running the cameras on Surface is a work in progress.
 Follow https://github.com/linux-surface/linux-surface/issues/91 for the ongoing discussions.
 
 
-Please note that where your camera is marked as working (✅), the expected output is still likely to be an incorrectly coloured 'green-tinted' image until the image algorithms are implemented.
+Please note that where your camera is marked as working (✅), the image quality is not expected to be perfect yet. The algorithms are still undergoing development, and need some camera specific tuning.
 
 This page will detail the steps required to be able to get the camera working on your device, with the current latest support.
 

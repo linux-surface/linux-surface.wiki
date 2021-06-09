@@ -50,7 +50,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Sensors          | ✓    | ✓     | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?     | ?      |
 |Battery Status   | ✓⁵   | ✓     | ✓      | ✓     | ✓     | ✓     | ✓     | ✓⁸    | ✓⁸    | ✓¹    | ✓¹     |
 |Performance Modes| ❌    | ❌     | ❌      | ❌     | ❌     | ❌     | ❌     | ✓⁸    | ✓⁸    | ✓¹    | ✓¹     |
-|Cameras          | ❌    | ❌     | ❌      | ✓     | ✓     | ✓     | ❌     | ❌     | ❌     | ❌     | ❌      |
+|Cameras          | ❌    | ¹⁰     | ¹⁰      | ✓     | ✓     | ✓     | ¹⁰     | ¹⁰     | ¹⁰     | ❌     | ❌      |
 
 ### Surface Books
 
@@ -73,7 +73,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Battery Status   | ✓    | ✓⁸    | ✓¹    |
 |Performance Modes| ❌    | ✓⁸    | ✓¹    |
 |Dedicated GPU    | ✓¹   | ✓¹    | ✓¹    |
-|Cameras          | ❌    | ❌     | ❌     |
+|Cameras          | ¹⁰    | ¹⁰     | ❌     |
 
 ### Surface Laptops
 
@@ -106,6 +106,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ⁷ See [[this page|Surface-Go-2#enabling-the-lte-modem]] for setup information
 * ⁸ Requires linux 5.12+ or linux-surface kernel
 * ⁹ Requires linux 5.13+ or linux-surface kernel
+* ¹⁰ [Work in progress](https://github.com/linux-surface/linux-surface/wiki/Camera-Support)
 
 
 ## Features provided by the Surface Aggregator Module

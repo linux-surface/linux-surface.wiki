@@ -19,7 +19,6 @@ If you have successfully enabled your camera on a device not yet in this table, 
 | Surface Book 1|  OV5693 ✅   	| OV8865 🚫   	|  OV7251 🚫    |
 | Surface Book 2 13"|  OV5693 ✅   	| OV8865 🚫   	|  OV7251 🚫    |
 | Surface Laptop 3 15" AMD|  OV5693 ✅   	| Null  	|  OV7251 ✅    |
-|        	|       	|      	 	|    	 	|
 
 **The Surface Pro 7 and the Surface Book 3 uses an IPU4 which can not be supported at this time**
 

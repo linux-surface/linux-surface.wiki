@@ -24,6 +24,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [dplrs](https://github.com/dplrs) | Surface Pro 3 | Ubuntu 20.04.1 LTS | GNOME 3 |
 | [ckj996](https://github.com/ckj996) | Surface Laptop 3 (Intel 15") | Debian bullseye | KDE Plasma 5 |
 | [SamLukeYes](https://github.com/SamLukeYes) | Surface Pro 6 (i7) | Arch Linux | GNOME (Wayland) |
+| [SamLukeYes](https://github.com/SamLukeYes) | Surface Dock 1 | Arch Linux | GNOME (Wayland) |
 | [vaab](https://github.com/vaab) | Surface Pro 3 (i7, 8G) | Ubuntu 20.04 | Unity |
 | [vaab](https://github.com/vaab) | Surface Pro 4 (i7, 16G) | Ubuntu 20.04 | Unity |
 | [buchwasa](https://github.com/buchwasa) | Surface Pro 7 (i5) | Pop!_OS/Arch | GNOME 3 (Wayland) |

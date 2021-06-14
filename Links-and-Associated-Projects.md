@@ -1,10 +1,10 @@
 ## Chat
-- linux-surface/support ([Gitter](https://gitter.im/linux-surface/support), [Matrix](https://matrix.to/#/#linux-surface_support:gitter.im))
-  - get help getting things working
-- linux-surface/community ([Gitter](https://gitter.im/linux-surface/community), [Matrix](https://matrix.to/#/#linux-surface_community:gitter.im))
-  - general
-- ##linux-surface ([IRC](https://webchat.freenode.net/##linux-surface), [Matrix](https://matrix.to/#/#freenode_##linux-surface:matrix.org))
-  - linux-surface development
+We use the [#linux-surface:matrix.org](https://matrix.to/#/#linux-surface-support:matrix.com) Matrix space for chatting and discussions.
+Specifically the following two rooms, if you want to join directly:
+- Community and Support channel (get help getting things working and some general discussion): [#linux-surface-support:matrix.org](https://matrix.to/#/#linux-surface-support:matrix.com).
+- Development channel: [#linux-surface-development:matrix.org](https://matrix.to/#/#linux-surface-development:matrix.com). This room is bridged to our IRC channel at [libera.chat/#linux-surface](https://web.libera.chat/#linux-surface).
+
+
 ## Support for other Distributions
 
 This repository is mainly focused on Debian.

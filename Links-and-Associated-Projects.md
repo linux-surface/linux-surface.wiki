@@ -1,8 +1,8 @@
 ## Chat
-We use the [#linux-surface:matrix.org](https://matrix.to/#/#linux-surface-support:matrix.com) Matrix space for chatting and discussions.
+We use the [#linux-surface:matrix.org](https://matrix.to/#/#linux-surface-support:matrix.org) Matrix space for chatting and discussions.
 Specifically the following two rooms, if you want to join directly:
-- Community and Support channel (get help getting things working and some general discussion): [#linux-surface-support:matrix.org](https://matrix.to/#/#linux-surface-support:matrix.com).
-- Development channel: [#linux-surface-development:matrix.org](https://matrix.to/#/#linux-surface-development:matrix.com). This room is bridged to our IRC channel at [libera.chat/#linux-surface](https://web.libera.chat/#linux-surface).
+- Community and Support channel (get help getting things working and some general discussion): [#linux-surface-support:matrix.org](https://matrix.to/#/#linux-surface-support:matrix.org).
+- Development channel: [#linux-surface-development:matrix.org](https://matrix.to/#/#linux-surface-development:matrix.org). This room is bridged to our IRC channel at [libera.chat/#linux-surface](https://web.libera.chat/#linux-surface).
 
 
 ## Support for other Distributions

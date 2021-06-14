@@ -7,13 +7,9 @@ Specifically the following two rooms, if you want to join directly:
 
 ## Support for other Distributions
 
-This repository is mainly focused on Debian.
+This repository is mainly focused on Debian, Arch and Fedora.
 Additional support for other distributions is provided by the following projects:
 
-- https://github.com/dmhacker/arch-linux-surface:
-  Arch Linux support.
-- https://www.phuntoo.org/surface
-  Gentoo support.
 - https://github.com/hpfr/system/blob/2e5b3b967b0436203d7add6adbd6b6f55e87cf3c/hosts/linux-surface.nix
   NixOS overlay configuration
 - https://github.com/mexisme/nixos-hardware/tree/master/microsoft/surface

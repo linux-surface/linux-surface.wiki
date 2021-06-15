@@ -35,7 +35,7 @@ Fully turn off the system and boot directly into Linux and try again.
 ### Backlight control not working
 
 ACPI backlight control (`/sys/class/backlight/acpi_video0`) does not seem to be working.
-Try adding, try adding `acpi_backlight=vendor` to the kernel parameters.
+Try adding `acpi_backlight=vendor` to the kernel parameters.
 This will remove the ACPI backlight device and should leave the `amdgpu_bl0` device, which should be functional.
 
 

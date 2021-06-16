@@ -8,7 +8,7 @@ This issue is being tracked here: https://github.com/linux-surface/linux-surface
 This driver is supported upstream, but known to be broken on some kernel config setup:
 - https://github.com/jakeday/linux-surface/issues/596
 
-The workaround is already available on this repo ([surface3-spi.patch](https://github.com/linux-surface/linux-surface/blob/2fb7e9ae91350098db9a280277f424272816a9ab/patches/5.5/0002-surface3-spi.patch)).
+The workaround is already available on this repo ([surface3-spi.patch](https://github.com/linux-surface/linux-surface/blob/2fb7e9ae91350098db9a280277f424272816a9ab/patches/5.5/0002-surface3-spi.patch) ).
 
 See also: https://github.com/linux-surface/linux-surface/issues/76
 

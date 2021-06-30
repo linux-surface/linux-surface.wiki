@@ -11,6 +11,8 @@ sudo amixer sset "Auto-Mute Mode" Disabled
 
 ### power_save
 
+_This should no longer be required._
+
 It's a known issue on Marvell PCIe 88W8897 chip that wifi power_save causes connection instability especially on 5GHz AP, then causes fw crashing (`Firmware wakeup failed`) eventually.
 
 Firstly, check if your device is using a Marvell chip:
@@ -34,6 +36,9 @@ If you want to try to allow power_save, pass `allow_ps_mode=Y` parameter to the 
 
 ### Disable bluetooth
 
+Bluetooth and wireless coex should have been significantly improved in newer kernels.
+However, bluetooth and wireless may still lead to subpar performance if used extensively and in parallel.
+
 If the connection is still unstable after disabling power_save, you can try to disable bluetooth. Either disable the functionality in the UEFI setup, disable it through your desktop environment, or use `bluetoothctl`:
 
 ```bash
@@ -43,6 +48,9 @@ $ bluetoothctl power off
 After doing so, your connection stability should improve vastly. But you will loose bluetooth functionality. Not all devices and / or networks appear to have this issue, so check if it works for you with bluetooth enabled first.
 
 ## mwifiex: module crashing
+
+_This should no longer be required._
+
 ### ASPM related issue
 
 If you're sure that wifi power_save is disabled but the mwifiex module still crashes, try disabling some ASPM states on your wifi device. 

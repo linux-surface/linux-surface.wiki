@@ -331,7 +331,8 @@ After you've completed the installation process described above, there are a few
   - Arch: `intel-ucode` or `amd-ucode`
 - **Each device comes with its own set of quirks that need some tweaking. Visit the [[Hardware|Supported-Devices-and-Features]]
   page, and look at your device's wiki page to find more instructions.**
-- If you're having problems with wifi randomly failing, check mwifiex related sections
+- Wireless problems caused by mwifiex should be significantly reduced in recent kernels.
+  If you're still having problems with wifi randomly failing, consider opening a new issue and check mwifiex related sections in the mean time:
   - [[Marvell 88W8897 Quirks|Marvell-88W8897-quirks]]
   - [[Known Issues and FAQ|Known-Issues-and-FAQ]]
 - If you have issues with lower quality audio, you likely need to adjust your PulseAudio config: in `/etc/pulse/daemon.conf` set `speex-float-5`.

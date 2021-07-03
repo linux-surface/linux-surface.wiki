@@ -3,7 +3,7 @@
 Running Linux on the Surface Laptop 1 works generally very well. 
 There is however one issue which (as far as I know) is device specific and described on an Intel CPU running Fedora 34.
 A little bit of background: 
-From what I gathered, there is a sensor called GEN1. And as soon it hits 52°C the CPU instantly throttles to 400MHz (the minimum frequency) for several seconds until temps have dropped. From what I found out this is part of the hardware protection and is obviously meant to protect the Pc from damage. However the reaction coded into the firmware is a massive over correction and there is a much better way to fix this. In essence we can tell the Surface Laptop to slow down long before it gets to that threshold, which gives us stable and prolonged performance.
+From what I gathered, there is a sensor called GEN1. And as soon it hits 52°C the CPU instantly throttles to 400MHz (the minimum frequency) for several seconds until temps have dropped. From what I found out this is part of the hardware protection and is obviously meant to protect the Pc from damage. However the reaction coded into the firmware is a massive over correction and there is a much better way to fix this. In essence we can tell the Surface Laptop to slow down long before it gets to that threshold, which gives us stable and prolonged performance. All of the tests were performed in the balanced profile setting.
 
 
 ## Thermal Throttling 

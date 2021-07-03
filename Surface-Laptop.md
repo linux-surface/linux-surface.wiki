@@ -32,31 +32,9 @@ Insert this xml: [https://github.com/linux-surface/linux-surface/blob/master/con
 
 Next up: Run (again as root) `# cat > thermal-conf.xml`, this will create a config file that overrides the default configuration, which caused us to be thermal throttled in the first place. 
 Then paste this into the terminal window: 
-`<ThermalConfiguration>
- <Platform>
-   <Name>Override CPU default passive</Name>
-   <ProductName>*</ProductName>
-   <Preference>QUIET</Preference>
-   <ThermalZones>
-     <ThermalZone>
-       <Type>cpu</Type>
-       <TripPoints>
-         <TripPoint>
-           <SensorType>x86_pkg_temp</SensorType>
-           <Temperature>90000</Temperature>
-           <type>max</type>
-         </TripPoint>
-         <TripPoint>
-	        <SensorType>GEN1</SensorType>
-		 <Temperature>50000</Temperature>
-		 <type>max</type>
-        </TripPoint>
-       </TripPoints>
-     </ThermalZone>
- </ThermalZones>
-</Platform>
-</ThermalConfiguration>
-`
+[https://github.com/ceckertz/linux-surface/blob/patch-1/contrib/thermald/example_config_SL1.xml](https://github.com/ceckertz/linux-surface/blob/patch-1/contrib/thermald/example_config_SL1.xml)
+
+For the time being this is in my fork of the repository, but I hope it soon becomes part of the surface linux repository.	      
 Hit Control + D (twice) to save it. The config will make sure that the GEN1 sensor is cooler than 50°C (this is what the 50000 is for). 
 I also capped the maximum cpu temperature at 90°C (x86_pkg_temperature). Overall this configuration is more on the conservative side, so feel free to tinker with the settings if you need more power. 
 

@@ -27,10 +27,10 @@ This will make your CPU really, really busy and you should see temps jump up in 
 Let the stress test run for a couple of minutes. If suddenly the fan becomes very loud and the pc very slow and sluggish check the CPU clock speed. If you see `400MHz` your Pc is thermal throttling under heavy load.
 
 ### What to do about it
-Insert this xml: [https://github.com/linux-surface/linux-surface/blob/master/contrib/thermald/thermal-cpu-cdev-order.xml](https://github.com/linux-surface/linux-surface/blob/master/contrib/thermald/thermal-cpu-cdev-order.xml). It's from the Linux Surface repository, it just lists the order of cooling devices thermald can use. This by itself will not fix the thermal throttling.
+Insert this xml in /etc/thermald: [https://github.com/linux-surface/linux-surface/blob/master/contrib/thermald/thermal-cpu-cdev-order.xml](https://github.com/linux-surface/linux-surface/blob/master/contrib/thermald/thermal-cpu-cdev-order.xml). It's from the Linux Surface repository, it just lists the order of cooling devices thermald can use. This by itself will not fix the thermal throttling.
 (I did it as root, but don't know if that is a requirement.)
 
-Next up: Run (again as root) `# cat > thermal-conf.xml`, this will create a config file that overrides the default configuration, which caused us to be thermal throttled in the first place. 
+Next up: Run `# cat > thermal-conf.xml` in /etc/thermald (again as root), this will create a config file that overrides the default configuration. This is desired,because it caused us to be thermal throttled in the first place.
 Then paste this into the terminal window: 
 [https://github.com/ceckertz/linux-surface/blob/patch-1/contrib/thermald/example_config_SL1.xml](https://github.com/ceckertz/linux-surface/blob/patch-1/contrib/thermald/example_config_SL1.xml)
 

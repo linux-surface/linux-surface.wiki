@@ -98,7 +98,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 
 
 * ¹ Requires linux-surface kernel
-* ² Requires linux 5.4+
+* ² Requires linux 5.4+ (including ubuntu 20.04+ (Not sure what Linux version earlier versions of Ubuntu use))
 * ³ Also called "Modern Standby" / "Connected Standby"
 * ⁴ [Suspends, but only wakes up from external keyboard](https://github.com/archseer/arch-linux-surface/issues/4)
 * ⁵ Visit Surface 3 page for details: [Surface 3](Surface-3)

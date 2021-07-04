@@ -326,6 +326,7 @@ Congratulations! You now have a Surface device running Linux.
 
 After you've completed the installation process described above, there are a few things you may want to consider:
 
+- You should subscribe to [Announcements and updates](https://github.com/linux-surface/linux-surface/issues/96)
 - You should install CPU microcode firmware for the latest CPU updates.
   - Debian/Ubuntu: `intel-microcode` or `amd64-microcode`
   - Arch: `intel-ucode` or `amd-ucode`

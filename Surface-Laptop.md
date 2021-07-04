@@ -32,10 +32,10 @@ Insert this xml in /etc/thermald: [https://github.com/linux-surface/linux-surfac
 
 Next up: Run `# cat > thermal-conf.xml` in /etc/thermald (again as root), this will create a config file that overrides the default configuration. This is desired,because it caused us to be thermal throttled in the first place.
 Then paste this into the terminal window: 
-[https://github.com/ceckertz/linux-surface/blob/patch-1/contrib/thermald/example_config_SL1.xml](https://github.com/ceckertz/linux-surface/blob/patch-1/contrib/thermald/example_config_SL1.xml)
+[https://github.com/linux-surface/linux-surface/blob/master/contrib/thermald/example_config_SL1.xml](https://github.com/linux-surface/linux-surface/blob/master/contrib/thermald/example_config_SL1.xml)
 
-For the time being this is in my fork of the repository, but I hope it soon becomes part of the surface linux repository.	      
-Hit Control + D (twice) to save it. The config will make sure that the GEN1 sensor is cooler than 50°C (this is what the 50000 is for). 
+      
+Hit Control + D (twice) to save it. The config will make sure that the GEN1 sensor is cooler than 50°C (it's what the 50000 is for). 
 I also capped the maximum cpu temperature at 90°C (x86_pkg_temperature). Overall this configuration is more on the conservative side, so feel free to tinker with the settings if you need more power. 
 
 ### Make sure thermald is happy: 

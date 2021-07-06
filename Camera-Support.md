@@ -24,8 +24,8 @@ If you have successfully enabled your camera on a device not yet in this table, 
 
 # Kernel Support
 
-Extended Kernel patches and drivers are required to be built to support your device.
-The best way to obtain these for a Surface device is to either use one of the binary releases provided by this repository.
+Kernel patches and drivers are required to be built to support your device.
+The best way to obtain these for a Surface device is to use one of the binary releases provided by this repository.
 Alternatively, you can also build a kernel yourself and apply the `cameras.patch` found in this repository under `patches/<version>/cameras.patch` (e.g. `patches/v5.12/cameras.patch`).
 
 Supporting the Camera on the Surface range requires extending the Intel IPU3 driver to support the Windows based ACPI definitions. This is being handled by an extension to the IPU3-CIO2 driver called the CIO2-Bridge.

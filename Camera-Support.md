@@ -61,9 +61,13 @@ is required to be present at kernel boot time to support loading of the IPU3 IMG
 
 To test the cameras on the Surface devices we need [libcamera](https://libcamera.org) to provide the userspace support required to operate the cameras.
 
+### Build libcamera from the latest git source
+
+*On Arch Linux, you can simply install [libcamera-clang-git](https://aur.archlinux.org/packages/libcamera-clang-git/) from AUR instead of the following steps.*
+
 Note the use of 'clang' to compile. This is optional, however required if you wish to build libcamera with Chromium.
 
-First install the required dependencies ( **a '\\' denotes the line is continued**)
+First install the required dependencies (e.g. on Debian/Ubuntu, **a '\\' denotes the line is continued**)
 
 ```
 $ sudo apt install \
@@ -72,9 +76,6 @@ $ sudo apt install \
     qtbase5-dev libqt5core5a libqt5gui5 libqt5widgets5 qttools5-dev-tools \
     libtiff-dev libevent-dev \
     clang libc++-dev libc++abi-dev
-
-$ pip3 install --user meson
-$ pip3 install --user --upgrade meson
 ```
 
 And now obtain and build libcamera:
@@ -90,9 +91,43 @@ $ ninja -C build
 $ sudo ninja -C build install
 ```
 
+#### Troubleshooting
+
 Running on a fresh system, I needed to run this, and it doesn't hurt to be sure (*but shouldn't be needed*):
 
 `$ ldconfig`
+
+If your distro doesn't provide meson>=0.55, you can use the following methods to install the latest meson for building:
+
+##### From PyPI
+
+```
+$ sudo pip3 install -U meson
+```
+
+Usually you shouldn't use `sudo pip` because it might conflict with your distro's package manager. However, it is a [documented method](https://mesonbuild.com/Getting-meson.html#installing-meson-with-pip) to install meson. And if you have different versions installed for user and system-wide, or only install meson for user, `sudo ninja -C build install` might not work.
+
+##### From MPR
+
+[MPR](https://mpr.hunterwittenborn.com/) is like AUR for Debian/Ubuntu. To use it, you need to install [makedeb](https://docs.hunterwittenborn.com/makedeb/).
+
+After installing makedeb, pull meson's PKGBUILD from MBR:
+```
+$ git clone https://mpr.hunterwittenborn.com/meson.git
+$ cd meson
+$ cat PKGBUILD  # Have a look at the PKGBUILD
+```
+
+If your apt version is lower than 1.9, makedeb cannot install the dependencies for you, and you'll need to install the packages in `makedepends` array manually. Then build and install the package:
+
+```
+$ makedeb -si
+```
+
+Alternatively, use the method above to install MPR helper [tap](https://mpr.hunterwittenborn.com/packages/tap/), and install meson through tap:
+```
+$ tap install meson
+```
 
 ### Ensure your user account has permissions
 

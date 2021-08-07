@@ -63,7 +63,7 @@ To test the cameras on the Surface devices we need [libcamera](https://libcamera
 
 ### Build libcamera from the latest git source
 
-*On Arch Linux, you can simply install [libcamera-clang-git](https://aur.archlinux.org/packages/libcamera-clang-git/) from AUR instead of the following steps.*
+*On Arch Linux, you can simply install [libcamera-clang-git](https://aur.archlinux.org/packages/libcamera-clang-git/) from AUR instead of the following steps. See the comments for troubleshooting.*
 
 Note the use of 'clang' to compile. This is optional, however required if you wish to build libcamera with Chromium.
 

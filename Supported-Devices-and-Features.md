@@ -81,8 +81,8 @@ Not all features are supported equally on all devices. Please check the dedicate
 |:---------------:|:----:|:-----:|:--------:|:--------:|:--------:|:--------:|:-----:|
 |Keyboard         | ✓¹   | ✓¹    | ✓¹       | ✓¹       | ✓¹        | ✓¹       | ✓     |
 |Touchpad         | ✓    | ✓     | ✓¹       | ✓¹       | ✓¹        | ✓¹       | ✓     |
-|Touchscreen      | ✓¹   | ✓¹    | ❌        | ✓⁶       | ❌        | ?        | ✓     |
-|Pen              | ✓¹   | ✓¹    | ❌        | ❌        | ❌        | ?        | N/A   |
+|Touchscreen      | ✓¹   | ✓¹    | ❌        | ✓⁶       | ❌        | ❌        | ✓     |
+|Pen              | ✓¹   | ✓¹    | ❌        | ❌        | ❌        | ❌        | N/A   |
 |WiFi             | ✓    | ✓     | ✓        | ✓        | ✓        | ✓        | ✓     |
 |Bluetooth        | ✓    | ✓     | ✓        | ✓        | ✓        | ✓        | ✓     |
 |Speakers         | ✓    | ✓     | ✓        | ✓        | ✓        | ✓        | ✓     |

@@ -41,4 +41,4 @@ This will remove the ACPI backlight device and should leave the `amdgpu_bl0` dev
 
 # Intel
 
-No details currently available.
+- `nomodeset` seems to aleviate system instability but sacrificies significant video performance.

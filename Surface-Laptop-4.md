@@ -41,4 +41,6 @@ This will remove the ACPI backlight device and should leave the `amdgpu_bl0` dev
 
 # Intel
 
-- `nomodeset` seems to aleviate system instability but sacrificies significant video performance.
+- `nomodeset` seems to aleviate [system instability](https://github.com/linux-surface/linux-surface/issues/538) but sacrifices significant video performance and [prevents brightness adjustments from being made](https://github.com/linux-surface/linux-surface/issues/535).
+- [Wifi / networking may be unstable](https://github.com/linux-surface/linux-surface/issues/539).
+- [Touchscreen doesn't work](https://github.com/linux-surface/linux-surface/issues/532).

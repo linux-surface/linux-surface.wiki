@@ -83,7 +83,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Touchpad         | ✓    | ✓     | ✓¹       | ✓¹       | ✓¹        | ✓¹       | ✓     |
 |Touchscreen      | ✓¹   | ✓¹    | ❌        | ✓⁶       | ❌        | ❌        | ✓     |
 |Pen              | ✓¹   | ✓¹    | ❌        | ❌        | ❌        | ❌        | N/A   |
-|WiFi             | ✓    | ✓     | ✓        | ✓        | ✓        | ✓        | ✓     |
+|WiFi             | ✓    | ✓     | ✓        | ✓        | ✓        | ✓<sup>11</sup>       | ✓     |
 |Bluetooth        | ✓    | ✓     | ✓        | ✓        | ✓        | ✓        | ✓     |
 |Speakers         | ✓    | ✓     | ✓        | ✓        | ✓        | ✓        | ✓     |
 |Buttons          | ✓    | ✓     | ✓²       | ✓²       | ✓¹       | ✓¹       | ✓     |
@@ -107,7 +107,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ⁸ Requires linux 5.12+ or linux-surface kernel
 * ⁹ Requires linux 5.13+ or linux-surface kernel
 * ¹⁰ [Work in progress](https://github.com/linux-surface/linux-surface/wiki/Camera-Support)
-
+* <sup>11</sup> [Wifi/networking may be unstable for Intel](https://github.com/linux-surface/linux-surface/issues/539).
 
 ## Features provided by the Surface Aggregator Module
 

@@ -8,6 +8,7 @@ Devices supported by linux-surface:
 * [Surface Laptop](Surface-Laptop) (SL)
 * [Surface Laptop 2](Surface-Laptop-2) (SL2)
 * [Surface Laptop 3](Surface-Laptop-3) (SL3, SL3A = AMD, SL3I = Intel)
+* [Surface Laptop 4](Surface-Laptop-4) (SL4, SL4A = AMD, SL4I = Intel)
 * [Surface Laptop Go]() (SLG)
 * [Surface Pro 1](Surface-Pro-1) (SP1)
 * [Surface Pro 2](Surface-Pro-1) (SP2)

@@ -51,7 +51,7 @@ We provide a workaround that does this for you in the `surface-ath10k-firmware-o
 Your second option is to manually replace and remove the existing board files:
 
     cp -r /lib/firmware/ath10k/QCA6174/ ~/
-    sudo wget https://raw.githubusercontent.com/linux-surface/ath10k-firmware-override/main/board.bin -O /lib/firmware/ath10k/QCA6174/hw3.0/board.bin
+    sudo wget "https://raw.githubusercontent.com/linux-surface/ath10k-firmware-override/main/bus=pci,vendor=168c,device=003e,subsystem-vendor=168c,subsystem-device=3370.bin" -O /lib/firmware/ath10k/QCA6174/hw3.0/board.bin
     sudo wget https://github.com/kvalo/ath10k-firmware/raw/master/QCA6174/hw3.0/4.4.1/firmware-6.bin_WLAN.RM.4.4.1-00132-QCARMSWP-1 -O /lib/firmware/ath10k/QCA6174/hw3.0/firmware-6.bin
 
 Reboot your machine for changes to take effect.

@@ -49,16 +49,16 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Hibernate        | ✓¹   | ✓     | ?      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      |
 |S0ix ³           | ✓    | ?     | ✓      | N/A   | N/A   | ✓     | ?     | ✓     | ✓     | ?     | ?      |
 |Sensors          | ✓    | ✓     | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?     | ?      |
-|Battery Status   | ✓⁵   | ✓     | ✓      | ✓     | ✓     | ✓     | ✓     | ✓⁸    | ✓⁸    | ✓¹    | ✓¹     |
-|Performance Modes| ❌    | ❌     | ❌      | ❌     | ❌     | ❌     | ❌     | ✓⁸    | ✓⁸    | ✓¹    | ✓¹     |
+|Battery Status   | ✓⁵   | ✓     | ✓      | ✓     | ✓     | ✓     | ✓     | ✓⁸    | ✓⁸    | ✓⁹    | ✓⁹     |
+|Performance Modes| ❌    | ❌     | ❌      | ❌     | ❌     | ❌     | ❌     | ✓⁹    | ✓⁹    | ✓⁹    | ✓⁹     |
 |Cameras          | ❌    | ¹⁰     | ¹⁰      | ✓     | ✓     | ✓     | ¹⁰     | ¹⁰     | ¹⁰     | ❌     | ❌      |
 
 ### Surface Books
 
 |**Hardware**     |**SB**|**SB2**|**SB3**|
 |:---------------:|:----:|:-----:|:-----:|
-|Keyboard         | ✓    | ✓     | ✓¹    |
-|Touchpad         | ✓    | ✓     | ✓¹    |
+|Keyboard         | ✓    | ✓     | ✓⁹    |
+|Touchpad         | ✓    | ✓     | ✓⁹    |
 |Tablet Mode      | ✓    | ✓     | ✓     |
 |Touchscreen      | ✓¹   | ✓¹    | ✓⁶    |
 |Pen              | ✓¹   | ✓¹    | ❌     |
@@ -71,17 +71,17 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Hibernate        | ✓    | ✓     | ✓     |
 |S0ix ³           | ?    | ✓¹    | ?     |
 |Sensors          | ✓    | ✓     | ?     |
-|Battery Status   | ✓    | ✓⁸    | ✓¹    |
-|Performance Modes| ❌    | ✓⁸    | ✓¹    |
-|Dedicated GPU    | ✓¹   | ✓¹    | ✓¹    |
+|Battery Status   | ✓    | ✓⁸    | ✓⁹    |
+|Performance Modes| ❌    | ✓⁸    | ✓⁹    |
+|Dedicated GPU    | ✓¹   | ✓⁹    | ✓⁹    |
 |Cameras          | ¹⁰    | ¹⁰     | ❌     |
 
 ### Surface Laptops
 
 |**Hardware**     |**SL**|**SL2**|**SL3(A)**|**SL3(I)**|**SL4(A)**|**SL4(I)**|**SLG**|
 |:---------------:|:----:|:-----:|:--------:|:--------:|:--------:|:--------:|:-----:|
-|Keyboard         | ✓¹   | ✓¹    | ✓¹       | ✓¹       | ✓¹        | ✓¹       | ✓     |
-|Touchpad         | ✓    | ✓     | ✓¹       | ✓¹       | ✓¹        | ✓¹       | ✓     |
+|Keyboard         | ✓⁹   | ✓⁹    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓     |
+|Touchpad         | ✓⁹   | ✓⁹    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓     |
 |Touchscreen      | ✓¹   | ✓¹    | ❌        | ✓⁶       | ❌        | ❌        | ✓     |
 |Pen              | ✓¹   | ✓¹    | ❌        | ❌        | ❌        | ❌        | N/A   |
 |WiFi             | ✓    | ✓     | ✓        | ✓        | ✓        | ✓<sup>11</sup>       | ✓     |
@@ -92,8 +92,8 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Hibernate        | ✓    | ✓     | ✓        | ✓        | ?        | ?        | ?     |
 |S0ix ³           | ✓    | ✓     | ✓        | ✓        | ?        | ?        | ?     |
 |Sensors          | ✓    | ✓     | ✓        | ❌        | ✓       | ?        | ✓     |
-|Battery Status   | ✓⁸   | ✓⁸    | ✓¹       | ✓¹       | ✓¹       | ✓¹       | ✓¹    |
-|Performance Modes| ✓⁸   | ✓⁸    | ✓¹       | ✓¹       | ✓⁹        | ?        | ✓¹    |
+|Battery Status   | ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹    |
+|Performance Modes| ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹    |
 |Cameras          | ❌    | ❌     | ✓        | ✓        | ✓        | ✓        | ✓     |
 
 

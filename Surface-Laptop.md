@@ -24,7 +24,7 @@ Run `stress -c 8`
 This will make your CPU really, really busy and you should see temps jump up in ThermalMonitor almost immediately.
 
 
-Let the stress test run for a couple of minutes. If suddenly the fan becomes very loud and the pc very slow and sluggish check the CPU clock speed. If you see `400MHz` your Pc is thermal throttling under heavy load.
+Let the stress test run for a couple of minutes. If suddenly the fan becomes very loud and the pc very slow and sluggish check the CPU clock speed. If you see `400MHz` your Pc is thermal throttling under heavy load. Also make sure to check what the Thermal Monitor is showing. 
 
 ### What to do about it
 Insert this xml in /etc/thermald: [https://github.com/linux-surface/linux-surface/blob/master/contrib/thermald/thermal-cpu-cdev-order.xml](https://github.com/linux-surface/linux-surface/blob/master/contrib/thermald/thermal-cpu-cdev-order.xml). It's from the Linux Surface repository, it just lists the order of cooling devices thermald can use. This by itself will not fix the thermal throttling.

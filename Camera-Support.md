@@ -155,7 +155,7 @@ and running qcam should (all being well) get you a view of the video capture.
 
 ## Cheese
 
-Cheese uses Gstreamer to read from cameras, but we have reports that it currently fails due to trying to instantiate two IPA managers. This is a bug in libcamera, and is under investigation. It is not expected to work until this bug is resolved.
+Cheese uses Gstreamer to read from cameras, but we have reports that it currently fails due to trying to instantiate two IPA managers. ~~This is a bug in libcamera, and is under investigation. It is not expected to work until this bug is resolved.~~ *The latest libcamera has fixed this issue.*
 
 ## Chromium
 

@@ -333,6 +333,8 @@ After you've completed the installation process described above, there are a few
 - You should install CPU microcode firmware for the latest CPU updates.
   - Debian/Ubuntu: `intel-microcode` or `amd64-microcode`
   - Arch: `intel-ucode` or `amd-ucode`
+- You should also install `linux-firmware` if you have not done so yet.
+  Each device may need some additional firmware packages (depending on the distribution), please have a look at the device specific page for that. 
 - **Each device comes with its own set of quirks that need some tweaking. Visit the [[Hardware|Supported-Devices-and-Features]]
   page, and look at your device's wiki page to find more instructions.**
 - Wireless problems caused by mwifiex should be significantly reduced in recent kernels.

@@ -1,6 +1,10 @@
 ### WiFi firmware
 
-The upstream wifi firmware included in `linux-firmware` does not contain the necessary board data (see e.g. [this](https://lore.kernel.org/ath10k/226790d7-75d8-bac3-9991-d73fa5b7df5b@hansg.org/T/#u) linux mailing-list post). To fix networking, you have to replace or override the firmware. This can be done in two ways:
+To install and set up WiFi firmware for the Surface Go, you will first need to install `linux-firmware` if you are not using Debian or `firmware-atheros` if you are.
+
+The upstream wifi firmware included in `linux-firmware`/`firmware-atheros` unfortunately does not contain the necessary board data (see e.g. [this](https://lore.kernel.org/ath10k/226790d7-75d8-bac3-9991-d73fa5b7df5b@hansg.org/T/#u) linux mailing-list post).
+To fix networking, you have to replace or override the firmware.
+This can be done in two ways:
 
 We provide a workaround that does this for you in the `surface-ath10k-firmware-override` package. Simply installing this package and booting with a Surface kernel should fix any WiFi issues. Wile the Surface Go works well without any special kernels, the packaged workaround unfortunately requires a patch that is not (and likely never will be as it is a workaround) upstream. If you're interested in the details, have a look at the [repository](https://github.com/linux-surface/ath10k-firmware-override) of the package.
 

@@ -2,7 +2,7 @@
 When audio is played through the headphones the speakers of many devices start making hiss-sounds. The sound goes away a few seconds after the media has stopped.
 
 ### fix: disable 'auto-mute mode'
-```
+```bash
 sudo amixer sset "Auto-Mute Mode" Disabled
 ```
 

@@ -293,13 +293,6 @@ $ rpm-ostree override replace ./*.rpm \
 	--install iptsd
 ```
 
-As of **rpm-ostree 2021.1** it appears to be also possible to install the surface kernel normally, and afterwards remove the default kernel without the use of a dummy package. This is the more elegant solution but it is unclear at the moment if that is only caused by a bug in rpm-ostree.
-
-```bash
-rpm-ostree install kernel-surface iptsd
-rpm-ostree override remove kernel kernel-core kernel-modules kernel-modules-extra kernel-devel
-```
-
 After that you can install our secureboot key. This will import the key that the linux-surface
 kernel is signed with into your bootloader, so that the kernel is bootable without disabling
 secureboot. This package will print instructions to the terminal, so please install it on its

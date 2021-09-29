@@ -23,7 +23,7 @@ You will need:
 - A Surface device (of course!)
 - A USB drive to use as the install medium
 - For Surface Laptops: A spare keyboard (and mouse/USB hub if necessary so you can
-  install Linux.
+  install Linux)
 
 Before you start, it's also heavily recommended to **update all firmware on Windows**
 via Windows Update. It should fix various hardware-level bugs.

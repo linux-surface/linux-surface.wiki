@@ -62,6 +62,8 @@ working towards upstreaming as much of the changes as possible.
 Before installing the custom kernel, make sure that you have installed the DKMS version
 of any out-of-tree kernel module that you have installed (`zfs` -> `zfs-dkms`, `nvidia` -> `nvidia-dkms` etc.).
 Otherwise these modules will not work with the custom linux-surface kernel.
+If you do not know what DKMS/akmod or ZFS are, or do not rely on the ZFS file-system, you can (very likely) ignore this part.
+All drivers you need for basic operation should be included in the kernel itself and any external kernel modules can always be installed later.
 
 There are multiple ways in which you can install and set up the linux-surface kernel:
 - Use one of our [[binary package repositories|Package-Repositories]] which allows for automatic

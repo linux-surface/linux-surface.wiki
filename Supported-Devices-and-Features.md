@@ -90,7 +90,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Buttons          | ✓    | ✓     | ✓²       | ✓²       | ✓¹       | ✓¹       | ✓     |
 |Suspend          | ✓    | ✓     | ⁴        | ✓        | S0ix only | ?        | ✓     |
 |Hibernate        | ✓    | ✓     | ✓        | ✓        | ?        | ?        | ?     |
-|S0ix ³           | ✓    | ✓     | ✓        | ✓        | ?        | ?        | ?     |
+|S0ix ³           | ✓    | ✓     | ✓        | ✓        | <sup>12</sup> | ?        | ?     |
 |Sensors          | ✓    | ✓     | ✓        | ❌        | ✓       | ?        | ✓     |
 |Battery Status   | ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹    |
 |Performance Modes| ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹    |
@@ -107,8 +107,9 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ⁷ See [[this page|Surface-Go-2#enabling-the-lte-modem]] for setup information
 * ⁸ Requires linux 5.12+ or linux-surface kernel
 * ⁹ Requires linux 5.13+ or linux-surface kernel
-* ¹⁰ [Work in progress](https://github.com/linux-surface/linux-surface/wiki/Camera-Support)
+* ¹⁰ [Camera Work in Progress](https://github.com/linux-surface/linux-surface/wiki/Camera-Support)
 * <sup>11</sup> [Wifi/networking may be unstable for Intel](https://github.com/linux-surface/linux-surface/issues/539).
+* <sup>12</sup> Partially working with additional patches [#458](https://github.com/linux-surface/linux-surface/issues/458)
 
 ## Features provided by the Surface Aggregator Module
 

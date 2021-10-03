@@ -210,6 +210,8 @@ $ sudo dnf install --allowerasing kernel-surface iptsd libwacom-surface
 $ sudo systemctl enable iptsd
 ```
 
+If you plan on installing/building any kernel modules, you will also need to install the `kernel-surface-devel` package.
+
 After that you can install our secureboot key. This will import the key that the linux-surface
 kernel is signed with into your bootloader, so that the kernel is bootable without disabling
 secureboot. This package will print instructions to the terminal, so please install it on its

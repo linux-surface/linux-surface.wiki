@@ -17,9 +17,9 @@ The following patches are required for additional functionality:
 * Suspend - Partial support, still WIP
   * Enable pinctrl-amd as wakeup source [acd47b9f28e5](https://git.kernel.org/torvalds/c/acd47b9f28e5)
     * Will be included in 5.15
-    * Included in linus-surface kernel
+    * Included in linux-surface kernel
   * [AMD-PMC ACPI ID addition](https://github.com/linux-surface/kernel/commit/8d39cf4e302f69eb34e21ce9a535fb3616fe45e6)
-    * Included in linus-surface kernel
+    * Included in linux-surface kernel
   * [AMD-PMC s2idle ACPI ID special casing](https://github.com/linux-surface/kernel/pull/106)
     * WIP
   * [Disable interrupts improperly left enabled by firmware on AMD GPIO controller](https://github.com/linux-surface/kernel/pull/107)

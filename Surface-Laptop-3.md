@@ -6,8 +6,8 @@
 You need to ensure that the following modules are included in the initramfs/initrd (e.g. by editing mkinitcpio.conf):
 
 - `surface_aggregator`, `surface_aggregator_registry`, `surface_hid_core`, and `surface_hid`
-- `pinctrl_amd` (only on the AMD/15" model)
-- `intel_lpss` and `intel_lpss_pci` (only on the Intel/13" model)
+- `pinctrl_amd` (only on the AMD models)
+- `intel_lpss` and `intel_lpss_pci` (only on the Intel models)
 - `8250_dw` (required for communication with the embedded controller)
 
 ### Rebooting gets stuck at the Surface logo

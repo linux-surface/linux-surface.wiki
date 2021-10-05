@@ -42,6 +42,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [nakato](https://github.com/nakato) | Surface Pro 4 (i7, 16G) | Arch Linux | Plasma (Wayland) |
 | [zoltantamasvajda](https://github.com/zoltantamasvajda) | Surface Go (8GB, 128GB) | Ubuntu 21.04 | Gnome (Wayland) |
 | [thomas-ah](https://github.com/thomas-ah) | Surface Pro 7+ (i7, 16G) | Arch Linux | Plasma 5 (Xorg) |
+| [enp1s0](https://github.com/enp1s0) | Surface Laptop 4 (13.5"/i7) | Arch Linux | (Xmonad) (Xorg) |
 
 ### Contributing acpidumps
 

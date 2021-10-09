@@ -88,10 +88,10 @@ Not all features are supported equally on all devices. Please check the dedicate
 |WiFi             | ✓    | ✓     | ✓        | ✓        | ✓        | ✓¹¹      | ✓     | ✓     |
 |Bluetooth        | ✓    | ✓     | ✓        | ✓        | ✓        | ✓        | ✓     | ✓     |
 |Speakers         | ✓    | ✓     | ✓        | ✓        | ✓        | ✓        | ✓     | ✓     |
-|Buttons          | ✓    | ✓     | ✓²       | ✓²       | ✓¹       | ✓¹       | ✓     | ?     |
+|Buttons          | ✓    | ✓     | ✓²       | ✓²       | ✓¹       | ✓¹       | ✓     | ✓     |
 |Suspend          | ✓    | ✓     | ⁴        | ✓        | S0ix only | ?       | ✓     | ✓     |
 |Hibernate        | ✓    | ✓     | ✓        | ✓        | ?        | ?        | ?     | ?     |
-|S0ix³            | ✓    | ✓     | ✓        | ✓        | ✓¹²      | ?        | ?     | ?     |
+|S0ix³            | ✓    | ✓     | ✓        | ✓        | ✓¹²      | ?        | ?     | ✓     |
 |Sensors          | ✓    | ✓     | ✓        | ❌        | ✓        | ?        | ✓     | ?     |
 |Battery Status   | ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹    | ❌     |
 |Performance Modes| ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹    | ?     |

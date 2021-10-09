@@ -81,21 +81,21 @@ Not all features are supported equally on all devices. Please check the dedicate
 
 |**Hardware**     |**SL**|**SL2**|**SL3(A)**|**SL3(I)**|**SL4(A)**|**SL4(I)**|**SLG**|**SLS**|
 |:---------------:|:----:|:-----:|:--------:|:--------:|:--------:|:--------:|:-----:|:-----:|
-|Keyboard         | ✓⁹   | ✓⁹    | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹       | ✓     | ?     |
-|Touchpad         | ✓⁹   | ✓⁹    | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹       | ✓     | ?     |
-|Touchscreen      | ✓¹   | ✓¹    | ❌        | ✓⁶       | ❌        | ❌        | ✓     | ?     |
-|Pen              | ✓¹   | ✓¹    | ❌        | ❌        | ❌        | ❌        | N/A   | ?     |
-|WiFi             | ✓    | ✓     | ✓        | ✓        | ✓        | ✓¹¹      | ✓     | ?     |
-|Bluetooth        | ✓    | ✓     | ✓        | ✓        | ✓        | ✓        | ✓     | ?     |
-|Speakers         | ✓    | ✓     | ✓        | ✓        | ✓        | ✓        | ✓     | ?     |
+|Keyboard         | ✓⁹   | ✓⁹    | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹       | ✓     | ❌     |
+|Touchpad         | ✓⁹   | ✓⁹    | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹       | ✓     | ❌     |
+|Touchscreen      | ✓¹   | ✓¹    | ❌        | ✓⁶       | ❌        | ❌        | ✓     | ❌     |
+|Pen              | ✓¹   | ✓¹    | ❌        | ❌        | ❌        | ❌        | N/A   | ❌     |
+|WiFi             | ✓    | ✓     | ✓        | ✓        | ✓        | ✓¹¹      | ✓     | ✓     |
+|Bluetooth        | ✓    | ✓     | ✓        | ✓        | ✓        | ✓        | ✓     | ✓     |
+|Speakers         | ✓    | ✓     | ✓        | ✓        | ✓        | ✓        | ✓     | ✓     |
 |Buttons          | ✓    | ✓     | ✓²       | ✓²       | ✓¹       | ✓¹       | ✓     | ?     |
-|Suspend          | ✓    | ✓     | ⁴        | ✓        | S0ix only | ?       | ✓     | ?     |
-|Hibernate        | ✓    | ✓     | ✓        | ✓        | ?        | ?        | ?     | ?     |
+|Suspend          | ✓    | ✓     | ⁴        | ✓        | S0ix only | ?       | ✓     | ✓     |
+|Hibernate        | ✓    | ✓     | ✓        | ✓        | ?        | ?        | ?     | ✓     |
 |S0ix³            | ✓    | ✓     | ✓        | ✓        | ✓¹²      | ?        | ?     | ?     |
 |Sensors          | ✓    | ✓     | ✓        | ❌        | ✓        | ?        | ✓     | ?     |
-|Battery Status   | ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹    | ?     |
+|Battery Status   | ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹    | ❌     |
 |Performance Modes| ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹    | ?     |
-|Cameras          | ❌    | ❌     | ✓        | ✓        | ✓        | ✓        | ✓     | ?     |
+|Cameras          | ❌    | ❌     | ✓        | ✓        | ✓        | ✓        | ✓     | ✓     |
 
 * ¹ Requires linux-surface kernel
 * ² Requires linux 5.4+ (including ubuntu 20.04+ (Not sure what Linux version earlier versions of Ubuntu use))

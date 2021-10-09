@@ -90,7 +90,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Speakers         | ✓    | ✓     | ✓        | ✓        | ✓        | ✓        | ✓     | ✓     |
 |Buttons          | ✓    | ✓     | ✓²       | ✓²       | ✓¹       | ✓¹       | ✓     | ?     |
 |Suspend          | ✓    | ✓     | ⁴        | ✓        | S0ix only | ?       | ✓     | ✓     |
-|Hibernate        | ✓    | ✓     | ✓        | ✓        | ?        | ?        | ?     | ✓     |
+|Hibernate        | ✓    | ✓     | ✓        | ✓        | ?        | ?        | ?     | ?     |
 |S0ix³            | ✓    | ✓     | ✓        | ✓        | ✓¹²      | ?        | ?     | ?     |
 |Sensors          | ✓    | ✓     | ✓        | ❌        | ✓        | ?        | ✓     | ?     |
 |Battery Status   | ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹    | ❌     |

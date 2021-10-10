@@ -344,6 +344,7 @@ After you've completed the installation process described above, there are a few
   - If using a Surface Book 2:
     - `surface-dtx-daemon`, allowing you to better control the clipboard detachment system
 	- `surface-control`, allowing control of the dGPU
+- Camera support is still a work in progress. Some devices (specifically Surface Book and Book 2, Pro 4, 5, and 6, as well as the Go and Go 2) require you to build and install `libcamera` for that to work. See [[Camera Support|Camera-Support]] for details.
 
 ### Setting your clock to localtime to fix dual-boot time skew
 

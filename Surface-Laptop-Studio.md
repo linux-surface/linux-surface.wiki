@@ -1,0 +1,15 @@
+## Touchpad Quirks
+
+Currently, the touchpad of the Surface Laptop Studio requires a quirk to work properly.
+By default, libinput detects all touches as palms due the default pressure thresholds for palm detection being off.
+To fix this, you need to add the following quirk / hwdb entry to `/etc/libinput/local-overrides.quirks` (create that file and directory if it doesn't exist):
+
+```
+[Microsoft Surface Laptop Studio Touchpad]
+MatchName=*Microsoft Surface 045E:09AF Touchpad*
+AttrPressureRange=25:10
+AttrPalmPressureThreshold=500
+```
+
+You can tune those values and find more information about that at https://wayland.freedesktop.org/libinput/doc/latest/touchpad-pressure-debugging.html#touchpad-pressure-hwdb.
+Specifically, `sudo libinput measure touchpad-pressure` can be used to inspect pressure values and resulting touch/palm detection.

@@ -62,7 +62,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |**Hardware**     |**SB**|**SB2**|**SB3**|**SLS**|
 |:---------------:|:----:|:-----:|:-----:|:-----:|
 |Keyboard         | ✓    | ✓     | ✓⁹    | ✓⁹    |
-|Touchpad         | ✓    | ✓     | ✓⁹    | ❌     |
+|Touchpad         | ✓    | ✓     | ✓⁹    | ✓¹³   |
 |Tablet Mode      | ✓    | ✓     | ✓     | ?     |
 |Touchscreen      | ✓¹   | ✓¹    | ✓⁶    | ❌     |
 |Pen              | ✓¹   | ✓¹    | ❌     | ❌     |
@@ -110,8 +110,9 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ⁸ Requires linux 5.12+ or linux-surface kernel
 * ⁹ Requires linux 5.13+ or linux-surface kernel
 * ¹⁰ [Camera Work in Progress](https://github.com/linux-surface/linux-surface/wiki/Camera-Support)
-* <sup>11</sup> [Wifi/networking may be unstable for Intel](https://github.com/linux-surface/linux-surface/issues/539).
-* <sup>12</sup> Partially working with additional patches [#458](https://github.com/linux-surface/linux-surface/issues/458)
+* ¹¹ [Wifi/networking may be unstable for Intel](https://github.com/linux-surface/linux-surface/issues/539).
+* ¹² Partially working with additional patches [#458](https://github.com/linux-surface/linux-surface/issues/458)
+* ¹³ Requires quirk for libinput. See [wiki entry](https://github.com/linux-surface/linux-surface/wiki/Surface-Laptop-Studio#touchpad-quirks) for details.
 
 ## Features provided by the Surface Aggregator Module
 

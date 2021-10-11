@@ -112,7 +112,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ¹⁰ [Camera Work in Progress](https://github.com/linux-surface/linux-surface/wiki/Camera-Support)
 * ¹¹ [Wifi/networking may be unstable for Intel](https://github.com/linux-surface/linux-surface/issues/539).
 * ¹² Partially working with additional patches [#458](https://github.com/linux-surface/linux-surface/issues/458)
-* ¹³ Requires quirk for libinput. See [wiki entry](https://github.com/linux-surface/linux-surface/wiki/Surface-Laptop-Studio#touchpad-quirks) for details.
+* ¹³ Requires quirk for libinput. See [this](https://github.com/linux-surface/linux-surface/wiki/Surface-Laptop-Studio#touchpad-quirks) wiki entry for details.
 
 ## Features provided by the Surface Aggregator Module
 

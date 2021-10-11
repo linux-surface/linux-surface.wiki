@@ -5,11 +5,13 @@ Devices supported by linux-surface:
 * [Surface 3](Surface-3) (S3)
 * [Surface Go](Surface-Go) (SGO)
 * [Surface Go 2](Surface-Go-2) (SGO2)
+* [Surface Go 3](Surface-Go-3) (SGO3)
 * [Surface Laptop](Surface-Laptop) (SL)
 * [Surface Laptop 2](Surface-Laptop-2) (SL2)
 * [Surface Laptop 3](Surface-Laptop-3) (SL3, SL3A = AMD, SL3I = Intel)
 * [Surface Laptop 4](Surface-Laptop-4) (SL4, SL4A = AMD, SL4I = Intel)
-* [Surface Laptop Go]() (SLG)
+* [Surface Laptop Go](Surface-Laptop-Go) (SLG)
+* [Surface Laptop Studio](Surface-Laptop-Studio) (SLS)
 * [Surface Pro 1](Surface-Pro-1) (SP1)
 * [Surface Pro 2](Surface-Pro-1) (SP2)
 * [Surface Pro 3](Surface-Pro-3) (SP3)
@@ -17,6 +19,8 @@ Devices supported by linux-surface:
 * [Surface Pro 5 / 2017](Surface-Pro-5) (SP5)
 * [Surface Pro 6](Surface-Pro-6) (SP6)
 * [Surface Pro 7](Surface-Pro-7) (SP7)
+* [Surface Pro 7+](Surface-Pro-7-plus) (SP7+)
+* [Surface Pro 8](Surface-Pro-7) (SP8)
 
 Unsupported:
 * Surface RT 1, Surface RT 2 (See [Open Surface RT]( https://openrt.gitbook.io/open-surfacert/) instead.)

@@ -22,6 +22,7 @@
   - [[Surface Dock|Surface-Dock]]
 - Device Independent Information
   - [[Camera Support|Camera-Support]]
+  - [[Disk Encryption|Disk-Encryption]]
   - [[Marvell 88W8897 quirks|Marvell-88W8897-quirks]]
   - [[UEFI|UEFI]]
 - [[Known Issues / FAQ|Known-Issues-and-FAQ]]

@@ -230,11 +230,20 @@ to set up the kernel module and
 ```
 gst-launch-1.0 libcamerasrc camera-name='\\_SB_.PCI0.I2C2.CAMF' ! \
     video/x-raw,width=1280,height=720,framerate=30/1,format=NV12 \
-    ! videoconvert ! video/x-raw,format=YUY2 ! videoconvert ! \
+    ! videoconvert ! video/x-raw,format=YUY2 ! queue ! \
     v4l2sink device=/dev/video42
 ```
 to create the loopback device.
 Note that you may need to change `camera-name`, `v4l2sink device`, and/or other parameters for your setup.
+
+
+If you have only one camera, it may be simpler to call:
+```
+gst-launch-1.0 libcamerasrc ! \
+    video/x-raw,width=1280,height=720,framerate=30/1,format=NV12 \
+    ! videoconvert ! video/x-raw,format=YUY2 ! queue ! \
+    v4l2sink device=/dev/video42
+```
 
 
 # Development Information

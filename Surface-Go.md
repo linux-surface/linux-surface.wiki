@@ -10,7 +10,7 @@ We provide a workaround that does this for you in the `surface-ath10k-firmware-o
 
 Your second option is to manually replace and remove the existing board files:
 
-- Replace `/usr/lib/firmware/ath10k/QCA6174/hw3.0/board.bin` with https://raw.githubusercontent.com/linux-surface/ath10k-firmware-override/main/bus=pci,vendor=168c,device=003e,subsystem-vendor=168c,subsystem-device=3370.bin
+- Replace `/usr/lib/firmware/ath10k/QCA6174/hw3.0/board-2.bin` with https://raw.githubusercontent.com/linux-surface/ath10k-firmware-override/main/board-2.bin
 
 The following option may not be necessary any longer, but may be worth a shot in case of WiFi issues.
 If you find that this is not required any more, please let us know.

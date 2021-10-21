@@ -33,6 +33,9 @@ The following patches are required for additional functionality:
   * [Disable interrupts improperly left enabled by firmware on AMD GPIO controller](https://github.com/linux-surface/kernel/pull/107)
     * Included in linux-surface kernel
     * Will be included in TBD
+* Power button (useful for resume from suspend)
+  * [soc-button-array probe fixes](https://github.com/linux-surface/kernel/pull/108)
+    * Included in linux-surface kernel
 </details>
 
 ## Issues and Workarounds

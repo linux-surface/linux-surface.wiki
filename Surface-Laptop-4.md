@@ -7,23 +7,33 @@ for current feature matrix.
 
 The linux-surface kernel is currently required for the Surface Laptop 4 AMD 15" to function.
 
-The following patches are required:
+<details><summary>Details of patches</summary>
+
+The following patches are required for surface modules  to load:
+
 * Quirk providing IRQ7 override supporting pinctrl-amd interrupt
   * Provided in linux-surface kernel
   * [Initial Quirk SL4A15"](https://github.com/linux-surface/kernel/commit/25baf27d6d76f068ab8e7cb7a5be33218ac9bd6b#diff-37580be11121c77fe0ad90f2e87395a13436f11fe8eceecbe598afcaf9602edc)
   * [Add SL4A13" to Quirk](https://github.com/linux-surface/kernel/commit/bcfbe8f734b1cbed098fd14069caf381cdd3b8a3#diff-37580be11121c77fe0ad90f2e87395a13436f11fe8eceecbe598afcaf9602edc)
 
 The following patches are required for additional functionality:
+
 * Suspend - Partial support, still WIP
   * Enable pinctrl-amd as wakeup source [acd47b9f28e5](https://git.kernel.org/torvalds/c/acd47b9f28e5)
     * Will be included in 5.15
     * Included in linux-surface kernel
   * [AMD-PMC ACPI ID addition](https://github.com/linux-surface/kernel/commit/8d39cf4e302f69eb34e21ce9a535fb3616fe45e6)
     * Included in linux-surface kernel
+    * Included in 5.14.14
+    * Will be included in 5.15
   * [AMD-PMC s2idle ACPI ID special casing](https://github.com/linux-surface/kernel/pull/106)
-    * WIP
+    * Included in linux-surface kernel
+    * Included in 5.14.14
+    * Will be included in 5.15
   * [Disable interrupts improperly left enabled by firmware on AMD GPIO controller](https://github.com/linux-surface/kernel/pull/107)
-    * WIP
+    * Included in linux-surface kernel
+    * Will be included in TBD
+</details>
 
 ## Issues and Workarounds
 

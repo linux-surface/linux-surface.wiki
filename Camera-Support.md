@@ -78,12 +78,6 @@ $ sudo apt install \
     gstreamer1.0-tools libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev
 ```
 
-If you want to be able to test with QCam, you'll need the QT5 library dependencies:
-```
-$ sudo apt install \
-    qtbase5-dev libqt5core5a libqt5gui5 libqt5widgets5 qttools5-dev-tools libtiff-dev
-```
-
 And now obtain and build libcamera:
 ```
 $ git clone https://git.libcamera.org/libcamera/libcamera.git

@@ -65,7 +65,7 @@ To test the cameras on the Surface devices we need [libcamera](https://libcamera
 
 *On Arch Linux, you can simply install [libcamera-clang-git](https://aur.archlinux.org/packages/libcamera-clang-git/) from AUR instead of the following steps. See the comments for troubleshooting.*
 
-Note the use of 'clang' to compile. This is optional, however required if you wish to build libcamera with Chromium.
+Note the use of 'clang' to compile. This is optional. GCC is also supported.
 
 First install the required dependencies (e.g. on Debian/Ubuntu, **a '\\' denotes the line is continued**)
 
@@ -75,8 +75,7 @@ $ sudo apt install \
     python3-pip python3-yaml python3-ply python3-jinja2 \
     qtbase5-dev libqt5core5a libqt5gui5 libqt5widgets5 qttools5-dev-tools \
     libtiff-dev libevent-dev \
-    gstreamer1.0-tools libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev \
-    clang libc++-dev libc++abi-dev
+    gstreamer1.0-tools libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev
 ```
 
 If you want to be able to test with QCam, you'll need the QT5 library dependencies:
@@ -93,7 +92,7 @@ $ cd libcamera
 
 Configure libcamera minimally for the Surface
 ```
-$ CC=clang CXX=clang++ meson build -Dpipelines=uvcvideo,ipu3 -Dprefix=/usr -Dgstreamer=enabled
+$ meson build -Dpipelines=uvcvideo,ipu3 -Dprefix=/usr -Dgstreamer=enabled
 $ ninja -C build
 $ sudo ninja -C build install
 ```

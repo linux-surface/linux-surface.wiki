@@ -155,8 +155,7 @@ and running qcam should (all being well) get you a view of the video capture.
 
 ## Cheese
 
-Cheese uses Gstreamer to read from cameras, but we have reports that it currently fails due to trying to instantiate two IPA managers. ~~This is a bug in libcamera, and is under investigation. It is not expected to work until this bug is resolved.~~ *The latest libcamera has fixed this issue.*
-
+Cheese uses Gstreamer to read from cameras, and should work as long as the gstreamer libcamerasrc plugin is correctly built and installed installed.
 
 ## GStreamer Loopback Device for other Applications
 
@@ -175,15 +174,6 @@ gst-launch-1.0 libcamerasrc camera-name='\\_SB_.PCI0.I2C2.CAMF' ! \
 ```
 to create the loopback device.
 Note that you may need to change `camera-name`, `v4l2sink device`, and/or other parameters for your setup.
-
-
-If you have only one camera, it may be simpler to call:
-```
-gst-launch-1.0 libcamerasrc ! \
-    video/x-raw,width=1280,height=720,framerate=30/1,format=NV12 \
-    ! videoconvert ! video/x-raw,format=YUY2 ! queue ! \
-    v4l2sink device=/dev/video42
-```
 
 
 # Development Information

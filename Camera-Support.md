@@ -75,7 +75,14 @@ $ sudo apt install \
     python3-pip python3-yaml python3-ply python3-jinja2 \
     qtbase5-dev libqt5core5a libqt5gui5 libqt5widgets5 qttools5-dev-tools \
     libtiff-dev libevent-dev \
+    gstreamer1.0-tools libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev \
     clang libc++-dev libc++abi-dev
+```
+
+If you want to be able to test with QCam, you'll need the QT5 library dependencies:
+```
+$ sudo apt install \
+    qtbase5-dev libqt5core5a libqt5gui5 libqt5widgets5 qttools5-dev-tools libtiff-dev
 ```
 
 And now obtain and build libcamera:
@@ -86,7 +93,7 @@ $ cd libcamera
 
 Configure libcamera minimally for the Surface
 ```
-$ CC=clang CXX=clang++ meson build -Dpipelines=uvcvideo,ipu3 -Dprefix=/usr
+$ CC=clang CXX=clang++ meson build -Dpipelines=uvcvideo,ipu3 -Dprefix=/usr -Dgstreamer=enabled
 $ ninja -C build
 $ sudo ninja -C build install
 ```

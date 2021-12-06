@@ -17,6 +17,7 @@
   - [[Surface 3|Surface-3]]
   - [[Surface Go|Surface-Go]]
   - [[Surface Go 2|Surface-Go-2]]
+  - [[Surface Go 3|Surface-Go-3]]
   - [[Surface Pro 4|Surface-Pro-4]]
   - [[Surface Pro 7|Surface-Pro-7]]
   - [[Surface Dock|Surface-Dock]]

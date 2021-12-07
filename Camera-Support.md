@@ -52,7 +52,11 @@ Where to put this is quite platform specific, however continuing the assumption 
 
 ### IPU3 Firmware
 
-The IPU3 used by the Surface requires some firmware to support the devices which is loaded at runtime. On Ubuntu/Debian based systems, this firmware is provided by the 'linux-firmware' package. 
+The IPU3 used by the Surface requires some firmware to support the devices which is loaded at runtime. 
+
+On Ubuntu-based systems, this firmware is provided by the 'linux-firmware' package. 
+
+According to [this response](https://github.com/linux-surface/linux-surface/issues/91#issuecomment-987431880), for Debian, the ipu3 firmware is provided by `firmware-misc-nonfree` from the nonfree repo. The .bin file is named `irci_irci_ecr-master_20161208_0213_20170112_1500.bin` and must be renamed and moved to `/lib/firmware/intel/ipu3-fw.bin`.
 
 The file:
 

@@ -49,7 +49,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Speakers         | ✓⁵   | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     |
 |Buttons          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓²    | ✓²     | ✓     |
 |SD Card Reader   | ✓    | ✓     | ✓      | ?      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | N/A     |
-|Suspend          | ✓    | ✓     | ✓      | ❌      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     |
+|Suspend          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     |
 |Hibernate        | ✓¹   | ✓     | ?      | ❌      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ?     |
 |S0ix ³           | ✓    | ?     | ✓      | ?      | N/A   | N/A   | ✓     | ?     | ✓     | ✓     | ?     | ?      | ✓     |
 |Sensors          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?     | ?      | ?     |

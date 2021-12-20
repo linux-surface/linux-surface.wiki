@@ -1,0 +1,2 @@
+## Screen tearing when scrolling
+Add `i915.enable_psr=0` to your kernel boot parameters. This will disable Intel PSR (Panel Self-Refresh) which will slightly increase power consumption, but get rid of scrolling artifacts on the Surface Laptop Go.

@@ -20,7 +20,7 @@ Devices supported by linux-surface:
 * [Surface Pro 6](Surface-Pro-6) (SP6)
 * [Surface Pro 7](Surface-Pro-7) (SP7)
 * [Surface Pro 7+](Surface-Pro-7-plus) (SP7+)
-* [Surface Pro 8](Surface-Pro-7) (SP8)
+* [Surface Pro 8](Surface-Pro-8) (SP8)
 
 Unsupported:
 * Surface RT 1, Surface RT 2 (See [Open Surface RT]( https://openrt.gitbook.io/open-surfacert/) instead.)

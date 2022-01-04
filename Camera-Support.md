@@ -221,3 +221,43 @@ Note: SL3 and SLGo1 use generic USB cameras and work out of the box.
 | OV8835    | OV8835, OVTI8835 |
 | OV8865    | INT347A          |
 | OV9734    | OVTI9734         |
+
+## Reverse engineering tips
+
+For some of the work to build camera support, reverse engineering the settings made by the Windows drivers for either the camera devices or their supporting ICs is necessary. One way to do this is to talk to the i2c devices directly and read the registers to discover the settings. A mandatory first step is informing Windows that direct user access to those devices is allowed. 
+
+To perform that operation you will first need the [microsoft asl compiler tool](https://docs.microsoft.com/en-gb/windows-hardware/drivers/bringup/microsoft-asl-compiler). This lets you extract and insert modified DSDT tables in Windows. 
+
+Once you've got that tool built, you need to edit the DSDT table to tell Windows to expose the I2C device for the PMIC. Run `asl.exe /tab=DSDT` to get a file named DSDT.asl in the current directory. You then need to make edits [following this guide](https://docs.microsoft.com/en-us/windows/uwp/devices-sensors/enable-usermode-access) to add a section to the DSDT that creates an MSFT8000 dummy device and adds an [I2cSerialBus](https://docs.microsoft.com/en-us/windows/uwp/devices-sensors/enable-usermode-access#i2c) entry describing the I2C Bus that the target device sits on, for example:
+
+```asl
+Device(RHPX)
+{
+    Name(_HID, "MSFT8000")
+    Name(_CID, "MSFT8000")
+    Name(_UID, 1)
+
+    Name(_CRS, ResourceTemplate()
+    {
+        I2CSerialBus(0xFFFF, , 0, , "\\_SB.PCI0.I2C2", , ,) // in this case, we want to grant access to the I2C2 bus
+    })
+
+    Name(_DSD, Package()
+    {
+        ToUUID("daffd814-6eba-4d8c-8a91-bc9bbf4aa301"),
+        Package()
+        {
+            Package(2) { "bus-I2C-I2C2", Package() { 0 }}, // The 0 here is the index of the related resource in _CRS
+        }
+    })
+}
+```
+
+
+**You also need to increase the version number of the table in the `DefinitionBlock() or the edits will be ignored**
+
+Once that's done, compile the edited DSDT.asl using `asl.exe DSDT.ASL`. If it throws compiler errors you'll have to fix them. If you can't get it working using this tool you can actually boot Linux and try using iasl, which is Intel's equivalent and seems to work a lot better. You'd have to transfer the compiled file back to Windows somehow.
+
+Once the file's compiled, you insert it using `asl.exe /loadtable -v DSDT.AML` and reboot.
+
+To talk to the I2C devices themselves, use the [I2cTestTool](https://github.com/microsoft/Windows-iotcore-samples/tree/master/BusTools/I2cTestTool). Build that and run `I2cTestTool <<addr>> <<busname>>` to connect to the device. For example to connect to the device at 0x4d on I2C bus 2 the command would be `I2cTestTool 0x4d I2C2`

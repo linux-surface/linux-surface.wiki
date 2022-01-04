@@ -4,7 +4,7 @@ To this end, the Debian, Arch Linux, and Fedora repositories provide the latest 
 
 ## Debian Repository
 
-The repository for Debian based distribution (including Ubuntu) can be found at https://pkg.surfacelinux.com/debian/.
+The repository for Debian based distribution (including Ubuntu) can be found at `https://pkg.surfacelinux.com/debian/`.
 
 Before adding the repository itself, you should import the keys we use to sign the packages.
 To do this, run the following two commands:

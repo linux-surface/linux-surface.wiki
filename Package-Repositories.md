@@ -32,7 +32,7 @@ https://wiki.debian.org/SourcesList#Editing_software_sources.
 
 ## Arch Linux Repository
 
-The repository for Arch Linux based distribution can be found at https://pkg.surfacelinux.com/arch/.
+The repository for Arch Linux based distribution can be found at `https://pkg.surfacelinux.com/arch/`.
 
 This repository provides only binary kernel packages as well as the secure boot key.
 The utilities and tools (i.e. `surface-dtx-daemon`, `surface-control`, and `libwacom-surface`) can be found in the Arch user repository (AUR).
@@ -66,7 +66,7 @@ See https://wiki.archlinux.org/index.php/Pacman#Repositories_and_mirrors for det
 
 ## Fedora Repository
 
-The repository for Fedora based distributions can be found at https://pkg.surfacelinux.com/fedora/.
+The repository for Fedora based distributions can be found at `https://pkg.surfacelinux.com/fedora/`.
 
 You can add and enable this repository by running
 

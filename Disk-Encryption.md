@@ -7,3 +7,8 @@ To do this, you need to ensure that the following modules are included in the in
 - `pinctrl_amd` (only on the AMD models)
 - `intel_lpss` and `intel_lpss_pci` (only on the Intel models)
 - `8250_dw` (required for communication with the embedded controller)
+
+Depending on whether GPIO support was compiled into your kernel, you may also need to include the following module:
+
+- `pinctrl_icelake` for Ice Lake CPUs (Surface Laptop 3/Surface Book 3)
+- `pinctrl_tigerlake` for Tiger Lake CPUs (Surface Laptop 4/Surface Laptop Studio)

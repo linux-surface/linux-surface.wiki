@@ -43,4 +43,8 @@ The Surface Go will probably not boot from GRUB or rEFInd after installing a Lin
 For more details about this problem, check the corresponding section in the Surface Go 2 Wiki page:  
 https://github.com/linux-surface/linux-surface/wiki/Surface-Go-2#dual-booting-linux-and-windows
 
+### Using a USB-A memory stick and a USB-C hub
+
+If you are using a USB-A memory stick as the installation media for your initial operating system installation, and a USB-C hub with multiple USB-A ports, you may need to try different USB-A ports on your hub before you find one which is recognised by the Surface Go at pre-boot stage, to allow you to boot from it.
+
 [1] https://github.com/jakeday/linux-surface/issues/554#issuecomment-682290246

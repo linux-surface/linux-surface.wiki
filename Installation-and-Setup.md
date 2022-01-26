@@ -162,6 +162,13 @@ $ sudo pacman -S linux-surface linux-surface-headers iptsd
 $ sudo systemctl enable iptsd
 ```
 
+For some models (Surface Pro 4, 5, and 6, Book 1 and 2, Laptop 1 and 2) you need to install
+an additional firmware package for WiFi (if you have not done so yet) via:
+
+```bash
+$ sudo pacman -S linux-firmware-marvell
+``` 
+
 After that you can install our secureboot key. This will import the key that the linux-surface
 kernel is signed with into your bootloader, so that the kernel is bootable without disabling
 secureboot. This package will print instructions to the terminal, so please install it on its

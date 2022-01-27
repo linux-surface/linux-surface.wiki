@@ -53,7 +53,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Hibernate        | ✓¹   | ✓     | ?      | ❌      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ?     |
 |S0ix ³           | ✓    | ?     | ✓      | ✓      | N/A   | N/A   | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ✓     |
 |Sensors          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ?     |
-|Battery Status   | ✓⁵   | ✓     | ✓      | ✓¹,¹⁴  | ✓     | ✓     | ✓     | ✓     | ✓⁸    | ✓⁸    | ✓⁹    | ✓⁹     | ✓⁹    |
+|Battery Status   | ✓⁵   | ✓     | ✓      | ✓¹,¹³  | ✓     | ✓     | ✓     | ✓     | ✓⁸    | ✓⁸    | ✓⁹    | ✓⁹     | ✓⁹    |
 |Performance Modes| ❌    | ❌     | ❌      | ✓      | ❌     | ❌     | ❌     | ❌     | ✓⁹    | ✓⁹    | ✓⁹    | ✓⁹     | ✓⁹   |
 |Cameras          | ❌    | ¹⁰    | ¹⁰     | ❌      | ✓     | ✓     | ✓     | ¹⁰    | ¹⁰    | ¹⁰    | ❌     | ❌      | ❌     |
 
@@ -62,7 +62,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |**Hardware**     |**SB**|**SB2**|**SB3**|**SLS**|
 |:---------------:|:----:|:-----:|:-----:|:-----:|
 |Keyboard         | ✓    | ✓     | ✓⁹    | ✓⁹    |
-|Touchpad         | ✓    | ✓     | ✓⁹    | ✓¹³   |
+|Touchpad         | ✓    | ✓     | ✓⁹    | ✓¹²   |
 |Tablet Mode      | ✓    | ✓     | ✓     | ?     |
 |Touchscreen      | ✓¹   | ✓¹    | ✓⁶    | ❌     |
 |Pen              | ✓¹   | ✓¹    | ❌     | ❌     |
@@ -88,13 +88,13 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Touchpad         | ✓⁹   | ✓⁹    | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹       | ✓     |
 |Touchscreen      | ✓¹   | ✓¹    | ❌       | ✓⁶       | ❌        | ❌        | ✓     |
 |Pen              | ✓¹   | ✓¹    | ❌        | ❌        | ❌        | ❌        | N/A   |
-|WiFi             | ✓    | ✓     | ✓        | ✓        | ✓        | ✓¹¹      | ✓     |
+|WiFi             | ✓    | ✓     | ✓        | ✓        | ✓        | ✓        | ✓     |
 |Bluetooth        | ✓    | ✓     | ✓        | ✓        | ✓        | ✓        | ✓     |
 |Speakers         | ✓    | ✓     | ✓        | ✓        | ✓        | ✓        | ✓     |
 |Buttons          | ✓    | ✓     | ✓²       | ✓²       | ✓¹       | ✓¹       | ✓     |
 |Suspend          | ✓    | ✓     | ⁴        | ✓        | S0ix only | ?       | ✓     |
 |Hibernate        | ✓    | ✓     | ✓        | ✓        | ?        | ?        | ✓     |
-|S0ix³            | ✓    | ✓     | ✓        | ✓        | ✓¹²      | ?        | ?     |
+|S0ix³            | ✓    | ✓     | ✓        | ✓        | ✓¹¹      | ?        | ?     |
 |Sensors          | ✓    | ✓     | ✓        | ❌        | ✓        | ?        | ✓     |
 |Battery Status   | ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹    |
 |Performance Modes| ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹    |
@@ -110,10 +110,9 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ⁸ Requires linux 5.12+ or linux-surface kernel
 * ⁹ Requires linux 5.13+ or linux-surface kernel
 * ¹⁰ [Camera Work in Progress](https://github.com/linux-surface/linux-surface/wiki/Camera-Support)
-* ¹¹ [Wifi/networking may be unstable for Intel](https://github.com/linux-surface/linux-surface/issues/539).
-* ¹² Partially working with additional patches [#458](https://github.com/linux-surface/linux-surface/issues/458)
-* ¹³ Requires quirk for libinput. See [this](https://github.com/linux-surface/linux-surface/wiki/Surface-Laptop-Studio#touchpad-quirks) wiki entry for details.
-* ¹⁴ [May unstable currently. See issue #639](https://github.com/linux-surface/linux-surface/issues/639)
+* ¹¹ Partially working with additional patches [#458](https://github.com/linux-surface/linux-surface/issues/458)
+* ¹² Requires quirk for libinput. See [this](https://github.com/linux-surface/linux-surface/wiki/Surface-Laptop-Studio#touchpad-quirks) wiki entry for details.
+* ¹³ [May unstable currently. See issue #639](https://github.com/linux-surface/linux-surface/issues/639)
 ## Features provided by the Surface Aggregator Module
 
 Some features provided by the Surface Aggregator Module (specifically faster clipboard detachment, discrete GPU power control on SB2/SB3, and performance modes) may need additional configuration.

@@ -6,7 +6,7 @@ Touchpad         | hid-multitouch    | hid-multitouch
 Tablet Mode      | -                 | surface_dtx
 Touchscreen      | -                 | ipts
 Pen              | -                 | ipts
-WiFi             | mwifiex           | mwifiex ²
+WiFi             | mwifiex ³         | mwifiex ² ³
 Bluetooth        | btusb             | btusb
 Speakers         | snd_hda_intel     | snd_hda_intel
 Buttons          | soc_button_array¹ | soc_button_array
@@ -22,6 +22,7 @@ Cameras          | -                 | -
 
 * ¹ requires linux 5.4+
 * ² Wifi is known to be unreliable when bluetooth is enabled. A workaround is to disable bluetooth in the BIOS.
+* ³ On Arch linux, the `linux-firmware-marvell` package must also be installed for wifi support.
 
 ### thermald
 

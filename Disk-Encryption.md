@@ -12,3 +12,9 @@ Depending on whether GPIO support was compiled into your kernel, you may also ne
 
 - `pinctrl_icelake` for Ice Lake CPUs (Surface Laptop 3/Surface Book 3)
 - `pinctrl_tigerlake` for Tiger Lake CPUs (Surface Laptop 4/Surface Laptop Studio)
+
+Example for adding keyboard drivers to Fedora 35:
+- `sudo echo "add_drivers+=\042 surface_hid_core surface_hid surface_aggregator_registry surface_aggregator \042 " > /etc/dracut.conf.d/surface.conf` this will create a file with parameters for adding modules to initramfs
+- `sudo dracut --force --regenerate-all` rebuild initramfs
+
+It is important to remember that all manipulations to rebuild iniramfs and add surface modules are done on a system booted from the linux-surface kernel.

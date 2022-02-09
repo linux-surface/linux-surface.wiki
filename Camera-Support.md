@@ -260,4 +260,4 @@ Once that's done, compile the edited DSDT.asl using `asl.exe DSDT.ASL`. If it th
 
 Once the file's compiled, you insert it using `asl.exe /loadtable -v DSDT.AML` and reboot.
 
-To talk to the I2C devices themselves, use the [I2cTestTool](https://github.com/microsoft/Windows-iotcore-samples/tree/master/BusTools/I2cTestTool). Build that and run `I2cTestTool <<addr>> <<busname>>` to connect to the device. For example to connect to the device at 0x4d on I2C bus 2 the command would be `I2cTestTool 0x4d I2C2`
+To talk to the I2C devices themselves, use the [I2cTestTool](https://github.com/microsoft/Windows-iotcore-samples/tree/master/BusTools/I2cTestTool). Build that and run `I2cTestTool <<addr>> <<busname>>` to connect to the device. For example to connect to the device at 0x4d on I2C bus 2 the command would be `I2cTestTool 0x4d I2C2`. You can then perform read and write operations over I2C. To read a register value you use the `writeread` command, sending the address of the register followed by the number of registers you want to read, for example `writeread {30 0a} 2` to read 0x300a and 0x300b, which on Omnivision sensors is usually the chip's ID.

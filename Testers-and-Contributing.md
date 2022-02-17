@@ -29,10 +29,10 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [keplersj](https://github.com/keplersj) | Surface Go (1st Generation) | Manjaro | GNOME 3 |
 | [keplersj](https://github.com/keplersj) | Surface Laptop 3 (15"/AMD) | Manjaro | GNOME 3 |
 | [bbvcs](https://github.com/bbvcs) | Surface 3 4GB | openSUSE Tumbleweed | GNOME 3 |
-| [taivlam](https://github.com/taivlam) | Surface Pro 1 (128 GB storage) | Parrot OS Home | MATE |
-| [taivlam](https://github.com/taivlam) | Surface Docking Station (Model 1617) | (on Parrot OS Home) | (on MATE) |
-| [taivlam](https://github.com/taivlam) | Surface Pro 4 (i5, 8 GB RAM) | Parrot OS Home | MATE |
-| [taivlam](https://github.com/taivlam) | Surface Dock 1 (Part #: PD9-00003)  | (on Parrot OS Home) | (on MATE) |
+| [taivlam](https://github.com/taivlam) | Surface Pro 1 (128 GB storage) | Pop!\_OS | COSMIC (Xorg) |
+| [taivlam](https://github.com/taivlam) | Surface Docking Station (Model 1617) | (Pop!\_OS) | (COSMIC, Xorg) |
+| [taivlam](https://github.com/taivlam) | Surface Pro 4 (i5, 8 GB RAM) | Arch Linux | AwesomeWM |
+| [taivlam](https://github.com/taivlam) | Surface Dock 1 (Part #: PD9-00003)  | (Arch Linux) | (AwesomeWM) |
 | [cowboycodur](https://github.com/cowboycodur) | Surface Laptop 4 (AMD 7, 16 GB) | Elementary OS | Pantheon |
 | [cowboycodur](https://github.com/cowboycodur) | Surface Dock 2 | Elementary OS | Pantheon |
 | [ceckertz](https://github.com/ceckertz)| Surface Laptop 1 (Intel, 8GB)| Fedora | Gnome/ KDE|

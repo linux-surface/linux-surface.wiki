@@ -11,7 +11,7 @@ If you have successfully enabled your camera on a device not yet in this table, 
 | Device 	| Front 	| Back 	 	| IR 	 	| I2C Workaround |
 |--------	|-------	|------	 	|----	 	|--- |
 | Surface Go	|  OV5693 ✅   	| OV8865 ✅   	|  OV7251 🚫 	| |
-| Surface Go 2	|  OV5693 ✅   	| OV8865 ✅   	|  OV7251 🚫 	| required |
+| Surface Go 2	|  OV5693 ✅   	| OV8865 ✅   	|  OV7251 🚫 	| ~required~ |
 | Surface Go 3	|  OV5693 ✅   	| OV8865 ✅   	|  ? 🚫 	| ? |
 | Surface Pro 4 |  OV5693 ✅   	| OV8865 ✅   	|  OV7251 🚫    | |
 | Surface Pro 5 |  OV5693 ✅   	| OV8865 ✅   	|  OV7251 🚫    | |
@@ -33,23 +33,6 @@ The best way to obtain these for a Surface device is to use one of the binary re
 Alternatively, you can also build a kernel yourself and apply the `cameras.patch` found in this repository under `patches/<version>/cameras.patch` (e.g. `patches/v5.12/cameras.patch`).
 
 Supporting the Camera on the Surface range requires extending the Intel IPU3 driver to support the Windows based ACPI definitions. This is being handled by an extension to the IPU3-CIO2 driver called the CIO2-Bridge.
-
-
-On a Surface Go 2 a workaround is required to enable the front camera support:
-### I2C Workaround
-
-The kernel needs to have the following command line parameter added to the boot arguments. 
-
-**acpi_enforce_resources=lax**
-
-Where to put this is quite platform specific, however continuing the assumption that an Ubuntu or Debian based system is in use, we can infer that the system uses grub.
-
-**On the Surface Go device itself,** edit the file "**/etc/default/grub"** and update the **GRUB_CMDLINE_LINUX_DEFAULT** entry to add the workaround:
-
-```
- -GRUB_CMDLINE_LINUX_DEFAULT="quiet splash"
- +GRUB_CMDLINE_LINUX_DEFAULT="quiet splash acpi_enforce_resources=lax"
-```
 
 ### IPU3 Firmware
 
@@ -263,3 +246,24 @@ Pay attention to the output of the command as you may need to enable test signin
 Finally, you need to reboot.
 
 To talk to the I2C devices themselves, use the [I2cTestTool](https://github.com/microsoft/Windows-iotcore-samples/tree/master/BusTools/I2cTestTool). Build that and run `I2cTestTool <<addr>> <<busname>>` to connect to the device. For example to connect to the device at 0x4d on I2C bus 2 the command would be `I2cTestTool 0x4d I2C2`. You can then perform read and write operations over I2C. To read a register value you use the `writeread` command, sending the address of the register followed by the number of registers you want to read, for example `writeread {30 0a} 2` to read 0x300a and 0x300b, which on Omnivision sensors is usually the chip's ID.
+
+
+
+### I2C Workaround
+
+*****The I2C workaround should not be required any more. This is fixed in the linux-surface kernels, and the fix should be heading upstream to other distribution kernels. This section is kept for reference only.*****
+
+On a Surface Go 2 a workaround is required to enable the front camera support:
+The kernel needs to have the following command line parameter added to the boot arguments. 
+
+**acpi_enforce_resources=lax**
+
+Where to put this is quite platform specific, however continuing the assumption that an Ubuntu or Debian based system is in use, we can infer that the system uses grub.
+
+**On the Surface Go device itself,** edit the file "**/etc/default/grub"** and update the **GRUB_CMDLINE_LINUX_DEFAULT** entry to add the workaround:
+
+```
+ -GRUB_CMDLINE_LINUX_DEFAULT="quiet splash"
+ +GRUB_CMDLINE_LINUX_DEFAULT="quiet splash acpi_enforce_resources=lax"
+```
+

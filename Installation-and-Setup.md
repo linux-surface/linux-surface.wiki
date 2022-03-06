@@ -68,7 +68,7 @@ All drivers you need for basic operation should be included in the kernel itself
 There are multiple ways in which you can install and set up the linux-surface kernel:
 - Use one of our [[binary package repositories|Package-Repositories]] which allows for automatic
   kernel updates via the package manager of your distribution.
-- Install one of the pre-built releases we provide in the releases section of this repo.
+- Install one of the pre-built releases we provide in the releases section of [this repo](https://github.com/linux-surface/repo).
 - [[You can build it from source.|Compiling-the-Kernel-from-Source]]
 
 The recommended route uses package repositories:

@@ -12,11 +12,6 @@ Your second option is to manually replace and remove the existing board files:
 
 - Replace `/usr/lib/firmware/ath10k/QCA6174/hw3.0/board-2.bin` with https://raw.githubusercontent.com/linux-surface/ath10k-firmware-override/main/board-2.bin
 
-The following option may not be necessary any longer, but may be worth a shot in case of WiFi issues.
-If you find that this is not required any more, please let us know.
-
-- Specify `options ath10k_core skip_otp=y` in `/etc/modprobe.d/ath10k.conf`
-
 ### LTE
 
 See [[this page|Surface-Go-2#enabling-the-lte-modem]] for setup information.

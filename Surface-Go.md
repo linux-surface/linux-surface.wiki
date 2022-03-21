@@ -1,12 +1,12 @@
-### WiFi firmware
+### Wi-Fi firmware
 
-To install and set up WiFi firmware for the Surface Go, you will first need to install `linux-firmware` if you are not using Debian or `firmware-atheros` if you are.
+To install and set up Wi-Fi firmware for the Surface Go, you will first need to install `linux-firmware` if you are not using Debian or `firmware-atheros` if you are.
 
-The upstream wifi firmware included in `linux-firmware`/`firmware-atheros` unfortunately does not contain the necessary board data (see e.g. [this](https://lore.kernel.org/ath10k/226790d7-75d8-bac3-9991-d73fa5b7df5b@hansg.org/T/#u) linux mailing-list post).
+The upstream Wi-Fi firmware included in `linux-firmware`/`firmware-atheros` unfortunately does not contain the necessary board data (see e.g. [this](https://lore.kernel.org/ath10k/226790d7-75d8-bac3-9991-d73fa5b7df5b@hansg.org/T/#u) linux mailing-list post).
 To fix networking, you have to replace or override the firmware.
 This can be done in two ways:
 
-We provide a workaround that does this for you in the `surface-ath10k-firmware-override` package. Simply installing this package and booting with a Surface kernel should fix any WiFi issues. Wile the Surface Go works well without any special kernels, the packaged workaround unfortunately requires a patch that is not (and likely never will be as it is a workaround) upstream. If you're interested in the details, have a look at the [repository](https://github.com/linux-surface/ath10k-firmware-override) of the package.
+We provide a workaround that does this for you in the `surface-ath10k-firmware-override` package. Simply installing this package and booting with a Surface kernel should fix any Wi-Fi issues. Wile the Surface Go works well without any special kernels, the packaged workaround unfortunately requires a patch that is not (and likely never will be, as it is a workaround) upstream. If you're interested in the details, have a look at the [repository](https://github.com/linux-surface/ath10k-firmware-override) of the package.
 
 Your second option is to manually replace and remove the existing board files:
 
@@ -26,7 +26,7 @@ If you know more about this issue like the following:
 - dmesg log
 - fix to this issue
 
-let us know by opening an issue (or posting to the existing issue if already exists.) or IRC channel.
+Let us know by opening an issue (or posting to the existing issue if already exists.) or IRC channel.
 
 To check the S0ix achievement, take a look at this FAQ
 - https://github.com/linux-surface/linux-surface/wiki/Known-Issues-and-FAQ#general-info-about-s0ix
@@ -40,6 +40,6 @@ https://github.com/linux-surface/linux-surface/wiki/Surface-Go-2#dual-booting-li
 
 ### Using a USB-A memory stick and a USB-C hub
 
-If you are using a USB-A memory stick as the installation media for your initial operating system installation, and a USB-C hub with multiple USB-A ports, you may need to try different USB-A ports on your hub before you find one which is recognised by the Surface Go at pre-boot stage, to allow you to boot from it.
+If you are using a USB-A memory stick as the installation media for your initial operating system installation, and a USB-C hub with multiple USB-A ports, you may need to try different USB-A ports on your hub before you find one which is recognized by the Surface Go at pre-boot stage, to allow you to boot from it.
 
 [1] https://github.com/jakeday/linux-surface/issues/554#issuecomment-682290246

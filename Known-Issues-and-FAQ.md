@@ -1,3 +1,26 @@
+## APT update fails on Ubuntu/Debian based distributions with "Error 401 Unauthorized"
+
+This is a bug in APT, which mangles certain redirect URLs issued by GitHub's CDN (which hosts our releases).
+The easiest solution is for you to update your distribution to a newer release.
+Anything based on Ubuntu 21.04 and above (or comparable Debian versions) should work. 
+
+Alternatively, a workaround can be found in https://github.com/linux-surface/linux-surface/issues/625.
+In essence, this requires you to install a patched APT version via:
+```sh
+sudo add-apt-repository ppa:tj/bugfixes
+sudo apt-get update
+
+sudo apt install apt
+```
+
+If the last command fails, try running
+```
+sudo apt install apt apt-utils
+sudo apt update --fix-missing
+sudo apt upgrade
+```
+
+
 ## Speaker noise when headphones plugged in
 When audio is played through the headphones the speakers of many devices start making hiss-sounds. The sound goes away a few seconds after the media has stopped.
 

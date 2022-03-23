@@ -95,6 +95,8 @@ $ echo "deb [arch=amd64] https://pkg.surfacelinux.com/debian release main" \
 $ sudo apt update
 ```
 
+If you encounter any issues reading "Error 401 Unauthorized" during the update or the installation below, please have a look at [this](https://github.com/linux-surface/linux-surface/wiki/Known-Issues-and-FAQ#apt-update-fails-on-ubuntudebian-based-distributions-with-error-401-unauthorized).
+
 Now you can install the linux-surface kernel and its dependencies. You should also
 enable the iptsd service for touchscreen support.
 

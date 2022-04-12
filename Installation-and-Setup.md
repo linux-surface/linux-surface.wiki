@@ -31,7 +31,7 @@ via Windows Update. It should fix various hardware-level bugs.
 ## Installation
 
 1. **Make a bootable USB**
-    - Follow the your distribution's guide to make an install medium that will be used for installing Linux.
+    - Follow your distribution's guide to make an install medium that will be used for installing Linux.
     - [Ubuntu instructions](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows)
     - [Arch instructions](https://wiki.archlinux.org/index.php/USB_flash_installation_media)
     - [Fedora instructions](https://docs.fedoraproject.org/en-US/fedora/f31/install-guide/install/Preparing_for_Installation/#sect-preparing-boot-media)
@@ -171,7 +171,7 @@ an additional firmware package for WiFi (if you have not done so yet) via:
 $ sudo pacman -S linux-firmware-marvell
 ``` 
 
-After that you can install our secureboot key. This will import the key that the linux-surface
+After that, you can install our secureboot key. This will import the key that the linux-surface
 kernel is signed with into your bootloader, so that the kernel is bootable without disabling
 secureboot. This package will print instructions to the terminal, so please install it on its
 own, not as part of a bigger batch of packages.
@@ -182,7 +182,7 @@ $ sudo pacman -S linux-surface-secureboot-mok
 
 **NOTE:** Arch by default is not set up for secureboot at all! It neither includes a signed bootloader,
 nor does it include a shim-loader that was signed by Microsoft. You can get some of these through the
-AUR, but you will definitly need to generate your own keys and add them to shim. Only run the above command
+AUR, but you will definitely need to generate your own keys and add them to shim. Only run the above command
 if all of this has been done!
 
 For more information on secure boot, take a look at the [Arch Wiki](https://wiki.archlinux.org/index.php/Unified_Extensible_Firmware_Interface/Secure_Boot#shim)
@@ -211,7 +211,7 @@ $ sudo dnf config-manager \
     --add-repo=https://pkg.surfacelinux.com/fedora/linux-surface.repo
 ```
 
-After doing that you can install the linux-surface kernel and its dependencies.
+After doing that, you can install the linux-surface kernel and its dependencies.
 You should also enable the iptsd service for touchscreen support.
 
 ```bash
@@ -221,7 +221,7 @@ $ sudo systemctl enable iptsd
 
 If you plan on installing/building any kernel modules, you will also need to install the `kernel-surface-devel` package.
 
-After that you can install our secureboot key. This will import the key that the linux-surface
+After that, you can install our secureboot key. This will import the key that the linux-surface
 kernel is signed with into your bootloader, so that the kernel is bootable without disabling
 secureboot. This package will print instructions to the terminal, so please install it on its
 own, not as part of a bigger batch of packages.
@@ -232,7 +232,7 @@ $ sudo dnf install surface-secureboot
 
 The linux-surface kernel will be installed alongside the default kernel provided by
 the distribution. This way you have a backup kernel you can use if something goes wrong.
-GRUB will pick up the kernel by default, you dont need to update the bootloader.
+GRUB will pick up the kernel by default, you don't need to update the bootloader.
 
 However, if the default kernel has a higher version than the surface kernel it will
 override the surface kernel and get booted by default. You can use a systemd path unit to
@@ -279,7 +279,7 @@ you are actually using the right kernel by checking if the output of `uname -a` 
 `surface`. If it doesn't contain that string, you are still using the default kernel.
 
 ### Fedora Silverblue
-Since you dont have DNF in Fedora Silverblue, you need to add the repository manually.
+Since you don't have DNF in Fedora Silverblue, you need to add the repository manually.
 
 ```bash
 $ sudo wget -O /etc/yum.repos.d/linux-surface.repo \
@@ -287,11 +287,11 @@ $ sudo wget -O /etc/yum.repos.d/linux-surface.repo \
 ```
 
 `rpm-ostree`, the package manager that is used by Silverblue is a bit different from normal DNF.
-It requires a package called `kernel` or `kernel-core` to be present, but its not possible to pull
+It requires a package called `kernel` or `kernel-core` to be present, but it's not possible to pull
 this package from a remote repo automatically, you need to download the rpm and install it from disk.
 
 However, this can be solved with an ugly and dirty hack: You can build a `kernel` dummy package, with a
-version number thats so high that it will always override the default kernel package. This dummy package
+version number that's so high that it will always override the default kernel package. This dummy package
 then pulls in the `kernel-surface` package from our Fedora package repository.
 
 We already prepared a dummy package for you to use.
@@ -306,13 +306,13 @@ $ rpm-ostree override replace ./*.rpm \
 	--install iptsd
 ```
 
-After that you can install our secureboot key. This will import the key that the linux-surface
+After that, you can install our secureboot key. This will import the key that the linux-surface
 kernel is signed with into your bootloader, so that the kernel is bootable without disabling
 secureboot. This package will print instructions to the terminal, so please install it on its
 own, not as part of a bigger batch of packages.
 
 **NOTE:** This is currently untested on silverblue. While it should theoretically work, it might
-also fail outright. If it doesnt work, you might need to import the key manually, or install the
+also fail outright. If it doesn't work, you might need to import the key manually, or install the
 package from a normal Fedora install or live disk. The key will persist across reinstalls.
 
 ```bash

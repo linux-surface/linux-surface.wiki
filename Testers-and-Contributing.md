@@ -28,9 +28,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [buchwasa](https://github.com/buchwasa) | Surface Pro 7 (i5) | Pop!_OS/Arch | GNOME 3 (Wayland) |
 | [keplersj](https://github.com/keplersj) | Surface Go (1st Generation) | Manjaro | GNOME 3 |
 | [keplersj](https://github.com/keplersj) | Surface Laptop 3 (15"/AMD) | Manjaro | GNOME 3 |
-| [bbvcs](https://github.com/bbvcs) | Surface 3 4GB | openSUSE Tumbleweed | GNOME 3 |
-| [taivlam](https://github.com/taivlam) | Surface Pro 1 (128 GB storage) | Pop!\_OS | COSMIC (Xorg) |
-| [taivlam](https://github.com/taivlam) | Surface Docking Station (Model 1617) | (Pop!\_OS) | (COSMIC, Xorg) |
+| [bbvcs](https://github.com/bbvcs) | Surface 3 4GB | openSUSE Tumbleweed | GNOME 3 ||
 | [taivlam](https://github.com/taivlam) | Surface Pro 4 (i5, 8 GB RAM) | Arch Linux | AwesomeWM |
 | [taivlam](https://github.com/taivlam) | Surface Dock 1 (Part #: PD9-00003)  | (Arch Linux) | (AwesomeWM) |
 | [cowboycodur](https://github.com/cowboycodur) | Surface Laptop 4 (AMD 7, 16 GB) | Elementary OS | Pantheon |

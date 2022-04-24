@@ -23,6 +23,7 @@
   - [[Surface Dock|Surface-Dock]]
 - Device Independent Information
   - [[Camera Support|Camera-Support]]
+    - [[Compiling Chromium with camera support (deprecated)|libcamera-Chromium-support-(deprecated)]]
   - [[Disk Encryption|Disk-Encryption]]
   - [[Marvell 88W8897 quirks|Marvell-88W8897-quirks]]
   - [[UEFI|UEFI]]

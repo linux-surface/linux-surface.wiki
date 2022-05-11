@@ -72,7 +72,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Buttons          | ✓    | ✓     | ✓     | ✓     |
 |SD Card Reader   | ✓    | ✓     | ✓     | N/A   |
 |Suspend          | ✓    | ✓     | ✓     | ✓     |
-|Hibernate        | ✓    | ✓     | ✓     | ?     |
+|Hibernate        | ✓    | ✓     | ✓     | ✓     |
 |S0ix ³           | ?    | ✓¹    | ?     | ✓     |
 |Sensors          | ✓    | ✓     | ?     | ?     |
 |Battery Status   | ✓    | ✓⁸    | ✓⁹    | ✓⁹    |

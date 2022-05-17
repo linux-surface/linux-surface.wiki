@@ -1,6 +1,6 @@
 ### Rebooting gets stuck at the Surface logo
 
-Add `reboot=pci` to your kernel boot parameters.
+Add `reboot=pci` to your kernel boot parameters. This seems to be no longer necessary on recent kernels.
 
 If using the kernel boot parameter `intel_iommu=on`, this may not work, the fix is to disable iommu. You can track the issue [on the intel precise touch repo](https://github.com/linux-surface/intel-precise-touch/issues/3 )
 

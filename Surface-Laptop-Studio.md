@@ -1,7 +1,9 @@
 ## Touchpad Quirks
 
 Currently, the touchpad of the Surface Laptop Studio requires a quirk to work properly.
+
 By default, libinput detects all touches as palms due the default pressure thresholds for palm detection being off.
+
 To fix this, you need to add the following quirk / hwdb entry to `/etc/libinput/local-overrides.quirks` (create that file and directory if it doesn't exist):
 
 ```
@@ -12,4 +14,12 @@ AttrPalmPressureThreshold=500
 ```
 
 You can tune those values and find more information about that at https://wayland.freedesktop.org/libinput/doc/latest/touchpad-pressure-debugging.html#touchpad-pressure-hwdb.
+
 Specifically, `sudo libinput measure touchpad-pressure` can be used to inspect pressure values and resulting touch/palm detection.
+
+## Poor sound quality when playing on laptop speaker on 44.1kHz sample rate
+There is an issue that significantly dropping quality of sound playing on laptop speaker at 44.1kHz (which not appeared in Windows audio configuration).
+
+To fix this, you need to avoid using 44.1kHz on ALSA and PulseAudio.
+
+For PulseAudio, since default configuration of PulseAudio using 44.1kHz as mainly one, you have to change parameter `default-sample-rate` in PulseAudio daemon.conf to `48000`.

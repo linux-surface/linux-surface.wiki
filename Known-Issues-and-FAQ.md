@@ -7,7 +7,7 @@ Anything based on Ubuntu 21.04 and above (or comparable Debian versions) should 
 Alternatively, a workaround can be found in https://github.com/linux-surface/linux-surface/issues/625.
 In essence, this requires you to install a patched APT version via:
 ```sh
-sudo add-apt-repository ppa:tj/bugfixes
+sudo add-apt-repository ppa:gpxbv/apt-urlfix
 sudo apt-get update
 
 sudo apt install apt

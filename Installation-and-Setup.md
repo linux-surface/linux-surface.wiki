@@ -30,6 +30,8 @@ via Windows Update. It should fix various hardware-level bugs.
 
 ## Installation
 
+**Note:** Each device comes with its own set of quirks that need some tweaking. Visit the [[Hardware|Supported-Devices-and-Features]] page, and look at your device's wiki page to find more instructions. You may want to have a look at those before you start your installation process (and likely also afterwards), especially if you plan on using full disk encryption (which requires some configuration).
+
 1. **Make a bootable USB**
     - Follow your distribution's guide to make an install medium that will be used for installing Linux.
     - [Ubuntu instructions](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows)
@@ -340,9 +342,7 @@ After you've completed the installation process described above, there are a few
   - Debian/Ubuntu: `intel-microcode` or `amd64-microcode`
   - Arch: `intel-ucode` or `amd-ucode`
 - You should also install `linux-firmware` if you have not done so yet.
-  Each device may need some additional firmware packages (depending on the distribution), please have a look at the device specific page for that. 
-- **Each device comes with its own set of quirks that need some tweaking. Visit the [[Hardware|Supported-Devices-and-Features]]
-  page, and look at your device's wiki page to find more instructions.**
+  Each device may need some additional firmware packages (depending on the distribution), please have a look at the device specific page for that.
 - Wireless problems caused by mwifiex should be significantly reduced in recent kernels.
   If you're still having problems with wifi randomly failing, consider opening a new issue and check mwifiex related sections in the mean time:
   - [[Marvell 88W8897 Quirks|Marvell-88W8897-quirks]]

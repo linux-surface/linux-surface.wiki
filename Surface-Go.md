@@ -1,6 +1,6 @@
 ### Firmware updates
 
-If you have a Surface Go Wifi Model and plan on updating firmware, it's best to avoid taking the 1.0.34.0 firmware update for the UEFI.This version has a bug that leads to the "No Bootable Device" issue.
+**WARNING:** If you have a Surface Go Wifi Model and plan on updating firmware, it's best to avoid taking the 1.0.34.0 firmware update for the UEFI. Multiple users have been affected by a bug, likely introduced in this update, that leads to a "No Bootable Device" issue.
 
 Your millage may vary but updates can be made without the need for Windows at your risk using: https://github.com/linux-surface/surface-uefi-firmware
 

@@ -37,7 +37,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 
 ### Surface Tablets
 
-|**Hardware**     |**S3**|**SGO**|**SGO2**|**SGO3**|**SP1**|**SP2**|**SP3**|**SP4**|**SP5**|**SP6**|**SP7**|**SP7+**|**SP8**|
+|**Hardware**     |**S3**|**SGO**|**SGO2**|**SGO3**|**SP1**|**SP2**|**SP3**|**SP4**|**SP5**|**SP6**|**SP7&nbsp;**|**SP7+**|**SP8&nbsp;**|
 |:---------------:|:----:|:-----:|:------:|:------:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:------:|:-----:|
 |Keyboard         | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓    | ✓      | ✓     |
 |Touchpad         | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓    | ✓      | ✓     |

@@ -117,7 +117,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ¹³ [May unstable currently. See issue #639](https://github.com/linux-surface/linux-surface/issues/639)
 * ¹⁴ Requires ithc driver: https://github.com/quo/ithc-linux
 * ¹⁵ Experimental, see: https://github.com/quo/iptsd
-* ¹⁶ Same as ¹⁴ but only single-touch works, since iptsd is not work at the moment yet
+* ¹⁶ Same as ¹⁴ but only single-touch works
 
 ## Features provided by the Surface Aggregator Module
 

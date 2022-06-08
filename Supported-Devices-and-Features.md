@@ -42,8 +42,8 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Keyboard         | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓    | ✓      | ✓     |
 |Touchpad         | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓    | ✓      | ✓     |
 |Tablet Mode      | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓    | ✓      | ❌    |
-|Touchscreen      | ✓⁵   | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ✓⁶   | ✓¹⁴    | ✓¹⁴   |
-|Pen              | ✓⁵   | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    |🧪¹⁵  | 🧪¹⁵  |🧪¹⁵   |
+|Touchscreen      | ✓⁵   | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ✓⁶   | ✓¹³    | ✓¹³   |
+|Pen              | ✓⁵   | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    |🧪¹⁴  | 🧪¹⁴  |🧪¹⁴   |
 |WiFi             | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓    | ✓      | ✓     |
 |LTE              | ?⁵   | ✓⁷    | ✓⁷     | ?      | N/A   | N/A   | N/A   | N/A   | ✓⁷    | N/A   | N/A   | ✓      | ?     |
 |Bluetooth        | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     |
@@ -54,7 +54,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Hibernate        | ✓¹   | ✓     | ?      | ❌      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ?     |
 |S0ix ³           | ✓    | ?     | ✓      | ✓      | N/A   | N/A   | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ✓     |
 |Sensors          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ?     |
-|Battery Status   | ✓⁵   | ✓     | ✓      | ✓¹,¹³  | ✓     | ✓     | ✓     | ✓     | ✓⁸    | ✓⁸    | ✓⁹    | ✓⁹     | ✓⁹    |
+|Battery Status   | ✓⁵   | ✓     | ✓      | ✓¹,    | ✓     | ✓     | ✓     | ✓     | ✓⁸    | ✓⁸    | ✓⁹    | ✓⁹     | ✓⁹    |
 |Performance Modes| ❌    | ❌     | ❌      | ✓      | ❌     | ❌     | ❌     | ❌     | ✓⁹    | ✓⁹    | ✓⁹    | ✓⁹     | ✓⁹   |
 |Cameras          | ❌    | ¹⁰    | ¹⁰     | ❌      | ✓     | ✓     | ✓     | ¹⁰    | ¹⁰    | ¹⁰    | ❌     | ❌      | ❌     |
 
@@ -65,8 +65,8 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Keyboard         | ✓    | ✓     | ✓⁹    | ✓⁹    |
 |Touchpad         | ✓    | ✓     | ✓⁹    | ✓¹²   |
 |Tablet Mode      | ✓    | ✓     | ✓     | ?     |
-|Touchscreen      | ✓¹   | ✓¹    | ✓⁶    | ✓¹⁴   |
-|Pen              | ✓¹   | ✓¹    | ❌     |  🧪¹⁵  |
+|Touchscreen      | ✓¹   | ✓¹    | ✓⁶    | ✓¹³   |
+|Pen              | ✓¹   | ✓¹    | ❌     |  🧪¹⁴  |
 |WiFi             | ✓    | ✓     | ✓     | ✓     |
 |Bluetooth        | ✓    | ✓     | ✓     | ✓     |
 |Speakers         | ✓    | ✓     | ✓     | ✓     |
@@ -114,9 +114,8 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ¹⁰ [Camera Work in Progress](https://github.com/linux-surface/linux-surface/wiki/Camera-Support)
 * ¹¹ Partially working with additional patches [#458](https://github.com/linux-surface/linux-surface/issues/458)
 * ¹² Requires quirk for libinput. See [this](https://github.com/linux-surface/linux-surface/wiki/Surface-Laptop-Studio#touchpad-quirks) wiki entry for details.
-* ¹³ [May unstable currently. See issue #639](https://github.com/linux-surface/linux-surface/issues/639)
-* ¹⁴ Requires ithc driver: https://github.com/quo/ithc-linux
-* ¹⁵ Experimental, see: https://github.com/quo/iptsd
+* ¹³ Requires ithc driver: https://github.com/quo/ithc-linux
+* ¹⁴ Experimental, see: https://github.com/quo/iptsd
 
 ## Features provided by the Surface Aggregator Module
 

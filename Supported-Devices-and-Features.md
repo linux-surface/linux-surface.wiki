@@ -78,7 +78,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Sensors          | ✓    | ✓     | ?     | ✓     |
 |Battery Status   | ✓    | ✓⁸    | ✓⁹    | ✓⁹    |
 |Performance Modes| ❌    | ✓⁸    | ✓⁹    | ✓⁹    |
-|Dedicated GPU    | ✓¹   | ✓⁹    | ✓⁹    | ?     |
+|Dedicated GPU    | ✓¹   | ✓⁹    | ✓⁹    | ✓     |
 |Cameras          | ¹⁰   | ¹⁰    | ❌     | ✓     |
 
 ### Surface Laptops

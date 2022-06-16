@@ -64,7 +64,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |:---------------:|:----:|:-----:|:-----:|:-----:|
 |Keyboard         | ✓    | ✓     | ✓⁹    | ✓⁹    |
 |Touchpad         | ✓    | ✓     | ✓⁹    | ✓¹²   |
-|Tablet Mode      | ✓    | ✓     | ✓     | ❌     |
+|Tablet Mode      | ✓    | ✓     | ✓     | 🧪¹⁵    |
 |Touchscreen      | ✓¹   | ✓¹    | ✓⁶    | ✓¹³   |
 |Pen              | ✓¹   | ✓¹    | ❌     |  🧪¹⁴  |
 |WiFi             | ✓    | ✓     | ✓     | ✓     |
@@ -116,6 +116,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ¹² Requires quirk for libinput. See [this](https://github.com/linux-surface/linux-surface/wiki/Surface-Laptop-Studio#touchpad-quirks) wiki entry for details.
 * ¹³ Requires ithc driver: https://github.com/quo/ithc-linux
 * ¹⁴ Experimental, see: https://github.com/quo/iptsd
+* ¹⁵ Experimental, via both surface-aggregator-cdev command sending and un-released committed driver file. [#851](https://github.com/linux-surface/linux-surface/issues/851)
 
 ## Features provided by the Surface Aggregator Module
 

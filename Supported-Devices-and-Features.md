@@ -22,6 +22,9 @@ Devices supported by linux-surface:
 * [Surface Pro 7+](Surface-Pro-7-plus) (SP7+)
 * [Surface Pro 8](Surface-Pro-8) (SP8)
 
+Unknown:
+* [Surface Laptop Go 2](Surface-Laptop-Go-2) (SLG2)
+
 Unsupported:
 * Surface RT 1, Surface RT 2 (See [Open Surface RT]( https://openrt.gitbook.io/open-surfacert/) instead.)
 * [Surface Pro X](Surface-Pro-X) (SPX) ([see here](https://github.com/Sonicadvance1/linux/issues/27) for ongoing work) 

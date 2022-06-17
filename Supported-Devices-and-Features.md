@@ -27,7 +27,7 @@ Unknown:
 
 Unsupported:
 * Surface RT 1, Surface RT 2 (See [Open Surface RT]( https://openrt.gitbook.io/open-surfacert/) instead.)
-* [Surface Pro X](Surface-Pro-X) (SPX) ([see here](https://github.com/Sonicadvance1/linux/issues/27) for ongoing work) 
+* [Surface Pro X](Surface-Pro-X) (SPX) (see [here](https://github.com/linux-surface/surface-pro-x) and [here](https://github.com/Sonicadvance1/linux/issues/27) for ongoing work) 
 
 ## Feature Matrix
 Not all features are supported equally on all devices. Please check the dedicated page for your device for more detailed information on the supported and not-supported features.

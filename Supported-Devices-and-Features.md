@@ -23,7 +23,7 @@ Devices supported by linux-surface:
 * [Surface Pro 8](Surface-Pro-8) (SP8)
 
 Unknown:
-* [Surface Laptop Go 2](Surface-Laptop-Go-2) (SLG2)
+* [Surface Laptop Go 2](Surface-Laptop-Go-2) (SLG2), see feature-matrix below.
 
 Unsupported:
 * Surface RT 1, Surface RT 2 (See [Open Surface RT]( https://openrt.gitbook.io/open-surfacert/) instead.)

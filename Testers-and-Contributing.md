@@ -52,6 +52,7 @@ We're currently still missing:
 - Surface Pro 2
 - Surface Pro X (SQ1)
 - Surface Studio
+- Surface Laptop Go 2
 
 
 [Open an issue](https://github.com/linux-surface/acpidumps/issues/new) with your device model and attach an `acpidump.txt` file:

@@ -18,7 +18,7 @@ You can tune those values and find more information about that at https://waylan
 Specifically, `sudo libinput measure touchpad-pressure` can be used to inspect pressure values and resulting touch/palm detection.
 
 ## Poor sound quality when playing on laptop speaker on 44.1kHz sample rate
-There is an issue that significantly dropping quality of sound playing on laptop speaker at 44.1kHz (which not appeared in Windows audio configuration).
+There is an issue that significantly dropping quality of sound playing on laptop speaker at 44.1kHz (which not appeared in Windows audio configuration). Perhaps it is caused by misconfiguration of ALSA or Intel HD Audio via Realtek codec.
 
 To fix this, you need to avoid using 44.1kHz on ALSA and PulseAudio.
 

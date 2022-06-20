@@ -18,8 +18,8 @@ You can tune those values and find more information about that at https://waylan
 Specifically, `sudo libinput measure touchpad-pressure` can be used to inspect pressure values and resulting touch/palm detection.
 
 ## Poor sound quality when playing on laptop speaker on 44.1kHz sample rate
-There is an issue that significantly dropping quality of sound playing on laptop speaker at 44.1kHz (which not appeared in Windows audio configuration). Perhaps it is caused by misconfiguration of ALSA or Intel HD Audio (Realtek codec) driver.
+There is an issue that significantly dropped quality of sound playing on laptop speaker at 44.1kHz (which not appeared in Windows audio configuration). Perhaps it is caused by either DAC/driver's poor resampling code or misconfigured ALSA/driver. (```/proc/asound/PCH/codec#0``` reports that laptop speaker supports 44.1kHz)
 
-To fix this, you need to avoid using 44.1kHz on ALSA and PulseAudio.
+To fix this, you need to avoid using 44.1kHz on ALSA hw:0,0 and also on PulseAudio.
 
 For PulseAudio, since default configuration of PulseAudio using 44.1kHz as mainly one, you have to change parameter `default-sample-rate` in PulseAudio daemon.conf to `48000`.

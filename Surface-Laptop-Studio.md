@@ -23,3 +23,5 @@ There is an issue that significantly dropped quality of sound playing on laptop 
 To fix this, you need to avoid using 44.1kHz on ALSA hw:0,0 and also on PulseAudio.
 
 For PulseAudio, since default configuration of PulseAudio using 44.1kHz as mainly one, you have to change parameter `default-sample-rate` in PulseAudio daemon.conf to `48000`.
+
+For PulseWire, it is set as 48kHz by default.

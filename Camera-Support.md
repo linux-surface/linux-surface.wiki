@@ -52,6 +52,18 @@ is required to be present at kernel boot time to support loading of the IPU3 IMG
 
 To test the cameras on the Surface devices we need [libcamera](https://libcamera.org) to provide the userspace support required to operate the cameras.
 
+### Install libcamera from repositories
+
+Some flavours of Linux have repositories containing versions of libcamera, which you can install without building libcamera from source.
+
+For example, it has been reported that, on Fedora 36, as long as you have linux-surface kernel 5.18 or newer installed, you should be able to install libcamera components via `dnf`:
+
+```
+sudo dnf install libcamera libcamera-tools libcamera-qcam libcamera-gstreamer libcamera-ipa
+```
+
+
+
 ### Build libcamera from the latest git source
 
 *On Arch Linux, you can simply install [libcamera-git](https://aur.archlinux.org/packages/libcamera-git/) from AUR instead of the following steps. See the comments for troubleshooting.*

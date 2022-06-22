@@ -1,6 +1,6 @@
 ### Firmware updates
 
-**WARNING:** If you have a Surface Go EMMC Model (model with Ram 4GB and with eMMC 64GB as internal storage) and plan on updating firmware, it's best to avoid taking the 1.0.34.0 firmware update for the UEFI. Multiple users have been affected by a bug, likely introduced in this update, that leads to a "No Bootable Device" issue.
+**WARNING:** If you have a Surface Go EMMC Model (model with Ram 4GB and with eMMC 64GB as internal storage) and plan on updating firmware, it's best to avoid taking the 1.0.34.0 firmware update for the UEFI by temporarily disable Windows Updates until Microsoft disables that problematic firmware update. Multiple users have been affected by a bug, likely introduced in this update, that leads to a "No Bootable Device" issue when try to boot from eMMC internal storage.
 
 Your millage may vary but updates can be made without the need for Windows at your risk using: https://github.com/linux-surface/surface-uefi-firmware
 

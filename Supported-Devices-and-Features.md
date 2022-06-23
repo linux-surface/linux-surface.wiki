@@ -16,7 +16,7 @@ Devices supported by linux-surface:
 * [Surface Pro 2](Surface-Pro-1) (SP2)
 * [Surface Pro 3](Surface-Pro-3) (SP3)
 * [Surface Pro 4](Surface-Pro-4) (SP4)
-* [Surface Pro 5 / 2017](Surface-Pro-5) (SP5)
+* [Surface Pro (5th Gen) / 2017](Surface-Pro-5) (SP5)
 * [Surface Pro 6](Surface-Pro-6) (SP6)
 * [Surface Pro 7](Surface-Pro-7) (SP7)
 * [Surface Pro 7+](Surface-Pro-7-plus) (SP7+)

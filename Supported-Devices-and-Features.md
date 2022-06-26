@@ -56,7 +56,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Suspend          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     |
 |Hibernate        | ✓¹   | ✓     | ?      | ❌      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ?     |
 |S0ix ³           | ✓    | ?     | ✓      | ✓      | N/A   | N/A   | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ✓     |
-|Sensors          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ❌     |
+|Sensors          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ✓¹⁶   |
 |Battery Status   | ✓⁵   | ✓     | ✓      | ✓¹,    | ✓     | ✓     | ✓     | ✓     | ✓⁸    | ✓⁸    | ✓⁹    | ✓⁹     | ✓⁹    |
 |Performance Modes| ❌    | ❌     | ❌      | ✓      | ❌     | ❌     | ❌     | ❌     | ✓⁹    | ✓⁹    | ✓⁹    | ✓⁹     | ✓⁹   |
 |Cameras          | ❌    | ¹⁰    | ¹⁰     | ❌      | ✓     | ✓     | ✓     | ¹⁰    | ¹⁰    | ¹⁰    | ❌     | ❌      | ❌     |
@@ -120,6 +120,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ¹³ Requires ithc driver: https://github.com/quo/ithc-linux
 * ¹⁴ Experimental, see: https://github.com/quo/iptsd
 * ¹⁵ Requires linux-surface kernel >=5.18.4
+* ¹⁶ Requires linux-surface kernel >=5.18.7
 
 ## Features provided by the Surface Aggregator Module
 

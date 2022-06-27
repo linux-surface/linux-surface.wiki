@@ -158,7 +158,7 @@ and running qcam should (all being well) get you a view of the video capture.
 
 ## Cheese
 
-Cheese uses Gstreamer to read from cameras, and should work as long as the gstreamer libcamerasrc plugin is correctly built and installed installed.
+Cheese uses Gstreamer to read from cameras, and should work as long as the gstreamer libcamerasrc plugin is correctly built and installed.
 
 ## GStreamer Loopback Device for other Applications
 

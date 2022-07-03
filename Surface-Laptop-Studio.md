@@ -27,17 +27,21 @@ For PulseAudio, since default configuration of PulseAudio using 44.1kHz as mainl
 For PulseWire, it is set as 48kHz by default.
 
 ## Allow touchpad/keyboard on Wayland in slate mode
-By default, libinput disable usage of touchpad/keyboard when tablet mode is triggered (by slate/tablet position, in case of SLS)
+By default, libinput disable usage of touchpad/keyboard when tablet mode is triggered (by slate/tablet position, in case of SLS).
+
+So you cannot using touchpad/keyboard on Wayland in slate-mode, like you have done on Windows. 
 
 This above only affected on Wayland not X11. And only affected on kernel version that implement Surface tablet mode for SLS
 
 To fix this, you need to add the following quirk / hwdb entry to `/etc/libinput/local-overrides.quirks` (create that file and directory if it doesn't exist):
 
 ```
+# for enabling touchpad
 [Any Touchpad]
 MatchUdevType=touchpad
 ModelTabletModeNoSuspend=1
 
+# for enabling keyboard
 [Any Keyboard]
 MatchUdevType=keyboard
 ModelTabletModeNoSuspend=1

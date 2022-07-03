@@ -49,4 +49,6 @@ ModelTabletModeNoSuspend=1
 
 To allow only specific internal touchpad/keyboard, you can using corresponding key-value of ```MatchDMIModalias``` or just both of ```MatchVendor``` and ```MatchProduct``` instead of ```MatchUdevType=```
 
+There is alternative way, by re-modprobe ```surface_aggregator_tabletsw``` with parameter of ```tablet_mode_in_slate_state=N```, note that this method also disable Linux tablet mode event from being triggered when put device in slate mode.
+
 For more information see [here](https://github.com/linux-surface/linux-surface/issues/851#issuecomment-1172952359)

@@ -89,13 +89,13 @@ Not all features are supported equally on all devices. Please check the dedicate
 |:---------------:|:----:|:-----:|:--------:|:--------:|:--------:|:--------:|:-----:|:------:|:------:|
 |Keyboard         | ✓⁹   | ✓⁹    | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹       | ✓     | ✓      | ✓      |
 |Touchpad         | ✓⁹   | ✓⁹    | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹       | ✓     | ✓      | ✓      |
-|Touchscreen      | ✓¹   | ✓¹    | ❌        | ✓⁶       | ❌        | ❌        | ✓     | ?      | N/A      |
+|Touchscreen      | ✓¹   | ✓¹    | ❌        | ✓⁶       | ❌        | ❌        | ✓     | ✓      | N/A      |
 |Pen              | ✓¹   | ✓¹    | ❌        | ❌        | ❌        | ❌        | N/A   | N/A    | N/A      |
 |WiFi             | ✓    | ✓     | ✓        | ✓        | ✓        | ✓        | ✓     | ✓      | ✓      |
 |Bluetooth        | ✓    | ✓     | ✓        | ✓        | ✓        | ✓        | ✓     | ✓      | ✓      |
 |Speakers         | ✓    | ✓     | ✓        | ✓        | ✓        | ✓        | ✓     | ✓      | ✓      |
 |Buttons          | ✓    | ✓     | ✓²       | ✓²       | ✓¹       | ✓¹       | ✓     | ✓      | ✓      |
-|Suspend          | ✓    | ✓     | ⁴        | ✓        | S0ix only | ?       | ✓     | ?      | ✓      |
+|Suspend          | ✓    | ✓     | ⁴        | ✓        | S0ix only | ?       | ✓     | ✓      | ✓      |
 |Hibernate        | ✓    | ✓     | ✓        | ✓        | ?        | ?        | ✓     | ?      | ✓      |
 |S0ix³            | ✓    | ✓     | ✓        | ✓        | ✓¹¹      | ?        | ?     | ?      | ?      |
 |Sensors          | ✓    | ✓     | ✓        | ❌        | ✓        | ?        | ✓     | ?      | ✓      |

@@ -11,6 +11,7 @@ Devices supported by linux-surface:
 * [Surface Laptop 3](Surface-Laptop-3) (SL3, SL3A = AMD, SL3I = Intel)
 * [Surface Laptop 4](Surface-Laptop-4) (SL4, SL4A = AMD, SL4I = Intel)
 * [Surface Laptop Go](Surface-Laptop-Go) (SLG)
+* [Surface Laptop Go 2](Surface-Laptop-Go-2) (SLG2)
 * [Surface Laptop Studio](Surface-Laptop-Studio) (SLS)
 * [Surface Pro 1](Surface-Pro-1) (SP1)
 * [Surface Pro 2](Surface-Pro-1) (SP2)
@@ -22,8 +23,6 @@ Devices supported by linux-surface:
 * [Surface Pro 7+](Surface-Pro-7-plus) (SP7+)
 * [Surface Pro 8](Surface-Pro-8) (SP8)
 
-Unknown:
-* [Surface Laptop Go 2](Surface-Laptop-Go-2) (SLG2), see feature-matrix below for things that might not work, feel free to ask questions.
 
 Unsupported:
 * Surface RT 1, Surface RT 2 (See [Open Surface RT]( https://openrt.gitbook.io/open-surfacert/) instead.)
@@ -96,11 +95,11 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Speakers         | ✓    | ✓     | ✓        | ✓        | ✓        | ✓        | ✓     | ✓      | ✓      |
 |Buttons          | ✓    | ✓     | ✓²       | ✓²       | ✓¹       | ✓¹       | ✓     | ✓      | ✓      |
 |Suspend          | ✓    | ✓     | ⁴        | ✓        | S0ix only | ?       | ✓     | ✓      | ✓      |
-|Hibernate        | ✓    | ✓     | ✓        | ✓        | ?        | ?        | ✓     | ?      | ✓      |
+|Hibernate        | ✓    | ✓     | ✓        | ✓        | ?        | ?        | ✓     | ✓      | ✓      |
 |S0ix³            | ✓    | ✓     | ✓        | ✓        | ✓¹¹      | ?        | ?     | ?      | ?      |
-|Sensors          | ✓    | ✓     | ✓        | ❌        | ✓        | ?        | ✓     | ?      | ✓      |
-|Battery Status   | ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹    | ?      | ✓      |
-|Performance Modes| ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹    | ?      | ?      |
+|Sensors          | ✓    | ✓     | ✓        | ❌        | ✓        | ?        | ✓     | ✓      | ✓      |
+|Battery Status   | ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹    | ✓¹⁷    | ✓      |
+|Performance Modes| ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹    | ✓¹⁷    | ?      |
 |Cameras          | ❌    | ❌     | ✓        | ✓        | ✓        | ✓        | ✓     | ✓      | ✓      |
 
 
@@ -121,6 +120,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ¹⁴ Experimental, see: https://github.com/quo/iptsd
 * ¹⁵ Requires linux-surface kernel >=5.18.4
 * ¹⁶ Requires linux-surface kernel >=5.18.7
+* ¹⁷ Requires linux-surface kernel >=5.18.10
 
 ## Features provided by the Surface Aggregator Module
 

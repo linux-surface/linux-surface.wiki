@@ -96,7 +96,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Buttons          | ✓    | ✓     | ✓²       | ✓²       | ✓¹       | ✓¹       | ✓     | ✓      | ✓      |
 |Suspend          | ✓    | ✓     | ⁴        | ✓        | S0ix only | ?       | ✓     | ✓      | ✓      |
 |Hibernate        | ✓    | ✓     | ✓        | ✓        | ?        | ?        | ✓     | ✓      | ✓      |
-|S0ix³            | ✓    | ✓     | ✓        | ✓        | ✓¹¹      | ?        | ?     | ✓      | ?      |
+|S0ix³            | ✓    | ✓     | ✓        | ✓        | ✓¹¹      | ?        | ✓     | ✓      | ?      |
 |Sensors          | ✓    | ✓     | ✓        | ❌        | ✓        | ?        | ✓     | ✓      | ✓      |
 |Battery Status   | ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹    | ✓¹⁷    | ✓      |
 |Performance Modes| ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹    | ✓¹⁷    | ?      |

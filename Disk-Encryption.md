@@ -18,7 +18,10 @@ Example for adding keyboard drivers to Fedora 35:
 - `sudo dracut --force --regenerate-all` rebuild initramfs
 
 Example for adding keyboard drivers to Debian:
-- `# echo -e "surface_hid_core\nsurface_hid\nsurface_aggregator_registry\nsurface_aggregator_hub\nsurface_ggregator" >> /etc/initramfs-tools/modules`   this will add the modules to the initramfs-configuration. sudo echo -e won't work because the process has to write into /etc
-- `# update-initramfs -u`    this rebuilds the current initramfs.
+- `# echo -e "8250_dw\nsurface_hid_core\nsurface_hid\nsurface_aggregator_registry\nsurface_aggregator_hub\nsurface_ggregator" >> /etc/initramfs-tools/modules`   
+ ### this will add the modules to the initramfs-configuration. sudo echo -e won't work because the process has to write into /etc
+- `# update-initramfs -u`  ###  this rebuilds the current initramfs.
+- make sure that you either have **pinctrl_amd**, **pinctrl_icelake** or **pinctrl_tigerlake** in the modules, depending on your CPU (SP8 has tigerlake)
+- make sure that you have **intel_lpss** and **intel_lpss_pci** activated if you have an intel CPU.
 
 It is important to remember that all manipulations to rebuild iniramfs and add surface modules are done on a system booted from the linux-surface kernel.

@@ -15,3 +15,8 @@ Section "Device"
    Option      "TearFree" "true"
 EndSection
 ```
+
+# Issues and fixes for Fedora
+If your tablet is not booting into Fedora, try disabling secure boot (despite the installation manual suggesting that this is not necessary) and try again.
+
+If you are using the detachable keyboard, and a single tap isn't working, see [here](https://help.gnome.org/users/gnome-help/stable/mouse.html.en).

@@ -109,7 +109,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ³ Also called "Modern Standby" / "Connected Standby"
 * ⁴ [Suspends, but only wakes up from external keyboard](https://github.com/archseer/arch-linux-surface/issues/4)
 * ⁵ Visit Surface 3 page for details: [Surface 3](Surface-3)
-* ⁶ Requires linux-surface kernel 5.5+ (singletouch only)
+* ⁶ Requires linux-surface kernel 5.5+ for singletouch, look at ¹⁴ for experimental multitouch support
 * ⁷ See [[this page|Surface-Go-2#enabling-the-lte-modem]] for setup information
 * ⁸ Requires linux 5.12+ or linux-surface kernel
 * ⁹ Requires linux 5.13+ or linux-surface kernel

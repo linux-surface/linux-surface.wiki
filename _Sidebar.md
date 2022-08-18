@@ -20,6 +20,7 @@
   - [[Surface Go 3|Surface-Go-3]]
   - [[Surface Pro 4|Surface-Pro-4]]
   - [[Surface Pro 7|Surface-Pro-7]]
+  - [[Surface Pro 8|Surface-Pro-8]]
   - [[Surface Dock|Surface-Dock]]
 - Device Independent Information
   - [[Camera Support|Camera-Support]]

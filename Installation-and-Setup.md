@@ -51,10 +51,10 @@ via Windows Update. It should fix various hardware-level bugs.
 4. **[Boot into UEFI to change the boot order to allow booting from USB](https://support.microsoft.com/en-us/help/4023511/surface-boot-surface-from-a-usb-device)**
 
 5. **Install your distribution via a bootable USB.**
-   - You can use the `toram` boot param on Ubuntu (or `copytoram=y` on Arch) which will copy the resouces to RAM,
+   - You can use the `toram` boot param on Ubuntu (or `copytoram=y` on Arch) which will copy the resources to RAM,
      allowing you to disconnect the USB and plug in an external keyboard.
    - Due to EFI installation bug happen on somewhere (This confirmed that the bug happens on Ubuntu, not sure if other distribution have this similar bug, see [this](https://itsfoss.com/intsall-ubuntu-on-usb/) for more information)
-     - To install on other place than local disk: if you have any ESP-flagged paritions on local disk and any connected disks, you have to disconnecting that disk (unmounting is not enough) from installer's system or the another way temporarily removing ESP-flagged. Then proceed installing. After that, restore removed-ESP-flagged if you have them removed.
+     - To install on other place than local disk: if you have any ESP-flagged partitions on local disk and any connected disks, you have to disconnecting that disk (unmounting is not enough) from installer's system or the another way temporarily removing ESP-flagged. Then proceed installing. After that, restore removed-ESP-flagged if you have them removed.
 
 ## Surface Kernel Installation
 

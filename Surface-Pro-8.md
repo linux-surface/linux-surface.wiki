@@ -4,7 +4,7 @@ Currently the upstream kernel does not support Type Cover out of the box. If you
 
 ## Enable 120Hz and Solve Screen Flickering
 
-By default, it seems that the system is detecting the wrong EDID.
+By default, it seems that the upstream kernel (which based by many Linux distribution's kernel and linux-surface kernel) have implement something that change into this behaviour. (see [#905](https://github.com/linux-surface/linux-surface/issues/905))
 
 This instruction will enable 120Hz for SP8, and at the same time solve screen flickering issue. However 60Hz will be no longer available (you'll need to undo the instruction **11.** to **13.** to use 60Hz if needed).
 

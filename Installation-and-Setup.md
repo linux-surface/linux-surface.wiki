@@ -30,10 +30,10 @@ via Windows Update. It should fix various hardware-level bugs.
 
 ## Installation
 **Warning:**
-- If you are going to using/enabling disk encryption, make sure it is loaded required module specified at [[this wiki page|Disk-Encryption]] at 
+- If you are going to using/enabling disk encryption, make sure it is loaded required module specified at [[that wiki page|Disk-Encryption]] at 
 the moment when disk encryption unlocking screen is appeared, or else you will be unable to unlock it because keyboard would not work.
   - And it is critical to proceed the below note because some devices requires some extra configuration.
-  - This wiki is designed for configuring on after-installed system, you have to adjust the instruction and do some extra tasks if you enable from installer system.
+  - The "Disk Encryption" wiki only for configuring on after-installed system, you have to adapt instructions and do some extra tasks if you enable it from the installer system.
   - If you decide to enable disk encryption later, you have to do this step if you have not.
 
 **Note:** Each device comes with its own set of quirks that need some tweaking. Visit the [[Hardware|Supported-Devices-and-Features]] page, and look at your device's wiki page to find more instructions. You may want to have a look at those before you start your installation process (and likely also afterwards).

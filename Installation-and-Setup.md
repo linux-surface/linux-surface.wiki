@@ -92,17 +92,18 @@ The recommended route uses package repositories:
 First you need to import the keys we use to sign packages.
 
 ```bash
-$ wget -qO - https://raw.githubusercontent.com/linux-surface/linux-surface/master/pkg/keys/surface.asc \
+wget -qO - https://raw.githubusercontent.com/linux-surface/linux-surface/master/pkg/keys/surface.asc \
     | gpg --dearmor | sudo dd of=/etc/apt/trusted.gpg.d/linux-surface.gpg
 ```
 
 After this you can add the repository configuration and update APT.
 
 ```bash
-$ echo "deb [arch=amd64] https://pkg.surfacelinux.com/debian release main" \
+echo "deb [arch=amd64] https://pkg.surfacelinux.com/debian release main" \
 	| sudo tee /etc/apt/sources.list.d/linux-surface.list
-
-$ sudo apt update
+```
+```bash
+sudo apt update
 ```
 
 If you encounter any issues reading "Error 401 Unauthorized" during the update or the installation below, please have a look at [this](https://github.com/linux-surface/linux-surface/wiki/Known-Issues-and-FAQ#apt-update-fails-on-ubuntudebian-based-distributions-with-error-401-unauthorized).
@@ -111,8 +112,10 @@ Now you can install the linux-surface kernel and its dependencies. You should al
 enable the iptsd service for touchscreen support.
 
 ```bash
-$ sudo apt install linux-image-surface linux-headers-surface iptsd libwacom-surface
-$ sudo systemctl enable iptsd
+sudo apt install linux-image-surface linux-headers-surface iptsd libwacom-surface
+```
+```bash
+sudo systemctl enable iptsd
 ```
 
 After that you can install our secureboot key. This will import the key that the linux-surface
@@ -121,7 +124,7 @@ secureboot. This package will print instructions to the terminal, so please inst
 own, not as part of a bigger batch of packages.
 
 ```bash
-$ sudo apt install linux-surface-secureboot-mok
+sudo apt install linux-surface-secureboot-mok
 ```
 
 If your Debian derivate does not support secure boot, please skip the last step.
@@ -132,7 +135,7 @@ The bootloader will pick up the kernel by default, but you should update its con
 to make sure it was recognized.
 
 ```bash
-$ sudo update-grub
+sudo update-grub
 ```
 
 Finally, reboot your system and you should boot into the linux-surface kernel. Please make sure
@@ -144,15 +147,17 @@ configure your bootloader.
 First you need to import the keys we use to sign packages.
 
 ```bash
-$ curl -s https://raw.githubusercontent.com/linux-surface/linux-surface/master/pkg/keys/surface.asc \
+curl -s https://raw.githubusercontent.com/linux-surface/linux-surface/master/pkg/keys/surface.asc \
     | sudo pacman-key --add -
 ```
 
 It is recommended to check and verify the fingerprint of the key and then locally sign it.
 
 ```bash
-$ sudo pacman-key --finger 56C464BAAC421453
-$ sudo pacman-key --lsign-key 56C464BAAC421453
+sudo pacman-key --finger 56C464BAAC421453
+```
+```bash
+sudo pacman-key --lsign-key 56C464BAAC421453
 ```
 
 You can now add the repository by adding the following to the end of `/etc/pacman.conf`
@@ -169,16 +174,20 @@ touchscreen support.
 **NOTE:** `libwacom-surface` is packaged through the AUR, so you need to install it from there.
 
 ```bash
-$ sudo pacman -Syu
-$ sudo pacman -S linux-surface linux-surface-headers iptsd
-$ sudo systemctl enable iptsd
+sudo pacman -Syu
+```
+```bash
+sudo pacman -S linux-surface linux-surface-headers iptsd
+```
+```bash
+sudo systemctl enable iptsd
 ```
 
 For some models (Surface Pro 4, 5, and 6, Book 1 and 2, Laptop 1 and 2) you need to install
 an additional firmware package for WiFi (if you have not done so yet) via:
 
 ```bash
-$ sudo pacman -S linux-firmware-marvell
+sudo pacman -S linux-firmware-marvell
 ``` 
 
 After that, you can install our secureboot key. This will import the key that the linux-surface
@@ -187,7 +196,7 @@ secureboot. This package will print instructions to the terminal, so please inst
 own, not as part of a bigger batch of packages.
 
 ```bash
-$ sudo pacman -S linux-surface-secureboot-mok
+sudo pacman -S linux-surface-secureboot-mok
 ```
 
 **NOTE:** Arch by default is not set up for secureboot at all! It neither includes a signed bootloader,
@@ -205,7 +214,7 @@ to make sure it was recognized. If you are not using GRUB, you might need to edi
 bootloader configuration.
 
 ```bash
-$ sudo grub-mkconfig -o /boot/grub/grub.cfg
+sudo grub-mkconfig -o /boot/grub/grub.cfg
 ```
 
 Finally, reboot your system and you should boot into the linux-surface kernel. Please make sure
@@ -217,7 +226,7 @@ configure your bootloader.
 You can add the repository through DNF.
 
 ```bash
-$ sudo dnf config-manager \
+sudo dnf config-manager \
     --add-repo=https://pkg.surfacelinux.com/fedora/linux-surface.repo
 ```
 
@@ -225,8 +234,10 @@ After doing that, you can install the linux-surface kernel and its dependencies.
 You should also enable the iptsd service for touchscreen support.
 
 ```bash
-$ sudo dnf install --allowerasing kernel-surface iptsd libwacom-surface
-$ sudo systemctl enable iptsd
+sudo dnf install --allowerasing kernel-surface iptsd libwacom-surface
+```
+```bash
+sudo systemctl enable iptsd
 ```
 
 If you plan on installing/building any kernel modules, you will also need to install the `kernel-surface-devel` package.
@@ -237,7 +248,7 @@ secureboot. This package will print instructions to the terminal, so please inst
 own, not as part of a bigger batch of packages.
 
 ```bash
-$ sudo dnf install surface-secureboot
+sudo dnf install surface-secureboot
 ```
 
 The linux-surface kernel will be installed alongside the default kernel provided by
@@ -275,13 +286,13 @@ ExecStart=/bin/sh -c "grubby --set-default /boot/vmlinuz*surface*"
 Then enable the path unit, and the surface kernel will always stay the default boot option.
 
 ```bash
-$ sudo systemctl enable default-kernel.path
+sudo systemctl enable default-kernel.path
 ```
 This will monitor /boot for any changes made by upgrades and set the default kernel for booting to the linux-surface kernel in that event. 
 To make sure the linux-surface kernel is booted the next time you reboot, run: 
 
 ```bash 
-$ sudo grubby --set-default /boot/vmlinuz*surface*
+sudo grubby --set-default /boot/vmlinuz*surface*
 ```
 
 Finally, reboot your system and you should boot into the linux-surface kernel. Please make sure
@@ -292,7 +303,7 @@ you are actually using the right kernel by checking if the output of `uname -a` 
 Since you don't have DNF in Fedora Silverblue, you need to add the repository manually.
 
 ```bash
-$ sudo wget -O /etc/yum.repos.d/linux-surface.repo \
+sudo wget -O /etc/yum.repos.d/linux-surface.repo \
     https://pkg.surfacelinux.com/fedora/linux-surface.repo
 ```
 
@@ -307,8 +318,10 @@ then pulls in the `kernel-surface` package from our Fedora package repository.
 We already prepared a dummy package for you to use.
 
 ```bash
-$ wget https://github.com/linux-surface/linux-surface/releases/download/silverblue-20201215-1/kernel-20201215-1.x86_64.rpm
-$ rpm-ostree override replace ./*.rpm \
+wget https://github.com/linux-surface/linux-surface/releases/download/silverblue-20201215-1/kernel-20201215-1.x86_64.rpm
+```
+```bash
+rpm-ostree override replace ./*.rpm \
 	--remove kernel-core \
 	--remove kernel-modules \
 	--remove kernel-modules-extra \
@@ -326,7 +339,7 @@ also fail outright. If it doesn't work, you might need to import the key manuall
 package from a normal Fedora install or live disk. The key will persist across reinstalls.
 
 ```bash
-$ rpm-ostree install surface-secureboot
+rpm-ostree install surface-secureboot
 ```
 
 Finally, reboot your system and you should boot into the linux-surface kernel. Please make sure
@@ -336,7 +349,7 @@ you are actually using the right kernel by checking if the output of `uname -a` 
 After rebooting you can also enable the iptsd service for touchscreen support.
 
 ```bash
-$ sudo systemctl enable --now iptsd
+sudo systemctl enable --now iptsd
 ```
 
 ## Post-Installation
@@ -369,8 +382,10 @@ Windows stores the hardware clock as localtime, whereas Linux and other OS-es ty
 cause the time to skew. The easiest way to fix this is by configuring Linux to use localtime:
 
 ```bash
-$ sudo timedatectl set-local-rtc 1
-$ sudo hwclock --systohc --localtime
+sudo timedatectl set-local-rtc 1
+```
+```bash
+sudo hwclock --systohc --localtime
 ```
 
 ### Touch controls

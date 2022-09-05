@@ -117,7 +117,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ¹¹ Partially working with additional patches [#458](https://github.com/linux-surface/linux-surface/issues/458)
 * ¹² Requires quirk for libinput. See [this](https://github.com/linux-surface/linux-surface/wiki/Surface-Laptop-Studio#touchpad-quirks) wiki entry for details.
 * ¹³ Requires ithc driver: https://github.com/quo/ithc-linux
-* ¹⁴ Experimental , Required linux-surface/iptsd (the official package manager repository of linux-surface does not contains the change yet, so you have to compile or get the file from GitHub Action)
+* ¹⁴ Experimental , at this moment required compiled daemon from linux-surface/iptsd GitHub (the official package manager repository of linux-surface does not contains the change yet, so you have to compile or get the file from GitHub Action), the the related driver "itps" have to recompile from the repo linux-surface/intel-precise-touch at this moment.
 * ¹⁵ Requires linux-surface kernel >=5.18.4
 * ¹⁶ Requires linux-surface kernel >=5.18.7
 * ¹⁷ Requires linux-surface kernel >=5.18.10

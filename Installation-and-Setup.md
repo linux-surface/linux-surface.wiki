@@ -5,8 +5,8 @@ then addressing device-specific quirks and issues.
 Some distribution-specific instructions also exist. You may want to look at one
 of the following repositories:
 - Gentoo
-  - [Full Install Guide](https://parinz.github.io/linux-surface-overlay/docs/intro/)
-  - [Gentoo Overlay](https://github.com/Parinz/linux-surface-overlay)
+  - [Full Install Guide](https://parinzee.github.io/linux-surface-overlay/docs/intro/)
+  - [Gentoo Overlay](https://github.com/parinzee/linux-surface-overlay)
 
 - NixOS
   - https://github.com/NixOS/nixos-hardware for general instructions and [nixos-hardware/microsoft/surface](https://github.com/NixOS/nixos-hardware/blob/master/microsoft/surface/README.md) for the surface patches

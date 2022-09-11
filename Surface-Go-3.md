@@ -20,3 +20,6 @@ EndSection
 If your tablet is not booting into Fedora, try disabling secure boot (despite the installation manual suggesting that this is not necessary) and try again.
 
 If you are using the detachable keyboard, and a single tap isn't working, see [here](https://help.gnome.org/users/gnome-help/stable/mouse.html.en).
+
+# LTE
+To enable the LTE modem, follow the instructions from the Go 2 WIKI entry. For bidirectional SMS-capability, depending on your Distro and use-case, you might want to install ModemManager GUI (tested on Fedora 36, i3 8gb) (mmcli btw. worked only for receiving).

@@ -30,7 +30,7 @@ Example for adding keyboard drivers to Debian (run as root):
 ```
 # this will add required modules to initramfs-tools module list
 # from this below, replace list of your modules inside below double-quoted text, and using `\n` for separate each modules
-echo -e "8250_dw\nsurface_hid_core\nsurface_hid\nsurface_aggregator_registry\nsurface_aggregator_hub\nsurface_ggregator" >> /etc/initramfs-tools/modules
+echo -e "8250_dw\nsurface_hid_core\nsurface_hid\nsurface_aggregator_registry\nsurface_aggregator_hub\nsurface_aggregator" >> /etc/initramfs-tools/modules
 # this rebuilds the initramfs for all kernel version
 update-initramfs -u -k all
 ```

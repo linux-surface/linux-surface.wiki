@@ -75,3 +75,8 @@ Example kernel configurations for Debian and Arch Linux can be found at https://
 
 [Have a look at the PKGBUILDs we use for building the binary package releases.](https://github.com/linux-surface/linux-surface/tree/master/pkg/arch)
 
+
+
+
+### For Systems running Void-Linux
+[Reference this repository to get an idea of where to start](https://github.com/mournfully/void-linux-for-microsoft-surface)

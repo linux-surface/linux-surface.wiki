@@ -42,6 +42,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [NP-chaonay](https://github.com/NP-chaonay) | Surface Laptop Studio (i5/SSD512GB/RAM16GB/NoDGPU) | Ubuntu 22.04 LTS | Ubuntu GNOME session on both Wayland and X11 |
 | [nickdepinet](https://github.com/nickdepinet) | Surface Laptop Go (8gb/128) | LMDE5 | Cinnamon |
 | [nickdepinet](https://github.com/nickdepinet) | Surface Laptop Go 2 (8gb/256) | Ubuntu 22.04 | Gnome |
+| [rlad78](https://github.com/rlad78) | Surface Laptop Go (8gb/128) | openSUSE Tumbleweed | Gnome |
 
 ### Contributing acpidumps
 

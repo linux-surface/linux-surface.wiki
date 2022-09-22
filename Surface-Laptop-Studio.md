@@ -8,7 +8,9 @@ To fix this, you need to add the following quirk / hwdb entry to `/etc/libinput/
 
 ```
 [Microsoft Surface Laptop Studio Touchpad]
-MatchName=*Microsoft Surface 045E:09AF Touchpad*
+MatchVendor=0x045E
+MatchProduct=0x09AF
+MatchUdevType=touchpad
 AttrPressureRange=25:10
 AttrPalmPressureThreshold=500
 ```

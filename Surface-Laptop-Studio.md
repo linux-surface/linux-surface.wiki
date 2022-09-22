@@ -1,5 +1,7 @@
 ## Touchpad Quirks
 
+_Note: This is only required on older libinput versions. You can use `libinput quirks list <touchpad-device>` to check whether the quirks/settings below have already been applied._
+
 Currently, the touchpad of the Surface Laptop Studio requires a quirk to work properly.
 
 By default, libinput detects all touches as palms due the default pressure thresholds for palm detection being off.
@@ -29,6 +31,9 @@ For PulseAudio, since default configuration of PulseAudio using 44.1kHz as mainl
 For PulseWire, it is set as 48kHz by default.
 
 ## Allow touchpad/keyboard on Wayland in slate mode
+
+_Note: This is only required on older libinput versions. You can use `libinput quirks list <touchpad-device>` to check whether the quirks/settings below have already been applied._
+
 By default, libinput disable usage of touchpad/keyboard when tablet mode is triggered (by slate/tablet position, in case of SLS).
 
 So you cannot using touchpad/keyboard on Wayland in slate-mode, like you have done on Windows. 

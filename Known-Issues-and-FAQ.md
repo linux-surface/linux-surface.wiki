@@ -184,8 +184,7 @@ esac
 
 ## No right-click in Gnome with Type Cover
 
-Please install [Gnome Tweaks](https://wiki.gnome.org/Apps/Tweaks) via your distributions package manager.
-Start Tweaks and select _Keyboard & Mouse_ in the side panel. Scroll down to _Mouse Click Emulation_ and select _Area_.
+By default, using 2 fingers will trigger right-click and 3 middle-click. For a traditional right-click experience, run `gsettings set org.gnome.desktop.peripherals.touchpad click-method "areas"`. This can also be set from [GNOME Tweaks](https://wiki.gnome.org/Apps/Tweaks) (install via your distribution's package manager): under the _Keyboard & Mouse_ section, change _Mouse Click Emulation_ to _Area_.
 
 ## General info about S0ix
 

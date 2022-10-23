@@ -1,32 +1,40 @@
 Devices supported by linux-surface:
-* [Surface Book](Surface-Book) (SB)
-* [Surface Book 2](Surface-Book-2) (SB2)
-* [Surface Book 3](Surface-Book-3) (SB3)
-* [Surface 3](Surface-3) (S3)
-* [Surface Go](Surface-Go) (SGO)
-* [Surface Go 2](Surface-Go-2) (SGO2)
-* [Surface Go 3](Surface-Go-3) (SGO3)
-* [Surface Laptop](Surface-Laptop) (SL)
-* [Surface Laptop 2](Surface-Laptop-2) (SL2)
-* [Surface Laptop 3](Surface-Laptop-3) (SL3, SL3A = AMD, SL3I = Intel)
-* [Surface Laptop 4](Surface-Laptop-4) (SL4, SL4A = AMD, SL4I = Intel)
-* [Surface Laptop Go](Surface-Laptop-Go) (SLG)
-* [Surface Laptop Go 2](Surface-Laptop-Go-2) (SLG2)
-* [Surface Laptop Studio](Surface-Laptop-Studio) (SLS)
-* [Surface Pro 1](Surface-Pro-1) (SP1)
-* [Surface Pro 2](Surface-Pro-1) (SP2)
-* [Surface Pro 3](Surface-Pro-3) (SP3)
-* [Surface Pro 4](Surface-Pro-4) (SP4)
-* [Surface Pro (5th Gen) / 2017](Surface-Pro-5) (SP5)
-* [Surface Pro 6](Surface-Pro-6) (SP6)
-* [Surface Pro 7](Surface-Pro-7) (SP7)
-* [Surface Pro 7+](Surface-Pro-7-plus) (SP7+)
-* [Surface Pro 8](Surface-Pro-8) (SP8)
+- [[Surface Book 1|Surface-Book]] (SB1)
+- [[Surface Book 2|Surface-Book-2]] (SB2)
+- [[Surface Book 3|Surface-Book-3]] (SB3)
+- [[Surface Laptop Studio|Surface-Laptop-Studio]] (SLS)
+- [[Surface Laptop 1|Surface-Laptop]] (SL1)
+- [[Surface Laptop 2|Surface-Laptop-2]] (SL2)
+- [[Surface Laptop 3|Surface-Laptop-3]] (SL3, SL3A = AMD, SL3I = Intel)
+- [[Surface Laptop 4|Surface-Laptop-4]] (SL4, SL4A = AMD, SL4I = Intel)
+- [[Surface Laptop 5|Surface-Laptop-5]] (SL5)
+- [[Surface Laptop Go 1|Surface-Laptop-Go]] (SLG1)
+- [[Surface Laptop Go 2|Surface-Laptop-Go-2]] (SLG2)
+- [[Surface Laptop SE|Surface-Laptop-SE]] (SLSE)
+- [[Surface Go 1|Surface-Go]] (SGO1)
+- [[Surface Go 2|Surface-Go-2]] (SGO2)
+- [[Surface Go 3|Surface-Go-3]] (SGO3)
+- [[Surface 3|Surface-3]] (S3)
+- [[Surface Pro 1|Surface-Pro-1]] (SP1)
+- [[Surface Pro 2|Surface-Pro-2]] (SP2)
+- [[Surface Pro 3|Surface-Pro-3]] (SP3)
+- [[Surface Pro 4|Surface-Pro-4]] (SP4)
+- [[Surface Pro (5th Gen / 2017)|Surface-Pro-5]] (SP5)
+- [[Surface Pro 6|Surface-Pro-6]] (SP6)
+- [[Surface Pro 7|Surface-Pro-7]] (SP7)
+- [[Surface Pro 7+|Surface-Pro-7-plus]] (SP7+)
+- [[Surface Pro 8|Surface-Pro-8]] (SP8)
+- [[Surface Pro 9 (Intel)|Surface-Pro-9]] (SP9)
+- [[Surface Studio 1|Surface-Studio]]
+- [[Surface Studio 2|Surface-Studio-2]]
+- [[Surface Studio 2+|Surface-Studio-2p]]
+- [[Surface Dock|Surface-Dock]]
 
 
 Unsupported:
-* Surface RT 1, Surface RT 2 (See [Open Surface RT]( https://openrt.gitbook.io/open-surfacert/) instead.)
-* [Surface Pro X](Surface-Pro-X) (SPX) (see [here](https://github.com/linux-surface/surface-pro-x) and [here](https://github.com/Sonicadvance1/linux/issues/27) for ongoing work) 
+- Surface RT 1, Surface RT 2 (See [Open Surface RT]( https://openrt.gitbook.io/open-surfacert/) instead.)
+- [[Surface Pro X|Surface-Pro-X]] (SPX) (see [here](https://github.com/linux-surface/surface-pro-x) and [here](https://github.com/Sonicadvance1/linux/issues/27) for ongoing work)
+- [[Surface Pro 9 (ARM/SQ3)|Surface-Pro-9-SQ3]]
 
 ## Feature Matrix
 Not all features are supported equally on all devices. Please check the dedicated page for your device for more detailed information on the supported and not-supported features.

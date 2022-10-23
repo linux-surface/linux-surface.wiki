@@ -38,6 +38,7 @@ Unsupported:
 - [[Surface Pro 9 (ARM/SQ3)|Surface-Pro-9-SQ3]]
 
 ## Feature Matrix
+
 Not all features are supported equally on all devices. Please check the dedicated page for your device for more detailed information on the supported and not-supported features.
 
 * `✓` - The feature is supported
@@ -45,6 +46,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 * `❌` - The feature is not supported and won't work
 * `N/A` - The feature is not applicable to the device because it lacks the hardware for it.
 * `🧪` - Experimental. The feature is supported by some experimental code.
+
 
 ### Surface Tablets
 
@@ -93,27 +95,26 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Dedicated GPU    | ✓¹   | ✓⁹    | ✓⁹    | ✓     |
 |Cameras          | ¹⁰   | ¹⁰    | ❌     | ✓     |
 
+
 ### Surface Laptops
 
-|**Hardware**     |**SL**|**SL2**|**SL3(A)**|**SL3(I)**|**SL4(A)**|**SL4(I)**|**SLG**|**SLG2**|**SLSE**|
-|:---------------:|:----:|:-----:|:--------:|:--------:|:--------:|:--------:|:-----:|:------:|:------:|
-|Keyboard         | ✓⁹   | ✓⁹    | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹       | ✓     | ✓      | ✓      |
-|Touchpad         | ✓⁹   | ✓⁹    | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹       | ✓     | ✓      | ✓      |
-|Touchscreen      | ✓¹   | ✓¹    | ❌        | ✓⁶       | ❌        | ❌        | ✓     | ✓      | N/A      |
-|Pen              | ✓¹   | ✓¹    | ❌        | ❌        | ❌        | ❌        | N/A   | N/A    | N/A      |
-|WiFi             | ✓    | ✓     | ✓        | ✓        | ✓        | ✓        | ✓     | ✓      | ✓      |
-|Bluetooth        | ✓    | ✓     | ✓        | ✓        | ✓        | ✓        | ✓     | ✓      | ✓      |
-|Speakers         | ✓    | ✓     | ✓        | ✓        | ✓        | ✓        | ✓     | ✓      | ✓      |
-|Buttons          | ✓    | ✓     | ✓²       | ✓²       | ✓¹       | ✓¹       | ✓     | ✓      | ✓      |
-|Suspend          | ✓    | ✓     | ⁴        | ✓        | S0ix only | ?       | ✓     | ✓      | ✓      |
-|Hibernate        | ✓    | ✓     | ✓        | ✓        | ?        | ?        | ✓     | ✓      | ✓      |
-|S0ix³            | ✓    | ✓     | ✓        | ✓        | ✓¹¹      | ?        | ✓     | ✓      | ?      |
-|Sensors          | ✓    | ✓     | ✓        | ❌        | ✓        | ?        | ✓     | ✓      | ✓      |
-|Battery Status   | ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹    | ✓¹⁷    | ✓      |
-|Performance Modes| ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹       | ✓⁹    | ✓¹⁷    | ?      |
-|Cameras          | ❌    | ❌     | ✓        | ✓        | ✓        | ✓        | ✓     | ✓      | ✓      |
-
-
+|**Hardware**     |**SL**|**SL2**|**SL3(A)**|**SL3(I)**|**SL4(A)** |**SL4(I)**|**SL5**|**SLG**|**SLG2**|**SLSE**|
+|:---------------:|:----:|:-----:|:--------:|:--------:|:---------:|:--------:|:-----:|:-----:|:------:|:------:|
+|Keyboard         | ✓⁹   | ✓⁹    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ?     | ✓     | ✓      | ✓      |
+|Touchpad         | ✓⁹   | ✓⁹    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ?     | ✓     | ✓      | ✓      |
+|Touchscreen      | ✓¹   | ✓¹    | ❌        | ✓⁶       | ❌         | ❌        | ?     | ✓     | ✓      | N/A    |
+|Pen              | ✓¹   | ✓¹    | ❌        | ❌        | ❌         | ❌        | ?     | N/A   | N/A    | N/A    |
+|WiFi             | ✓    | ✓     | ✓        | ✓        | ✓         | ✓        | ?     | ✓     | ✓      | ✓      |
+|Bluetooth        | ✓    | ✓     | ✓        | ✓        | ✓         | ✓        | ?     | ✓     | ✓      | ✓      |
+|Speakers         | ✓    | ✓     | ✓        | ✓        | ✓         | ✓        | ?     | ✓     | ✓      | ✓      |
+|Buttons          | ✓    | ✓     | ✓²       | ✓²       | ✓¹        | ✓¹       | ?     | ✓     | ✓      | ✓      |
+|Suspend          | ✓    | ✓     | ⁴        | ✓        | S0ix only | ?        | ?     | ✓     | ✓      | ✓      |
+|Hibernate        | ✓    | ✓     | ✓        | ✓        | ?         | ?        | ?     | ✓     | ✓      | ✓      |
+|S0ix³            | ✓    | ✓     | ✓        | ✓        | ✓¹¹       | ?        | ?     | ✓     | ✓      | ?      |
+|Sensors          | ✓    | ✓     | ✓        | ❌        | ✓         | ?        | ?     | ✓     | ✓      | ✓      |
+|Battery Status   | ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ?     | ✓⁹    | ✓¹⁷    | ✓      |
+|Performance Modes| ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ?     | ✓⁹    | ✓¹⁷    | ?      |
+|Cameras          | ❌    | ❌     | ✓        | ✓        | ✓         | ✓        | ?     | ✓     | ✓      | ✓      |
 
 * ¹ Requires linux-surface kernel
 * ² Requires linux 5.4+ (including ubuntu 20.04+ (Not sure what Linux version earlier versions of Ubuntu use))

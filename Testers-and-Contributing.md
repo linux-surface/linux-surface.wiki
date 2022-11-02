@@ -48,7 +48,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 ### Support for new Devices
 
 Feel free to add missing fields in the [[Feature Matrix|Supported-Devices-and-Features]] or let us know about any problems by opening a new issue.
-For new devices, it is also helpful if you post an ACPI dump (see below) or run the [`diagnostics.sh`](https://github.com/linux-surface/linux-surface/blob/master/scripts/diagnostics.sh) script ([download here](https://raw.githubusercontent.com/linux-surface/linux-surface/master/scripts/diagnostics.sh)) and submit the archive it creates in a new issue.
+For new devices, it is also helpful if you post an ACPI dump (see below) or run the [`diagnostics.sh`](https://github.com/linux-surface/linux-surface/blob/master/scripts/diagnostics.sh) script ([download here](https://raw.githubusercontent.com/linux-surface/linux-surface/master/scripts/diagnostics.sh), then run `./diagnostics.sh full`) and submit the archive it creates in a new issue.
 
 #### Contributing acpidumps
 

@@ -44,18 +44,16 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [nickdepinet](https://github.com/nickdepinet) | Surface Laptop Go 2 (8gb/256) | Ubuntu 22.04 | Gnome |
 | [rlad78](https://github.com/rlad78) | Surface Laptop Go (8gb/128) | Fedora | Gnome |
 
-### Contributing acpidumps
+
+### Support for new Devices
+
+Feel free to add missing fields in the [[Feature Matrix|Supported-Devices-and-Features]] or let us know about any problems by opening a new issue.
+For new devices, it is also helpful if you post an ACPI dump (see below) or run the [`diagnostics.sh`](https://github.com/linux-surface/linux-surface/blob/master/scripts/diagnostics.sh) script ([download here](https://raw.githubusercontent.com/linux-surface/linux-surface/master/scripts/diagnostics.sh)) and submit the archive it creates in a new issue.
+
+#### Contributing acpidumps
 
 You can also help out by submitting an acpidump [for devices we're still missing here](https://github.com/linux-surface/acpidumps).
-
-We're currently still missing:
-
-- Surface 1
-- Surface 2
-- Surface Pro 2
-- Surface Pro X (SQ1)
-- Surface Studio
-
+Have a look at this link to see if info about your device is still required.
 
 [Open an issue](https://github.com/linux-surface/acpidumps/issues/new) with your device model and attach an `acpidump.txt` file:
 

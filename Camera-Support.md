@@ -56,17 +56,22 @@ To test the cameras on the Surface devices we need [libcamera](https://libcamera
 
 Some flavours of Linux have repositories containing versions of libcamera, which you can install without building libcamera from source.
 
-For example, it has been reported that, on Fedora 36, as long as you have linux-surface kernel 5.18 or newer installed, you should be able to install libcamera components via `dnf`:
+#### Fedora
+
+It has been reported that, on Fedora 36, as long as you have linux-surface kernel 5.18 or newer installed, you should be able to install libcamera components via `dnf`:
 
 ```
 sudo dnf install libcamera libcamera-tools libcamera-qcam libcamera-gstreamer libcamera-ipa
 ```
 
+#### Arch Linux
+
+Arch now ships a stable `libcamera` package (`pacman -S libcamera`). You may also want to install the following packages:
+- `libcamera-tools` for `cam` and `qcam`
+- `gst-plugin-libcamera` for the gstreamer libcamera plugin (required to use applications that don't directly support libcamera)
 
 
 ### Build libcamera from the latest git source
-
-*On Arch Linux, you can simply install [libcamera-git](https://aur.archlinux.org/packages/libcamera-git/) from AUR instead of the following steps. See the comments for troubleshooting.*
 
 Both clang and gcc are supported compilers.
 

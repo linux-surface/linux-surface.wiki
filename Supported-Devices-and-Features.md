@@ -37,6 +37,10 @@ Unsupported:
 - [[Surface Pro X|Surface-Pro-X]] (SPX) (see [here](https://github.com/linux-surface/surface-pro-x) and [here](https://github.com/Sonicadvance1/linux/issues/27) for ongoing work)
 - [[Surface Pro 9 (ARM/SQ3)|Surface-Pro-9-SQ3]]
 
+
+If your device is listed under "Unknown/Data needed" or not listed at all, feel free to help us out and have a look at providing us with some [diagnostic data](https://github.com/linux-surface/linux-surface/wiki/Testers-and-Contributing#support-for-new-devices).
+
+
 ## Feature Matrix
 
 Not all features are supported equally on all devices. Please check the dedicated page for your device for more detailed information on the supported and not-supported features.

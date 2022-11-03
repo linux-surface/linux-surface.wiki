@@ -63,14 +63,14 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Pen              | ✓⁵   | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | 🧪¹⁴   | 🧪¹⁴    | 🧪¹⁴   | ?        |
 |WiFi             | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ?        |
 |LTE              | ?⁵   | ✓⁷    | ✓⁷     | ✓⁷     | N/A   | N/A   | N/A   | N/A   | ✓⁷    | N/A   | N/A   | ✓      | ✓     | ?        |
-|Bluetooth        | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ?        |
+|Bluetooth        | ✓¹⁵  | ✓     | ✓      | ✓      | ✓     | ✓     | ✓¹⁵   | ✓¹⁵   | ✓¹⁵   | ✓¹⁵   | ✓     | ✓      | ✓     | ?        |
 |Speakers         | ✓⁵   | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ?        |
 |Buttons          | ✓    | ✓     | ✓      | ✓¹     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓²    | ✓²     | ✓     | ?        |
 |SD Card Reader   | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | N/A   | N/A      |
 |Suspend          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ?        |
 |Hibernate        | ✓¹   | ✓     | ?      | ❌      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ?     | ?        |
 |S0ix³            | ✓    | ?     | ✓      | ✓      | N/A   | N/A   | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ✓     | ?        |
-|Sensors          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ✓¹⁶   | ?        |
+|Sensors          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ✓¹⁷   | ?        |
 |Battery Status   | ✓⁵   | ✓     | ✓      | ✓¹     | ✓     | ✓     | ✓     | ✓     | ✓⁸    | ✓⁸    | ✓⁹    | ✓⁹     | ✓⁹    | ?        |
 |Performance Modes| ❌    | ❌     | ❌      | ✓      | ❌     | ❌     | ❌     | ❌     | ✓⁹    | ✓⁹    | ✓⁹    | ✓⁹     | ✓⁹    | ?        |
 |Cameras          | ❌    | ¹⁰    | ¹⁰     | ❌      | ✓     | ✓     | ✓     | ¹⁰    | ¹⁰    | ¹⁰    | ❌     | ❌      | ❌     | ?        |
@@ -82,11 +82,11 @@ Not all features are supported equally on all devices. Please check the dedicate
 |:---------------:|:----:|:-----:|:-----:|:-----:|
 |Keyboard         | ✓    | ✓     | ✓⁹    | ✓⁹    |
 |Touchpad         | ✓    | ✓     | ✓⁹    | ✓¹²   |
-|Tablet Mode      | ✓    | ✓     | ✓     | ✓¹⁵    |
+|Tablet Mode      | ✓    | ✓     | ✓     | ✓¹⁶    |
 |Touchscreen      | ✓¹   | ✓¹    | ✓⁶    | ✓¹³   |
 |Pen              | ✓¹   | ✓¹    | ❌     |  🧪¹⁴  |
 |WiFi             | ✓    | ✓     | ✓     | ✓     |
-|Bluetooth        | ✓    | ✓     | ✓     | ✓     |
+|Bluetooth        | ✓¹⁵  | ✓¹⁵   | ✓     | ✓     |
 |Speakers         | ✓    | ✓     | ✓     | ✓     |
 |Buttons          | ✓    | ✓     | ✓     | ✓     |
 |SD Card Reader   | ✓    | ✓     | ✓     | N/A   |
@@ -109,15 +109,15 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Touchscreen      | ✓¹   | ✓¹    | ❌        | ✓⁶       | ❌         | ❌        | ?     | ✓     | ✓      | N/A    |
 |Pen              | ✓¹   | ✓¹    | ❌        | ❌        | ❌         | ❌        | ?     | N/A   | N/A    | N/A    |
 |WiFi             | ✓    | ✓     | ✓        | ✓        | ✓         | ✓        | ?     | ✓     | ✓      | ✓      |
-|Bluetooth        | ✓    | ✓     | ✓        | ✓        | ✓         | ✓        | ?     | ✓     | ✓      | ✓      |
+|Bluetooth        | ✓¹⁵  | ✓¹⁵   | ✓        | ✓        | ✓         | ✓        | ?     | ✓     | ✓      | ✓      |
 |Speakers         | ✓    | ✓     | ✓        | ✓        | ✓         | ✓        | ?     | ✓     | ✓      | ✓      |
 |Buttons          | ✓    | ✓     | ✓²       | ✓²       | ✓¹        | ✓¹       | ?     | ✓     | ✓      | ✓      |
 |Suspend          | ✓    | ✓     | ⁴        | ✓        | S0ix only | ?        | ?     | ✓     | ✓      | ✓      |
 |Hibernate        | ✓    | ✓     | ✓        | ✓        | ?         | ?        | ?     | ✓     | ✓      | ✓      |
 |S0ix³            | ✓    | ✓     | ✓        | ✓        | ✓¹¹       | ?        | ?     | ✓     | ✓      | ?      |
 |Sensors          | ✓    | ✓     | ✓        | ❌        | ✓         | ?        | ?     | ✓     | ✓      | ✓      |
-|Battery Status   | ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ?     | ✓⁹    | ✓¹⁷    | ✓      |
-|Performance Modes| ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ?     | ✓⁹    | ✓¹⁷    | ?      |
+|Battery Status   | ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ?     | ✓⁹    | ✓¹⁸    | ✓      |
+|Performance Modes| ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ?     | ✓⁹    | ✓¹⁸    | ?      |
 |Cameras          | ❌    | ❌     | ✓        | ✓        | ✓         | ✓        | ?     | ✓     | ✓      | ✓      |
 
 * ¹ Requires linux-surface kernel
@@ -134,9 +134,10 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ¹² Requires quirk for libinput. See [this](https://github.com/linux-surface/linux-surface/wiki/Surface-Laptop-Studio#touchpad-quirks) wiki entry for details.
 * ¹³ Requires ithc driver: https://github.com/quo/ithc-linux
 * ¹⁴ Experimental , at this moment required compiled daemon from linux-surface/iptsd GitHub (the official package manager repository of linux-surface does not contains the change yet, so you have to compile or get the file from GitHub Action), the the related driver "itps" have to recompile from the repo linux-surface/intel-precise-touch at this moment.
-* ¹⁵ Requires linux-surface kernel >=5.18.4
-* ¹⁶ Requires linux-surface kernel >=5.18.7
-* ¹⁷ Requires linux-surface kernel >=5.18.10
+* ¹⁵ Marvell Wi-Fi/Bluetooth chip has a firmware bug where system powersaving is prohibited if any Bluetooth Low Energy devices are paired (yes: paired, not connected). For best battery life, make sure not to pair any BT LE devices (that includes the Surface Pen).
+* ¹⁶ Requires linux-surface kernel >=5.18.4
+* ¹⁷ Requires linux-surface kernel >=5.18.7
+* ¹⁸ Requires linux-surface kernel >=5.18.10
 
 ## Features provided by the Surface Aggregator Module
 

@@ -1,6 +1,6 @@
-## Touchpad Quirks
+## Touchpad Cursor does not move 
 
-_Note: This is only required on older libinput versions. You can use `libinput quirks list <touchpad-device>` to check whether the quirks/settings below have already been applied._
+_Note: You don't have to do this, if the problem is not occured (perhaps you're using newer version of libinput)_
 
 Currently, the touchpad of the Surface Laptop Studio requires a quirk to work properly.
 
@@ -32,7 +32,7 @@ For PulseWire, it is set as 48kHz by default.
 
 ## Allow touchpad/keyboard on Wayland in slate mode
 
-_Note: This is only required on older libinput versions. You can use `libinput quirks list <touchpad-device>` to check whether the quirks/settings below have already been applied._
+_Note: You don't have to do this, if you can using touchpad/keyboard on Wayland in slate mode (perhaps you're using newer version of libinput)_
 
 By default, libinput disable usage of touchpad/keyboard when tablet mode is triggered (by slate/tablet position, in case of SLS).
 

@@ -54,7 +54,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 
 ### Surface Tablets
 
-|**Hardware**     |**S3**|**SGO**|**SGO2**|**SGO3**|**SP1**|**SP2**|**SP3**|**SP4**|**SP5**|**SP6**|**SP7**|**SP7+**|**SP8**|**SP9(I)**|
+|**Hardware**     |**S3**|**SGO**|**SGO2**|**SGO3**|**SP1**|**SP2**|**SP3**|**SP4**|**SP5**|**SP6**|**SP7**|**SP7+**|**SP8**|**SP9(I)¹⁹**|
 |:---------------:|:----:|:-----:|:------:|:------:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:------:|:-----:|:--------:|
 |Keyboard         | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓¹    | ?        |
 |Touchpad         | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓¹    | ?        |
@@ -138,6 +138,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ¹⁶ Requires linux-surface kernel >=5.18.4
 * ¹⁷ Requires linux-surface kernel >=5.18.7
 * ¹⁸ Requires linux-surface kernel >=5.18.10
+* ¹⁹ Reported that ACPI Shutdown does not work, it just shutdown and turn screen off, but system is in operation
 
 ## Features provided by the Surface Aggregator Module
 

@@ -43,13 +43,6 @@ This above only affected on Wayland not X11. And only affected on kernel version
 To fix this, you need to add the following quirk / hwdb entry to `/etc/libinput/local-overrides.quirks` (create that file and directory if it doesn't exist):
 
 ```
-[Microsoft Surface Laptop Studio Touchpad]
-MatchVendor=0x045E
-MatchProduct=0x09AF
-MatchUdevType=touchpad
-AttrPressureRange=25:10
-AttrPalmPressureThreshold=500
-
 [Microsoft Surface Laptop Studio Built-In Peripherals]
 MatchName=*Microsoft Surface*
 MatchDMIModalias=dmi:*svnMicrosoftCorporation:*pnSurfaceLaptopStudio:*

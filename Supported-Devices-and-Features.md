@@ -138,7 +138,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ¹⁶ Requires linux-surface kernel >=5.18.4
 * ¹⁷ Requires linux-surface kernel >=5.18.7
 * ¹⁸ Requires linux-surface kernel >=5.18.10
-* ¹⁹ Reported that ACPI Shutdown does not work, it just shutdown and turn screen off, but system is in operation
+* ¹⁹ Reported in community Matrix that ACPI Shutdown does not work, it just shutdown normally but hardware is still powered on (screen is turned off).
 
 ## Features provided by the Surface Aggregator Module
 

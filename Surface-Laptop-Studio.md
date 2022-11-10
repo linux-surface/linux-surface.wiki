@@ -30,6 +30,8 @@ For PulseAudio, since default configuration of PulseAudio using 44.1kHz as mainl
 
 For PulseWire, it is set as 48kHz by default.
 
+Noted that the same configuration that cause low quality playing on laptop speaker, does not happen on headphone (which support 44.1kHz on Windows configuration) 
+
 ## Allow touchpad/keyboard on Wayland in slate mode
 
 _Note: You don't have to do this, if you can using touchpad/keyboard on Wayland in slate mode (perhaps you're using newer version of libinput)_

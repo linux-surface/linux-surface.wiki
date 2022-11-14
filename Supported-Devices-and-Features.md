@@ -104,8 +104,8 @@ Not all features are supported equally on all devices. Please check the dedicate
 
 |**Hardware**     |**SL**|**SL2**|**SL3(A)**|**SL3(I)**|**SL4(A)** |**SL4(I)**|**SL5**|**SLG**|**SLG2**|**SLSE**|
 |:---------------:|:----:|:-----:|:--------:|:--------:|:---------:|:--------:|:-----:|:-----:|:------:|:------:|
-|Keyboard         | ✓⁹   | ✓⁹    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ?     | ✓     | ✓      | ✓      |
-|Touchpad         | ✓⁹   | ✓⁹    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ?     | ✓     | ✓      | ✓      |
+|Keyboard         | ✓⁹   | ✓⁹    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓²⁰     | ✓     | ✓      | ✓      |
+|Touchpad         | ✓⁹   | ✓⁹    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓²⁰     | ✓     | ✓      | ✓      |
 |Touchscreen      | ✓¹   | ✓¹    | ❌        | ✓⁶       | ❌         | ❌        | ?     | ✓     | ✓      | N/A    |
 |Pen              | ✓¹   | ✓¹    | ❌        | ❌        | ❌         | ❌        | ?     | N/A   | N/A    | N/A    |
 |WiFi             | ✓    | ✓     | ✓        | ✓        | ✓         | ✓        | ?     | ✓     | ✓      | ✓      |
@@ -117,8 +117,8 @@ Not all features are supported equally on all devices. Please check the dedicate
 |S0ix³            | ✓    | ✓     | ✓        | ✓        | ✓¹¹       | ?        | ?     | ✓     | ✓      | ?      |
 |Sensors          | ✓    | ✓     | ✓        | ❌        | ✓         | ?        | ?     | ✓     | ✓      | ✓      |
 |Battery Status   | ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓     | ✓⁹    | ✓¹⁸    | ✓      |
-|Performance Modes| ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ?     | ✓⁹    | ✓¹⁸    | ?      |
-|Cameras          | ❌    | ❌     | ✓        | ✓        | ✓         | ✓        | ?     | ✓     | ✓      | ✓      |
+|Performance Modes| ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓²⁰     | ✓⁹    | ✓¹⁸    | ?      |
+|Cameras          | ❌    | ❌     | ✓        | ✓        | ✓         | ✓        | ✓     | ✓     | ✓      | ✓      |
 
 * ¹ Requires linux-surface kernel
 * ² Requires linux 5.4+ (including ubuntu 20.04+ (Not sure what Linux version earlier versions of Ubuntu use))
@@ -139,6 +139,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ¹⁷ Requires linux-surface kernel >=5.18.7
 * ¹⁸ Requires linux-surface kernel >=5.18.10
 * ¹⁹ Reported in community Matrix that ACPI Shutdown/Hibernation does not work, it just shutdown normally but hardware is still powered on (screen is turned off). The ACPI Reboot is working
+* ²⁰ Requires linux-surface kernel >=6.0.8-3
 
 ## Features provided by the Surface Aggregator Module
 

@@ -58,7 +58,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |:---------------:|:----:|:-----:|:------:|:------:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:------:|:-----:|:--------:|
 |Keyboard         | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓¹    | ?        |
 |Touchpad         | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓¹    | ?        |
-|Tablet Mode      | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓        |
+|Tablet Mode      | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ?        |
 |Touchscreen      | ✓⁵   | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ✓⁶    | ✓¹³    | ✓¹³   | ?        |
 |Pen              | ✓⁵   | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | 🧪¹⁴   | 🧪¹⁴    | 🧪¹⁴   | ?        |
 |WiFi             | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ?        |
@@ -71,7 +71,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Hibernate        | ✓¹   | ✓     | ?      | ❌      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ?     | ❌        |
 |S0ix³            | ✓    | ?     | ✓      | ✓      | N/A   | N/A   | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ✓     | ?        |
 |Sensors          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ✓¹⁷   | ?        |
-|Battery Status   | ✓⁵   | ✓     | ✓      | ✓¹     | ✓     | ✓     | ✓     | ✓     | ✓⁸    | ✓⁸    | ✓⁹    | ✓⁹     | ✓⁹    | ?        |
+|Battery Status   | ✓⁵   | ✓     | ✓      | ✓¹     | ✓     | ✓     | ✓     | ✓     | ✓⁸    | ✓⁸    | ✓⁹    | ✓⁹     | ✓⁹    | ✓        |
 |Performance Modes| ❌    | ❌     | ❌      | ✓      | ❌     | ❌     | ❌     | ❌     | ✓⁹    | ✓⁹    | ✓⁹    | ✓⁹     | ✓⁹    | ?        |
 |Cameras          | ❌    | ¹⁰    | ¹⁰     | ❌      | ✓     | ✓     | ✓     | ¹⁰    | ¹⁰    | ¹⁰    | ❌     | ❌      | ❌     | ?        |
 
@@ -116,7 +116,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Hibernate        | ✓    | ✓     | ✓        | ✓        | ?         | ?        | ?     | ✓     | ✓      | ✓      |
 |S0ix³            | ✓    | ✓     | ✓        | ✓        | ✓¹¹       | ?        | ?     | ✓     | ✓      | ?      |
 |Sensors          | ✓    | ✓     | ✓        | ❌        | ✓         | ?        | ?     | ✓     | ✓      | ✓      |
-|Battery Status   | ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ?     | ✓⁹    | ✓¹⁸    | ✓      |
+|Battery Status   | ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓     | ✓⁹    | ✓¹⁸    | ✓      |
 |Performance Modes| ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ?     | ✓⁹    | ✓¹⁸    | ?      |
 |Cameras          | ❌    | ❌     | ✓        | ✓        | ✓         | ✓        | ?     | ✓     | ✓      | ✓      |
 

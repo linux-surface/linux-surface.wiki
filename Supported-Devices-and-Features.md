@@ -71,9 +71,9 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Hibernate        | ✓¹   | ✓     | ?      | ❌     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ?     | ❌         |
 |S0ix³            | ✓    | ?     | ✓      | ✓      | N/A   | N/A   | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ✓     | ?          |
 |Sensors          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ✓¹⁷   | ?          |
-|Battery Status   | ✓⁵   | ✓     | ✓      | ✓¹     | ✓     | ✓     | ✓     | ✓     | ✓⁸    | ✓⁸    | ✓⁹    | ✓⁹     | ✓⁹    | ✓          |
-|Performance Modes| ❌   | ❌    | ❌     | ✓      | ❌    | ❌    | ❌    | ❌    | ✓⁹    | ✓⁹    | ✓⁹    | ✓⁹     | ✓⁹    | ?         |
-|Cameras          | ❌   | ¹⁰    | ¹⁰     | ❌     | ✓     | ✓     | ✓     | ¹⁰    | ¹⁰    | ¹⁰    | ❌    | ❌     | ❌    | ❌        |
+|Battery Status   | ✓⁵   | ✓     | ✓      | ✓¹     | ✓     | ✓     | ✓     | ✓     | ✓⁸    | ✓⁸    | ✓⁹    | ✓⁹     | ✓⁹    | ✓⁹         |
+|Performance Modes| ❌   | ❌    | ❌     | ✓      | ❌    | ❌    | ❌    | ❌    | ✓⁹    | ✓⁹    | ✓⁹    | ✓⁹     | ✓⁹    | ✓⁹         |
+|Cameras          | ❌   | ¹⁰    | ¹⁰     | ❌     | ✓     | ✓     | ✓     | ¹⁰    | ¹⁰    | ¹⁰    | ❌    | ❌     | ❌    | ❌         |
 
 
 ### Surface Books and Surface Laptop Studio

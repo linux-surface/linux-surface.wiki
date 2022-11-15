@@ -8,23 +8,24 @@
 
 
 ### Shutdown / Hibernate / suspend / reboot
-  1. shutdown / hibernate: it sticks, the screen becomes totally black, but the light on usb device is still on, it doesn't respond to any keyboard input. In this case, hold the power button to force a shutdown. 
-  2. suspend: not work, it causes random behavior(sticks like screen off but still powered on, auto resume, totally powered off) 
-  3. reboot: works fine
+  - shutdown / hibernate: it sticks, the screen becomes totally black, but the light on usb device is still on, it doesn't respond to any keyboard input. In this case, hold the power button to force a shutdown. 
+  - suspend: not work, it causes random behavior:
+
+    - stuck at screen off, but it's still powered on, same behavior as the above "shutdown/hibernate"
+    - auto resume, and then, there will always be a **ticking noise pulse**, that happens every second near the charging port, if listen closely you can hear some white noise. Don't know if it does damage to the hardware, a reboot fixes this.
+    - totally powered off
+  - reboot: works fine
 
 As a workaround, reboot to Windows and shutdown from it.
 
 ### S0ix
-  `./s0ix-selftest-tool.sh -s` shows:
-  > Congratulations! Your system achieved the deepest S0ix substate!
-
-  `./s0ix-selftest-tool.sh -r on` shows:
-  > Your system did not achieve the runtime PC10 during screen ON, 
-  > but the runtime PC8 residency is available:71.13%
+  the full log [s0ix.log](https://github.com/linux-surface/linux-surface/files/10014240/s0ix.log)
 
   `./s0ix-selftest-tool.sh -r off` shows:
   > Your system achieved the runtime PC10 state during Screen OFF,     
   > but the residency is too low and need to do the further debugging:   0.01%
 
-  the full log [s0ix.log](https://github.com/linux-surface/linux-surface/files/10014240/s0ix.log)
+  It passes the runtime-screen-off check but has a very low score. And after executing the script, there is always the **ticking noise pulse**, which is the same noise described in the 'suspend' section.
+
+
 

@@ -26,8 +26,6 @@ Devices supported by linux-surface:
 - [[Surface Dock|Surface-Dock]]
 
 Unknown/Data needed:
-- [[Surface Laptop 5|Surface-Laptop-5]] (SL5)
-- [[Surface Pro 9 (Intel)|Surface-Pro-9]] (SP9)
 - [[Surface Studio 1|Surface-Studio]]
 - [[Surface Studio 2|Surface-Studio-2]]
 - [[Surface Studio 2+|Surface-Studio-2p]]

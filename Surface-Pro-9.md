@@ -8,7 +8,7 @@
 
 
 ### Shutdown / Hibernate / suspend / reboot
-  - shutdown / hibernate: it sticks, the screen becomes totally black, but the light on usb device is still on, it doesn't respond to any keyboard input. In this case, hold the power button to force a shutdown. 
+  - shutdown / hibernate: it sticks, the screen becomes totally black, but the light on usb device is still on, it doesn't respond to any keyboard input. If you left it like that, the next morning you'll find it pretty warm, like 50+ degrees. In this case, just hold the power button to force a power off. 
   - suspend: not work, it causes random behavior:
 
     - stuck at screen off, but it's still powered on, same behavior as the above "shutdown/hibernate"

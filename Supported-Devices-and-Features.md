@@ -140,7 +140,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ¹⁸ Requires linux-surface kernel >=5.18.10
 * ¹⁹ Reported in community Matrix that ACPI Shutdown/Hibernation does not work, it just shutdown normally but hardware is still powered on (screen is turned off). The ACPI Reboot is working
 * ²⁰ Requires linux-surface kernel >=6.0.8-3
-* ²¹ Buggy, sometimes it makes auto-resume/stuck/shutdown (according to device-specified wiki page)
+* ²¹ Buggy, sometimes it auto-resume/stuck in powered on state/computer suddenly powered off
 
 ## Features provided by the Surface Aggregator Module
 

@@ -59,7 +59,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Keyboard         | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓¹    | ✓¹         |
 |Touchpad         | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓¹    | ✓¹         |
 |Tablet Mode      | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓¹         |
-|Touchscreen      | ✓⁵   | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ✓⁶    | ✓¹³    | ✓¹³   | ✓¹⁴        |
+|Touchscreen      | ✓⁵   | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ✓⁶    | ✓¹³    | ✓¹³   | ✓¹³🧪¹⁴    |
 |Pen              | ✓⁵   | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | 🧪¹⁴  | 🧪¹⁴   | 🧪¹⁴  | ?          |
 |WiFi             | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓          |
 |LTE              | ?⁵   | ✓⁷    | ✓⁷     | ✓⁷     | N/A   | N/A   | N/A   | N/A   | ✓⁷    | N/A   | N/A   | ✓      | ✓     | N/A        |

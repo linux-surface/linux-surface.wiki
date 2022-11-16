@@ -12,7 +12,7 @@ Overall: ACPI S4 (platform ACPI hibernation or regular hibernation) / S5 (ACPI s
   - Symptoms: it sticks, the screen becomes totally black, but the light on usb device is still on, it doesn't respond to any keyboard input. If you left it like that, the next morning you'll find it pretty warm, like 50+ degrees. In this case, just hold the power button to force a power off. 
   - Workarounds:
     - Boot to Windows and do shutdown
-    - Boot to EFI shell and do `reset -s`, this can be done via scripting
+    - Boot to EFI shell and do `reset -s`, this can be done via scripting, (see section "Setting up power state/operation workaround via EFI Shell" for more information)
 ### Shutdown/Hibernation
   - Symptoms: not work, it causes random behavior:
     - stuck at screen off, but it's still powered on, same behavior as the above "shutdown/hibernate"
@@ -21,7 +21,7 @@ Overall: ACPI S4 (platform ACPI hibernation or regular hibernation) / S5 (ACPI s
   - Workarounds:
     - Hibernate-to-reboot with shutdown workaround applied, for example:
       - Hibernate-to-reboot and reboot to Windows and shutdown manually
-      - Hibernate-to-reboot and reboot to EFI shell and then perform shutdown command (automatically/manually), you can set EFI bootnext to boot to EFI shell automatically when system is rebooted.
+      - Hibernate-to-reboot and reboot to EFI shell and then perform shutdown command (automatically/manually), you can set EFI bootnext to boot to EFI shell automatically when system is rebooted. (see section "Setting up power state/operation workaround via EFI Shell" for more information)
 
 ### S0ix
   the full log [s0ix.log](https://github.com/linux-surface/linux-surface/files/10014240/s0ix.log)
@@ -31,5 +31,9 @@ Overall: ACPI S4 (platform ACPI hibernation or regular hibernation) / S5 (ACPI s
 
   It passes the runtime-screen-off check but has a very low score. And after executing the command, there is always the **ticking noise pulse**, which is the same noise described in the 'suspend' section.
 
-
-
+## Miscellaneous
+### Setting up power state/operation workaround via EFI Shell
+1. Getting compiled EFI shell source or prebuilt one. The x86_64 version is required. (Sample prebuilt: https://github.com/pbatard/UEFI-Shell ; you can grab prebuilt from non-DEBUG iso file located in latest release, the x86_64 EFI executable file of EFI Shell application is located inside `<iso file>/efi/boot/bootx64.efi`)
+2. Copy x86_64 EFI executable file of EFI Shell application to `<EFI partition>/EFI/Boot` (case insensitive) that do you want (recommended, local disk, in case using Linux from external disk)
+3. For setting-up EFI Shell entry and automated scripting, see below.
+  - <in drafting>

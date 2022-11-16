@@ -26,7 +26,7 @@
 ### Hibernate
   - Symptoms: same as shutdown
   - Workarounds:
-    - Setting hibernate mechanism in PM/init system to hibernate-then-reboot. (For systemd, you have to set `HibernateMode=reboot` in /etc/systemd/logind.conf)
+    - Setting hibernate mechanism in PM/init system to hibernate-then-reboot. (For systemd, you have to set `HibernateMode=reboot` in /etc/systemd/logind.conf and then reboot)
     - Applied with shutdown workaround above, when system reboots after hibernate.
 
 ### S0ix

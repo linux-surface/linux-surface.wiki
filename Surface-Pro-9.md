@@ -9,14 +9,15 @@
 ## Machine Power State/Operation
 ### Overall
 - ACPI S4 (platform ACPI hibernation or regular hibernation) / S5 (ACPI shutdown or regular shutdown) don't work, ACPI rebooting and regular rebooting is normal.
-- S0ix operates normally except full suspending and poor-power-saving on S0ix runtime screen-off.
+- Full suspending don't work. S0ix operates normally except full suspending and poor-power-saving on S0ix runtime screen-off.
 ### Shutdown
   - Symptoms: it sticks, the screen becomes totally black, but the light on usb device is still on, it doesn't respond to any keyboard input. If you left it like that, the next morning you'll find it pretty warm, like 50+ degrees. In this case, just hold the power button to force a power off. 
   - Workarounds:
     - Reboot the system and then do the one of followings:
       - Boot to Windows and do shutdown
-      - Boot to EFI shell and do `reset -s`, this can be done via EFI shell scripting (see section "Power state/operation workaround via EFI Shell" for more information)
+      - Boot to EFI shell and do `reset -s`, this can also done via EFI shell scripting.
     - for automate booting to specified EFI entry, can be done by setting EFI boot next.
+    - see section "Power state/operation workaround via EFI Shell" for information about EFI boot next, EFI scripting, and workaround automation.
 ### Suspend
   - Symptoms: not work, it causes random behavior:
     - stuck at screen off, but it's still powered on, same behavior as the above "shutdown/hibernate"
@@ -25,9 +26,8 @@
 ### Hibernate
   - Symptoms: same as shutdown
   - Workarounds:
-    - Setting hibernate mechanism in PM/init system to hibenrate-then-reboot, also applied with shutdown workaround above, for example:
-      - Hibernate-to-reboot and reboot to Windows and shutdown manually
-      - Hibernate-to-reboot and reboot to EFI shell and then perform shutdown command (see section "Power state/operation workaround via EFI Shell" for more information)
+    - Setting hibernate mechanism in PM/init system to hibernate-then-reboot.
+    - Applied with shutdown workaround above, when system reboots after hibernate.
 
 ### S0ix
   the full log [s0ix.log](https://github.com/linux-surface/linux-surface/files/10014240/s0ix.log)

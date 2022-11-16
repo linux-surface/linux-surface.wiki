@@ -136,7 +136,10 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ¹⁶ Requires linux-surface kernel >=5.18.4
 * ¹⁷ Requires linux-surface kernel >=5.18.7
 * ¹⁸ Requires linux-surface kernel >=5.18.10
-* ¹⁹ Reported in community Matrix that ACPI Shutdown/Hibernation does not work, it just shutdown normally but hardware is still powered on (screen is turned off). The ACPI Reboot is working.
+* ¹⁹ (For SP9; see device specified wiki page for more information):
+  * ACPI Shutdown/Hibernation does not work.
+  * For hibernation, you can using reboot as hibernation mode (`/sys/power/disk` OR `HibernateMode` in systemd-sleep.conf), and then perform shutdown in automatically/manually approch.
+  * For shutdown, you have to using another supported OS/system (ex. EDK Shell / Windows) to perform shutdown instead, you can using this approch in either automatically/manually way.
 * ²⁰ Requires linux-surface kernel >=6.0.8-3
 * ²¹ s0ix performance is poor on Runtime Screen Off (tested by [S0ixSelftestTool](https://github.com/intel/S0ixSelftestTool))
 

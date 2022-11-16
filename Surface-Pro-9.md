@@ -34,6 +34,6 @@ Overall: ACPI S4 (platform ACPI hibernation or regular hibernation) / S5 (ACPI s
 ## Miscellaneous
 ### Setting up power state/operation workaround via EFI Shell
 1. Getting compiled EFI shell source or prebuilt one. The x86_64 version is required. (Sample prebuilt: https://github.com/pbatard/UEFI-Shell ; you can grab prebuilt from non-DEBUG iso file located in latest release, the x86_64 EFI executable file of EFI Shell application is located inside `<iso file>/efi/boot/bootx64.efi`)
-2. Copy x86_64 EFI executable file of EFI Shell application to `<EFI partition>/EFI/Boot` (case insensitive) that do you want (recommended, local disk, in case using Linux from external disk)
+2. Copy x86_64 EFI executable file of EFI Shell application to your desired directory path in `<EFI partition>` (ex. `/EFI/EFI_Shell/Shell.efi`) (recommended in EFI partition of local disk, in case using Linux from external disk)
 3. For setting-up EFI Shell entry and automated scripting, see below.
   - <in drafting>

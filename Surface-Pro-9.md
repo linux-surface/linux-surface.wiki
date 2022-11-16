@@ -33,10 +33,17 @@ Overall: ACPI S4 (platform ACPI hibernation or regular hibernation) / S5 (ACPI s
 
 ## Miscellaneous
 ### Setting up power state/operation workaround via EFI Shell
-1. Getting compiled EFI shell source or prebuilt one. The x86_64 version is required. (Sample prebuilt: https://github.com/pbatard/UEFI-Shell ; you can grab prebuilt from non-DEBUG iso file located in latest release, the x86_64 EFI executable file of EFI Shell application is located inside `<iso file>/efi/boot/bootx64.efi`)
+1. Getting compiled EFI shell source or prebuilt one. The x86_64 version is required. The EDK2 EFI shell is tested for this workaround. (Sample prebuilt: https://github.com/pbatard/UEFI-Shell ; you can grab prebuilt from non-DEBUG iso file located in latest release, the x86_64 EFI executable file of EFI Shell application is located inside `<iso file>/efi/boot/bootx64.efi`)
 2. Copy x86_64 EFI executable file of EFI Shell application to your desired directory path in `<EFI partition>` (ex. `/EFI/EFI_Shell/Shell.efi`) (recommended in EFI partition of local disk, in case using Linux from external disk)
-3. For setting-up EFI Shell auto-shutdown scripting, see step 4-5, or else skip:
+3. For setting-up EFI Shell auto-shutdown scripting, see step 4-5, or else skip these steps
 4. Create file in desired directory (ex. /EFI/EFI_Shell/Scripts/shutdown.nsh)
 5. Put this line in the file `@reset -s`
-6. For setting-up EFI entry for EFI Shell, see following: 
-<in draft> 
+6. (draft) Set all the variable and execute the command
+```
+# see https://uefi.org/sites/default/files/resources/UEFI_Shell_2_2.pdf for information
+RELATIVEPATH_FROM_EFISHELLESP_TO_SHUTDOWNSCRIPT="\EFI\EFI_Shell\Scripts\shutdown.nsh"
+cd `mktmp -d`
+echo -n "-nostartup -noconsoleout -noconsolein -nointerrupt -nomap -noversion $RELATIVEPATH_FROM_EFISHELLESP_TO_SHUTDOWNSCRIPT" > ./cmdline.text
+iconv -f ascii -t ucs-2 ./cmdline.text > ./cmdline.bin
+efibootmgr -v -b 0006 -c -d /dev/nvme0n1 -l '\EFI\EDK2_Shell\Shell_EA4BB293-2D7F-4456-A681-1F22F42CD0BC.efi' -p 1 -L "Default (Auto Shutdown)" -u -@ ./cmdline.bin
+```

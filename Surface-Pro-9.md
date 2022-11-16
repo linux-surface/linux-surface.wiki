@@ -57,7 +57,7 @@ EFIFILE='\EFI\EFI_Shell\Shell.efi'
 SHUTDOWNSCRIPT='\EFI\EFI_Shell\Scripts\shutdown.nsh'
 # Name of EFI entry
 ENTRYNAME="Auto Shutdown workaround for Surface+Linux"
-cd `mktmp -d`
+cd `mktemp -d`
 echo -n "-nostartup -noconsoleout -noconsolein -nointerrupt -nomap -noversion $SHUTDOWNSCRIPT" > ./cmdline.text
 iconv -f ascii -t ucs-2 ./cmdline.text > ./cmdline.bin
 efibootmgr -v -b $ENTRYNUM -c -d $DISKFILE -l "$EFIFILE" -p $PARTNUM -L "$ENTRYNAME" -u -@ ./cmdline.bin

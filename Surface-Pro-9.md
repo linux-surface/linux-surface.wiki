@@ -61,5 +61,7 @@ cd `mktmp -d`
 echo -n "-nostartup -noconsoleout -noconsolein -nointerrupt -nomap -noversion $SHUTDOWNSCRIPT" > ./cmdline.text
 iconv -f ascii -t ucs-2 ./cmdline.text > ./cmdline.bin
 efibootmgr -v -b $ENTRYNUM -c -d $DISKFILE -l "$EFIFILE" -p $PARTNUM -L "$ENTRYNAME" -u -@ ./cmdline.bin
+# for disabling the entry so we dont have to worry about entry sorting
+efibootmgr -b $ENTRYNUM -A
 ```
 7. After that you can boot to new EFI entry to perform shutdown, you could also use efibootmgr -n <Entry Number> to temporarily boot to selected entry after reboot.

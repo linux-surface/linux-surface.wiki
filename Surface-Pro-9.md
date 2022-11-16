@@ -7,21 +7,27 @@
   ref: https://github.com/linux-surface/linux-surface/issues/862#issuecomment-1234634343
 
 ## Machine Power State/Operation
-Overall: ACPI S4 (platform ACPI hibernation or regular hibernation) / S5 (ACPI shutdown or regular shutdown) don't work, ACPI rebooting and regular rebooting is normal. S0ix operates normally except full suspending and poor-power-saving on S0ix runtime screen-off.
-### Shutdown/Hibernation
+### Overall
+- ACPI S4 (platform ACPI hibernation or regular hibernation) / S5 (ACPI shutdown or regular shutdown) don't work, ACPI rebooting and regular rebooting is normal.
+- S0ix operates normally except full suspending and poor-power-saving on S0ix runtime screen-off.
+### Shutdown
   - Symptoms: it sticks, the screen becomes totally black, but the light on usb device is still on, it doesn't respond to any keyboard input. If you left it like that, the next morning you'll find it pretty warm, like 50+ degrees. In this case, just hold the power button to force a power off. 
   - Workarounds:
-    - Boot to Windows and do shutdown
-    - Boot to EFI shell and do `reset -s`, this can be done via scripting, (see section "Setting up power state/operation workaround via EFI Shell" for more information)
-### Shutdown/Hibernation
+    - Reboot the system and then do the one of followings:
+      - Boot to Windows and do shutdown
+      - Boot to EFI shell and do `reset -s`, this can be done via EFI shell scripting (see section "Power state/operation workaround via EFI Shell" for more information)
+    - for automate booting to specified EFI entry, can be done by setting EFI boot next.
+### Suspend
   - Symptoms: not work, it causes random behavior:
     - stuck at screen off, but it's still powered on, same behavior as the above "shutdown/hibernate"
     - auto resume, and then, there will always be a **ticking noise pulse**, that happens every second near the charging port, if listen closely you can hear some white noise. Don't know if it does damage to the hardware, a reboot fixes this.
     - totally powered off
+### Hibernate
+  - Symptoms: same as shutdown
   - Workarounds:
-    - Hibernate-to-reboot with shutdown workaround applied, for example:
+    - Setting hibernate mechanism in PM/init system to hibenrate-then-reboot, also applied with shutdown workaround above, for example:
       - Hibernate-to-reboot and reboot to Windows and shutdown manually
-      - Hibernate-to-reboot and reboot to EFI shell and then perform shutdown command (automatically/manually), you can set EFI bootnext to boot to EFI shell automatically when system is rebooted. (see section "Setting up power state/operation workaround via EFI Shell" for more information)
+      - Hibernate-to-reboot and reboot to EFI shell and then perform shutdown command (see section "Power state/operation workaround via EFI Shell" for more information)
 
 ### S0ix
   the full log [s0ix.log](https://github.com/linux-surface/linux-surface/files/10014240/s0ix.log)
@@ -32,7 +38,8 @@ Overall: ACPI S4 (platform ACPI hibernation or regular hibernation) / S5 (ACPI s
   It passes the runtime-screen-off check but has a very low score. And after executing the command, there is always the **ticking noise pulse**, which is the same noise described in the 'suspend' section.
 
 ## Miscellaneous
-### Setting up power state/operation workaround via EFI Shell
+### Power state/operation workaround via EFI Shell
+You are required to setup the workaround by this below:
 1. Getting compiled EFI shell source or prebuilt one. The x86_64 version is required. The EDK2 EFI shell is tested for this workaround. (Sample prebuilt: https://github.com/pbatard/UEFI-Shell ; you can grab prebuilt from non-DEBUG iso file located in latest release, the x86_64 EFI executable file of EFI Shell application is located inside `<iso file>/efi/boot/bootx64.efi`)
 2. Copy x86_64 EFI executable file of EFI Shell application to your desired directory path in `<EFI partition>` (ex. `/EFI/EFI_Shell/Shell.efi`) (recommended in EFI partition of local disk, in case using Linux from external disk)
 3. For setting-up EFI Shell auto-shutdown scripting, see step 4-5, or else skip these steps
@@ -64,4 +71,4 @@ efibootmgr -v -b $ENTRYNUM -c -d $DISKFILE -l "$EFIFILE" -p $PARTNUM -L "$ENTRYN
 # for disabling the entry so we dont have to worry about entry sorting
 efibootmgr -b $ENTRYNUM -A
 ```
-7. After that you can boot to new EFI entry to perform shutdown, you could also use efibootmgr -n <Entry Number> to temporarily boot to selected entry after reboot.
+After that you can boot to new EFI entry to perform shutdown. By using `efibootmgr -n <Entry Number>`, you can temporarily boot to selected entry after reboot. And you can apply this in init/PM scripts for automation too.

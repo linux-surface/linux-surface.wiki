@@ -38,12 +38,27 @@ Overall: ACPI S4 (platform ACPI hibernation or regular hibernation) / S5 (ACPI s
 3. For setting-up EFI Shell auto-shutdown scripting, see step 4-5, or else skip these steps
 4. Create file in desired directory (ex. /EFI/EFI_Shell/Scripts/shutdown.nsh)
 5. Put this line in the file `@reset -s`
-6. (draft) Set all the variable and execute the command
+6. Read comment and set all the variable and execute the command to create new EFI entry
 ```
-# see https://uefi.org/sites/default/files/resources/UEFI_Shell_2_2.pdf for information
-RELATIVEPATH_FROM_EFISHELLESP_TO_SHUTDOWNSCRIPT="\EFI\EFI_Shell\Scripts\shutdown.nsh"
+# Remark1: see https://uefi.org/sites/default/files/resources/UEFI_Shell_2_2.pdf for information
+# Remark2: for manual shutdown or using EFI shell
+#  - SHUTDOWNSCRIPT is not required
+#  - remove "-u -@ ./cmdline.bin"
+#  - the command from "cd ..." to "iconv ..." is not required
+# Path to device file to disk contains selected EFI partition
+DISKFILE=/dev/nvme0n1
+# selected EFI partition, index start at 1
+PARTNUM=1
+# entry number do you want to create entry, recommened to be the equals to highest entry number visibled in the command `efibootmgr` added 1.
+ENTRYNUM=0006
+# Path to EFI Shell executable file relative to selected EFI partition, using backslash
+EFIFILE='\EFI\EFI_Shell\Shell.efi'
+# Path to auto-shutdown script relative to selected EFI partition, using backslash
+SHUTDOWNSCRIPT='\EFI\EFI_Shell\Scripts\shutdown.nsh'
+# Name of EFI entry
+ENTRYNAME="Auto Shutdown workaround for Surface+Linux"
 cd `mktmp -d`
-echo -n "-nostartup -noconsoleout -noconsolein -nointerrupt -nomap -noversion $RELATIVEPATH_FROM_EFISHELLESP_TO_SHUTDOWNSCRIPT" > ./cmdline.text
+echo -n "-nostartup -noconsoleout -noconsolein -nointerrupt -nomap -noversion $SHUTDOWNSCRIPT" > ./cmdline.text
 iconv -f ascii -t ucs-2 ./cmdline.text > ./cmdline.bin
-efibootmgr -v -b 0006 -c -d /dev/nvme0n1 -l '\EFI\EDK2_Shell\Shell_EA4BB293-2D7F-4456-A681-1F22F42CD0BC.efi' -p 1 -L "Default (Auto Shutdown)" -u -@ ./cmdline.bin
+efibootmgr -v -b $ENTRYNUM -c -d $DISKFILE -l "$EFIFILE" -p $PARTNUM -L "$ENTRYNAME" -u -@ ./cmdline.bin
 ```

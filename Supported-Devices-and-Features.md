@@ -66,7 +66,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Buttons          | ✓    | ✓     | ✓      | ✓¹     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓²    | ✓²     | ✓     | ✓¹         |
 |SD Card Reader   | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | N/A   | N/A        |
 |Suspend          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ❌          |
-|Hibernate        | ✓¹   | ✓     | ?      | ❌     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ?     | ?         |
+|Hibernate        | ✓¹   | ✓     | ?      | ❌     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ?     | ?¹⁹       |
 |S0ix³            | ✓    | ?     | ✓      | ✓      | N/A   | N/A   | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ✓     | ✓²¹        |
 |Sensors          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ✓¹⁷   | ?          |
 |Battery Status   | ✓⁵   | ✓     | ✓      | ✓¹     | ✓     | ✓     | ✓     | ✓     | ✓⁸    | ✓⁸    | ✓⁹    | ✓⁹     | ✓⁹    | ✓⁹         |
@@ -136,7 +136,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ¹⁶ Requires linux-surface kernel >=5.18.4
 * ¹⁷ Requires linux-surface kernel >=5.18.7
 * ¹⁸ Requires linux-surface kernel >=5.18.10
-* ¹⁹ Reported in community Matrix that ACPI Shutdown/Hibernation does not work, it just shutdown normally but hardware is still powered on (screen is turned off). The ACPI Reboot is working
+* ¹⁹ Reported in community Matrix that ACPI Shutdown/Hibernation does not work, it just shutdown normally but hardware is still powered on (screen is turned off). The ACPI Reboot is working.
 * ²⁰ Requires linux-surface kernel >=6.0.8-3
 * ²¹ s0ix performance is poor on Runtime Screen Off (tested by [S0ixSelftestTool](https://github.com/intel/S0ixSelftestTool))
 

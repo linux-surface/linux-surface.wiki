@@ -23,6 +23,12 @@
     - stuck at screen off, but it's still powered on, same behavior as the above "shutdown/hibernate"
     - auto resume, and then, there will always be a **ticking noise pulse**, that happens every second near the charging port, if listen closely you can hear some white noise. Don't know if it does damage to the hardware, a reboot fixes this.
     - totally powered off
+  - To prevent system from automatically going to suspend, set this in /etc/systemd/sleep.conf and reboot (in case non-systemd distro, do this similar to your init/PM system):
+    ```
+    AllowSuspend=no
+    AllowSuspendThenHibernate=no
+    AllowHybridSleep=no
+    ```
 ### Hibernate
   - Symptoms: same as shutdown
   - Workarounds:

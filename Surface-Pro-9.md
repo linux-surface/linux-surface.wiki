@@ -62,3 +62,4 @@ echo -n "-nostartup -noconsoleout -noconsolein -nointerrupt -nomap -noversion $S
 iconv -f ascii -t ucs-2 ./cmdline.text > ./cmdline.bin
 efibootmgr -v -b $ENTRYNUM -c -d $DISKFILE -l "$EFIFILE" -p $PARTNUM -L "$ENTRYNAME" -u -@ ./cmdline.bin
 ```
+7. After that you can boot to new EFI entry to perform shutdown, you could also use efibootmgr -n <Entry Number> to temporarily boot to selected entry after reboot.

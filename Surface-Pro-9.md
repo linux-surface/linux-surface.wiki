@@ -26,7 +26,7 @@
 ### Hibernate
   - Symptoms: same as shutdown
   - Workarounds:
-    - Setting hibernate mechanism in PM/init system to hibernate-then-reboot.
+    - Setting hibernate mechanism in PM/init system to hibernate-then-reboot. (For systemd, you have to set `HibernateMode=reboot` in /etc/systemd/logind.conf)
     - Applied with shutdown workaround above, when system reboots after hibernate.
 
 ### S0ix
@@ -71,4 +71,4 @@ efibootmgr -v -b $ENTRYNUM -c -d $DISKFILE -l "$EFIFILE" -p $PARTNUM -L "$ENTRYN
 # for disabling the entry so we dont have to worry about entry sorting
 efibootmgr -b $ENTRYNUM -A
 ```
-After that you can boot to new EFI entry to perform shutdown. By using `efibootmgr -n <Entry Number>`, you can temporarily boot to selected entry after reboot. And you can apply this in init/PM scripts for automation too.
+After that you can boot to new EFI entry to perform shutdown. By using `efibootmgr -n <Entry Number>`, you can temporarily boot to selected entry after reboot. And you can apply this in init/PM scripts for automation too (For systemd, see [here](https://github.com/linux-surface/linux-surface/wiki/Systemd#sleep-scripting).

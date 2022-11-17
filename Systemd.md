@@ -59,4 +59,6 @@ esac
 
 Save your script in /usr/lib/systemd/system-sleep/, and make it executable by root.
 
-FYI: all files inside mentioned directory could be any executable file (either native binary or any scripting file which required shebang).
+Note that all files inside mentioned directory could be any executable file (either native binary or any scripting file which required shebang).
+
+For more information, see https://www.freedesktop.org/software/systemd/man/systemd-suspend.service.html

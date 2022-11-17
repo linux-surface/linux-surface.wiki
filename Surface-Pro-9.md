@@ -9,7 +9,7 @@
 ## Machine Power State/Operation
 ### Overall
 - ACPI S4 (platform ACPI hibernation or regular hibernation) / S5 (ACPI shutdown or regular shutdown) don't work, ACPI rebooting and regular rebooting is normal.
-- Full suspending don't work. S0ix operates normally except full suspending and poor-power-saving on S0ix runtime screen-off.
+- Full suspending work but not stable. S0ix (excluding full suspending) operates normally but poor-power-saving on S0ix runtime screen-off.
 ### Shutdown
   - Symptoms: it sticks, the screen becomes totally black, but the light on usb device is still on, it doesn't respond to any keyboard input. If you left it like that, the next morning you'll find it pretty warm, like 50+ degrees. In this case, just hold the power button to force a power off. 
   - Workarounds:
@@ -19,9 +19,11 @@
     - for automate booting to specified EFI entry, can be done by setting EFI boot next.
     - see section "Power state/operation workaround via EFI Shell" for information about EFI boot next, EFI scripting, and workaround automation.
 ### Suspend
-  - Symptoms: not work, it causes random behavior:
+  - Symptoms: it causes random behavior:
     - stuck at screen off, but it's still powered on, same behavior as the above "shutdown/hibernate"
-    - resume, after a wake up event like mouse move or key press, it resumes after 50 seconds. And then, there is always a **ticking noise pulse** near the charging port, that happens every second, if listen closely you can hear some white noise. Don't know if it does damage to the hardware, a reboot fixes this.
+    - normally resume, but:
+      - The screen freezed for ~50 seconds (every tested round, it freezed nearly this duration, no much average difference) due to the GPU driver issue printed to dmesg `i915 0000:00:02.0: [drm] Selective fetch area calculation failed in pipe A`.
+      - And then, there is always a **ticking noise pulse** near the charging port, that happens every second, if listen closely you can hear some white noise. Don't know if it does damage to the hardware, a reboot fixes this.
     - totally powered off
   - To prevent system from automatically going to suspend, set this in /etc/systemd/sleep.conf and reboot (in case non-systemd distro, do this similar to your init/PM system):
     ```

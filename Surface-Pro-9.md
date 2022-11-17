@@ -9,7 +9,8 @@
 ## Machine Power State/Operation
 ### Overall
 - ACPI S4 (platform ACPI hibernation or regular hibernation) / S5 (ACPI shutdown or regular shutdown) don't work, ACPI rebooting and regular rebooting is normal.
-- Full suspending work but not stable. S0ix (excluding full suspending) operates normally but poor-power-saving on S0ix runtime screen-off.
+- Full Suspending does work but sometimes cause machine to stuck or suddenly powered off.
+- S0ix (excluding full suspending) operates normally but poor-power-saving on S0ix runtime screen-off.
 ### Shutdown
   - Symptoms: it sticks, the screen becomes totally black, but the light on usb device is still on, it doesn't respond to any keyboard input. If you left it like that, the next morning you'll find it pretty warm, like 50+ degrees. In this case, just hold the power button to force a power off. 
   - Workarounds:

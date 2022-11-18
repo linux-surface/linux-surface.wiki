@@ -67,7 +67,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Speakers         | ✓⁵   | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓          |
 |Buttons          | ✓    | ✓     | ✓      | ✓¹     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓²    | ✓²     | ✓     | ✓¹         |
 |SD Card Reader   | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | N/A   | N/A        |
-|Suspend          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ❌¹⁹        |
+|Suspend          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓        |
 |Hibernate        | ✓¹   | ✓     | ?      | ❌     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ?     | ✓¹⁹       |
 |S0ix³            | ✓    | ?     | ✓      | ✓      | N/A   | N/A   | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ✓     | ✓²¹        |
 |Sensors          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ✓¹⁷   | ?          |
@@ -140,7 +140,6 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ¹⁸ Requires linux-surface kernel >=5.18.10
 * ¹⁹ (For SP9; see device specified wiki page for more information):
   * ACPI Shutdown/Hibernation does not work.
-  * Suspending does work but sometimes cause machine to freeze or suddeny powered off. It is not stable enough so marked as unsupported.
   * For shutdown, you have to using another supported OS/system (ex. EDK Shell / Windows) to perform shutdown instead.
   * For hibernation, you can using reboot as hibernation mode (`/sys/power/disk` OR `HibernateMode` in systemd's sleep.conf), and then perform shutdown given below.
 * ²⁰ Requires linux-surface kernel >=6.0.8-3

@@ -35,7 +35,7 @@ The driver is now upstream on v5.7 (https://github.com/torvalds/linux/blob/maste
 
 ### LTE models
 
-There are LTE models for S3. I (@kitakar5525) own LTE one but haven't tested if it's working. At least it's recognized and shown in GNOME Settings. If you know more about LTE support, Edit here!
+Works fine, but modem won't even show up unless you don't have a simcard inserted, and you need to reboot your system once you insert the sim card, this is a limitation from the Intel modem used by MSFT - @samzanemesis
 
 ### "OEMB issue"
 

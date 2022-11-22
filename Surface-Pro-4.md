@@ -9,7 +9,7 @@ TouchThreshold = 50
 
 Be weary of testing for the lowest value that works can cause the phantom touch to come back and make it hard to edit this value. If this occurs you can get to tty while holding `Ctrl` + `Fn` + `Alt` + `F3` (sometimes you might have to try different F keys to find an open tty)
 
-If this does not work or you want to disable touch input partially (via `/etc/ipts.conf` setting `DisableOnStylus` (for build from recent commit of iptsd Github repo) and `DisableOnPalm`/`BlockOnPalm`) completely (via libinput configuration).
+If this does not work or you want to disable touch input partially (via `/etc/ipts.conf` setting `DisableOnStylus` (at least for build from recent commit of iptsd Github repo) and `DisableOnPalm`/`BlockOnPalm`) or completely (via libinput configuration).
 
 ## More Resources
 Additional information [in the article](https://habr.com/en/post/494210/) (in Russian).

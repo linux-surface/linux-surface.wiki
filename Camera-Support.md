@@ -8,21 +8,21 @@ This page will detail the steps required to be able to get the camera working on
 
 If you have successfully enabled your camera on a device not yet in this table, please update it:
 
-| Device 	| Front 	| Back 	 	| IR 	 	| I2C Workaround |
-|--------	|-------	|------	 	|----	 	|--- |
-| Surface Go	|  OV5693 ✅   	| OV8865 ✅   	|  OV7251 🚫 	| |
-| Surface Go 2	|  OV5693 ✅   	| OV8865 ✅   	|  OV7251 🚫 	| ~required~ |
-| Surface Go 3	|  OV5693 ✅   	| OV8865 ✅   	|  OV7251 🚫 	| ? |
-| Surface Pro 4 |  OV5693 ✅   	| OV8865 ✅   	|  OV7251 🚫    | |
-| Surface Pro 5 |  OV5693 ✅   	| OV8865 ✅   	|  OV7251 🚫    | |
-| Surface Pro 6 |  OV5693 ✅   	| OV8865 ✅   	|  OV7251 🚫    | |
-| Surface Pro 7 |  OV5693 🚫   	| OV8865 🚫   	|  OV7251 🚫    | |
-| Surface Book 1|  OV5693 ✅   	| OV8865 ✅   	|  OV7251 🚫    | |
-| Surface Book 2 13"|  OV5693 ✅   	| OV8865 ✅   	|  OV7251 🚫    | |
-| Surface Book 3 |  OV5693 🚫   	| OV8865 🚫   	|  OV7251 🚫    | |
-| Surface Laptop 1 | OV9734 🚫    | N/A           |  OV7251 🚫    | |
-| Surface Laptop 2 | OV9734 🚫    | N/A           |  OV7251 🚫    | |
-| Surface Laptop 3 15" AMD|  OV5693 ✅   	| N/A   	|  OV7251 ✅    | |
+| Device 	|ISP	| Front 	| Back 	 	| IR 	 	|
+|--------	|---	|-------	|------	 	|----	 	|
+| Surface Go	| IPU3	|  OV5693 ✅   	| OV8865 ✅   	|  OV7251 🚫 	|
+| Surface Go 2	| IPU3	|  OV5693 ✅   	| OV8865 ✅   	|  OV7251 🚫 	|
+| Surface Go 3	| IPU3	|  OV5693 ✅   	| OV8865 ✅   	|  OV7251 🚫 	|
+| Surface Pro 4 | IPU3	|  OV5693 ✅   	| OV8865 ✅   	|  OV7251 🚫    |
+| Surface Pro 5 | IPU3	|  OV5693 ✅   	| OV8865 ✅   	|  OV7251 🚫    |
+| Surface Pro 6 | IPU3	|  OV5693 ✅   	| OV8865 ✅   	|  OV7251 🚫    |
+| Surface Pro 7 | IPU4	|  OV5693 🚫   	| OV8865 🚫   	|  OV7251 🚫    |
+| Surface Book 1| IPU3	|  OV5693 ✅   	| OV8865 ✅   	|  OV7251 🚫    |
+| Surface Book 2 13"| IPU3	|  OV5693 ✅   	| OV8865 ✅   	|  OV7251 🚫    |
+| Surface Book 3 | IPU4	|  OV5693 🚫   	| OV8865 🚫   	|  OV7251 🚫    |
+| Surface Laptop 1 | IPU3	| OV9734 🚫    | N/A           |  OV7251 🚫    |
+| Surface Laptop 2 | IPU3	| OV9734 🚫    | N/A           |  OV7251 🚫    |
+| Surface Laptop 3 15" AMD| 	|  OV5693 ✅   	| N/A   	|  OV7251 ✅    |
 
 **The Surface Pro 7 and the Surface Book 3 uses an IPU4 which can not be supported at this time**
 

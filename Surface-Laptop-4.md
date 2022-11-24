@@ -104,6 +104,8 @@ ACPI backlight control (`/sys/class/backlight/acpi_video0`) does not seem to be 
 Try adding `acpi_backlight=vendor` to the kernel parameters.
 This will remove the ACPI backlight device and should leave the `amdgpu_bl0` device, which should be functional.
 
+### Using the Built-In Keyboard with Disk Encryption
+See [Disk Encryption](https://github.com/linux-surface/linux-surface/wiki/Disk-Encryption).
 
 # Intel
 

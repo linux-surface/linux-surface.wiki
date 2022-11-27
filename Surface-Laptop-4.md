@@ -111,4 +111,3 @@ See [Disk Encryption](https://github.com/linux-surface/linux-surface/wiki/Disk-E
 
 - `nomodeset` seems to aleviate [system instability](https://github.com/linux-surface/linux-surface/issues/538) but sacrifices significant video performance and [prevents brightness adjustments from being made](https://github.com/linux-surface/linux-surface/issues/535).
 - [Wifi / networking may be unstable](https://github.com/linux-surface/linux-surface/issues/539).
-- [Touchscreen doesn't work](https://github.com/linux-surface/linux-surface/issues/532).

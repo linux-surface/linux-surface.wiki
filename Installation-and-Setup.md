@@ -195,7 +195,7 @@ an additional firmware package for WiFi (if you have not done so yet) via:
 sudo pacman -S linux-firmware-marvell
 ``` 
 
-In case you have set up secureboot for Arch via SHIM, you can simply install our secureboot key.
+If you have already set up secureboot for Arch via SHIM, you can simply install our secureboot key (if not, please set up secureboot for stock/distro kernels first).
 This will import the key that the linux-surface kernel is signed with into your bootloader, so that the kernel is bootable without disabling
 secureboot.
 This package will print instructions to the terminal.

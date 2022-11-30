@@ -118,16 +118,21 @@ sudo apt install linux-image-surface linux-headers-surface iptsd libwacom-surfac
 sudo systemctl enable iptsd
 ```
 
-After that you can install our secureboot key. This will import the key that the linux-surface
-kernel is signed with into your bootloader, so that the kernel is bootable without disabling
-secureboot. This package will print instructions to the terminal, so please install it on its
-own, not as part of a bigger batch of packages.
-
+After that you can install our secureboot key.
+This will import the key that the linux-surface kernel is signed with into your bootloader, so that the kernel is bootable without disabling
+secureboot.
 ```bash
 sudo apt install linux-surface-secureboot-mok
 ```
+This package will print instructions to the terminal.
+In case you missed those: It will ask you to reboot.
+Then, upon reboot, a blue menu should pop up, asking you whether you want to enroll the key.
+Confirm with `ok`/`yes` and when asked for a password enter `surface`.
+In case you missed the menu or accidentally chose the wrong options, you can uninstall (fully) and then reinstall the package and reboot to trigger the menu again. 
 
-If your Debian derivate does not support secure boot, please skip the last step.
+Note that this will only work if your Debian derivative supports secure boot out-of-the-box.
+If if not, please consult the wiki of your distribution and set up secure boot for distro/stock kernels first.
+You also want to skip installing the package for now and only install it after you have set this up.
 
 The linux-surface kernel will be installed alongside the default kernel provided by
 the distribution. This way you have a backup kernel you can use if something goes wrong.
@@ -190,19 +195,22 @@ an additional firmware package for WiFi (if you have not done so yet) via:
 sudo pacman -S linux-firmware-marvell
 ``` 
 
-After that, you can install our secureboot key. This will import the key that the linux-surface
-kernel is signed with into your bootloader, so that the kernel is bootable without disabling
-secureboot. This package will print instructions to the terminal, so please install it on its
-own, not as part of a bigger batch of packages.
+In case you have set up secureboot for Arch via SHIM, you can simply install our secureboot key.
+This will import the key that the linux-surface kernel is signed with into your bootloader, so that the kernel is bootable without disabling
+secureboot.
+This package will print instructions to the terminal.
 
 ```bash
 sudo pacman -S linux-surface-secureboot-mok
 ```
 
-**NOTE:** Arch by default is not set up for secureboot at all! It neither includes a signed bootloader,
-nor does it include a shim-loader that was signed by Microsoft. You can get some of these through the
-AUR, but you will definitely need to generate your own keys and add them to shim. Only run the above command
-if all of this has been done!
+In case you missed those: It will ask you to reboot.
+Then, upon reboot, a blue menu should pop up, asking you whether you want to enroll the key.
+Confirm with `ok`/`yes` and when asked for a password enter `surface`.
+In case you missed the menu or accidentally chose the wrong options, you can uninstall (fully) and then reinstall the package and reboot to trigger the menu again. 
+
+**NOTE:** Arch by default is not set up for secureboot at all! It neither includes a signed bootloader, nor does it include a shim-loader that was signed by Microsoft. You can get some of these through the AUR, but you will definitely need to generate your own keys and add them to shim.
+Only run the above command if/once all of this has been done!
 
 For more information on secure boot, take a look at the [Arch Wiki](https://wiki.archlinux.org/index.php/Unified_Extensible_Firmware_Interface/Secure_Boot#shim)
 or our page about [[secure boot|Secure Boot]].
@@ -244,12 +252,17 @@ If you plan on installing/building any kernel modules, you will also need to ins
 
 After that, you can install our secureboot key. This will import the key that the linux-surface
 kernel is signed with into your bootloader, so that the kernel is bootable without disabling
-secureboot. This package will print instructions to the terminal, so please install it on its
-own, not as part of a bigger batch of packages.
+secureboot.
+This package will print instructions to the terminal.
 
 ```bash
 sudo dnf install surface-secureboot
 ```
+In case you missed those: It will ask you to reboot.
+Then, upon reboot, a blue menu should pop up, asking you whether you want to enroll the key.
+Confirm with `ok`/`yes` and when asked for a password enter `surface`.
+In case you missed the menu or accidentally chose the wrong options, you can uninstall (fully) and then reinstall the package and reboot to trigger the menu again. 
+
 
 The linux-surface kernel will be installed alongside the default kernel provided by
 the distribution. This way you have a backup kernel you can use if something goes wrong.

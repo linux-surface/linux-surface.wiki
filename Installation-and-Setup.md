@@ -416,7 +416,7 @@ use IPTS, except for the Surface Go lineup and the Surface Laptop 3 AMD.
   to support touch controls. As such, you'll need to set up touch gestures on a per-application basis. By default, the system will
   behave as if you've clicked at the point of a single touch, or mouse-button dragged when you single-finger drag.
   - **Firefox** is configured with the environment variable `MOZ_USE_XINPUT2=1`. You can enable it by copying that assignment into
-    `/etc/environment` and restarting. This is only required if Firefox uses X11. If it uses Wayland, touch will work by default.
+    `/etc/environment` and restarting. This is only required if Firefox uses X11 (or running in XWayland). If it uses Wayland (only mean that Firefox is running in native Wayland not XWayland), touch will work by default.
 	To improve the zoom behaviour you can enable `apz.allow_zoom` in `about:config`.
   - **Visual Studio Code** uses the command-line switch `--touch-events`. One way to enable this is by editing
     `/usr/share/applications/code.desktop` and adding the switch to the `Exec` lines. This might also work for other

@@ -35,7 +35,7 @@ The driver is now upstream on v5.7 (https://github.com/torvalds/linux/blob/maste
 
 ### LTE models
 
-Works fine, but modem won't even show up unless you don't have a simcard inserted, and you need to reboot your system once you insert the sim card, this is a limitation from the Intel modem used by MSFT - @samzanemesis
+Works fine, but modem won't even show up unless you have a simcard inserted, and you need to reboot your system once you insert the sim card, this is a limitation from the Intel modem used by MSFT - @samzanemesis
 
 ### "OEMB issue"
 

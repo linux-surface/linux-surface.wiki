@@ -32,3 +32,5 @@ ExecStart=/usr/local/bin/reload-hid-multitouch.sh
 WantedBy=hibernate.target
 #WantedBy=hybrid-sleep.target
 ```
+
+Finally, run `systemctl daemon-reload` to apply the changes. 

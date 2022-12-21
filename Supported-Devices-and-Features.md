@@ -112,7 +112,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Bluetooth        | ✓¹⁵  | ✓¹⁵   | ✓        | ✓        | ✓         | ✓        | ?     | ✓     | ✓      | ✓      |
 |Speakers         | ✓    | ✓     | ✓        | ✓        | ✓         | ✓        | ?     | ✓     | ✓      | ✓      |
 |Buttons          | ✓    | ✓     | ✓²       | ✓²       | ✓¹        | ✓¹       | ?     | ✓     | ✓      | ✓      |
-|Suspend          | ✓    | ✓     | ⁴        | ✓        | ?         | ?        | ?     | ✓     | ✓      | ✓      |
+|Suspend          | ✓    | ✓     | ⁴        | ✓        | ?         | ?        | ¹⁹    | ✓     | ✓      | ✓      |
 |Hibernate        | ✓    | ✓     | ✓        | ✓        | ?         | ?        | ?     | ✓     | ✓      | ✓      |
 |S0ix³            | ✓    | ✓     | ✓        | ✓        | ✓¹¹       | ?        | ?     | ✓     | ✓      | ?      |
 |Sensors          | ✓    | ✓     | ✓        | ❌        | ✓         | ?        | ?     | ✓     | ✓      | ✓      |
@@ -139,10 +139,11 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ¹⁶ Requires linux-surface kernel >=5.18.4
 * ¹⁷ Requires linux-surface kernel >=5.18.7
 * ¹⁸ Requires linux-surface kernel >=5.18.10
-* ¹⁹ For Intel 12th generation devices, see device specified and "Intel 12th Generation Devices Issues" wiki page for more information:
+* ¹⁹ For Intel 12th generation devices that has problem that seem to be affected across that Intel generation of Surface devices, see device specified and "Intel 12th Generation Devices Issues" wiki page for more information:
   * ACPI shutdown does not work. For shutdown, you have to using another supported OS/system (ex. EDK Shell / Windows) to perform shutdown instead.
   * (SP9) ACPI Platform Hibernation does not work.
   * (SP9) For hibernation, you can using reboot as hibernation mode (`/sys/power/disk` OR `HibernateMode` in systemd's sleep.conf), and then perform shutdown given below.
+  * (SL5) Suspend is buggy
   * (SL5) not fully tested on the existed SP9 issues at this moment, if there any issues that not mentioned in "Surface Laptop 5" wiki page, you could see the workaround and information on page "Surface Pro 9 (Intel)".
 * ²⁰ Requires linux-surface kernel >=6.0.8-3
 * ²¹ s0ix performance is poor on Runtime Screen Off (tested by [S0ixSelftestTool](https://github.com/intel/S0ixSelftestTool))

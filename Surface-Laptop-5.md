@@ -1,7 +1,7 @@
 ## Machine Power State/Operation
 ### Overall
 - ACPI S4 (platform ACPI hibernation or regular hibernation) does not work.
-- Suspending is buggy and have some bug that the system cannot resume
+- Suspending is buggy and have some bug that the system cannot resume in many cases, some cases reported that it is able to do resuming.
 - S0ix, ACPI S4 (platform ACPI hibernation or regular hibernation), ACPI rebooting and regular rebooting, Suspending is not yet fully tested.
 ### Shutdown
   - Symptoms: similar to SP9, it is seeem to be powered off, but it is actually being on.

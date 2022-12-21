@@ -139,10 +139,10 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ¹⁷ Requires linux-surface kernel >=5.18.7
 * ¹⁸ Requires linux-surface kernel >=5.18.10
 * ¹⁹ (For SP9/SL5; see device specified wiki page for more information):
-  * (SL5) Not fully tested, but found that ACPI shutdown does not work.
-  * (SP9) ACPI Shutdown/Hibernation does not work.
-  * (SP9) For shutdown, you have to using another supported OS/system (ex. EDK Shell / Windows) to perform shutdown instead.
+  * ACPI shutdown does not work. For shutdown, you have to using another supported OS/system (ex. EDK Shell / Windows) to perform shutdown instead.
+  * (SP9) ACPI Platform Hibernation does not work.
   * (SP9) For hibernation, you can using reboot as hibernation mode (`/sys/power/disk` OR `HibernateMode` in systemd's sleep.conf), and then perform shutdown given below.
+  * (SL5) not fully tested on the existed SP9 issues, some workaround and information can be see at SP9 page at this moment
 * ²⁰ Requires linux-surface kernel >=6.0.8-3
 * ²¹ s0ix performance is poor on Runtime Screen Off (tested by [S0ixSelftestTool](https://github.com/intel/S0ixSelftestTool))
 

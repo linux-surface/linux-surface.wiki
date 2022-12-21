@@ -37,6 +37,7 @@
   - [[Surface Studio 2+|Surface-Studio-2-plus]]
   - [[Surface Dock|Surface-Dock]]
 - Device Independent Information
+  - [[Intel 12th Generation Devices Issues]]
   - [[Camera Support|Camera-Support]]
     - [[Compiling Chromium with camera support (deprecated)|libcamera-Chromium-support-(deprecated)]]
   - [[Disk Encryption|Disk-Encryption]]

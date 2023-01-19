@@ -54,7 +54,7 @@ via Windows Update. It should fix various hardware-level bugs.
    - Fedora and Debian / Ubuntu both support it, while Arch doesn't.
    - If the USB doesn't boot because of verification errors, just disable it.
 
-4. **[Boot into UEFI to change the boot order to allow booting from USB](https://support.microsoft.com/en-us/help/4023511/surface-boot-surface-from-a-usb-device)**
+4. **[Boot into UEFI to change the boot order to allow booting from USB](https://support.microsoft.com/en-us/help/4023511/surface-boot-surface-from-a-usb-device)**.  If you're leaving secure boot enabled, make sure that it allows non-MS signatures ("Microsoft & 3rd party CA") 
 
 5. **Install your distribution via a bootable USB.**
    - You can use the `toram` boot param on Ubuntu (or `copytoram=y` on Arch) which will copy the resources to RAM,

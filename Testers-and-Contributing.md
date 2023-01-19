@@ -42,6 +42,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [nickdepinet](https://github.com/nickdepinet) | Surface Laptop Go (8gb/128) | LMDE5 | Cinnamon |
 | [nickdepinet](https://github.com/nickdepinet) | Surface Laptop Go 2 (8gb/256) | Ubuntu 22.04 | Gnome |
 | [rlad78](https://github.com/rlad78) | Surface Laptop Go (8gb/128) | Fedora | Gnome |
+| [zavon](https://github.com/Zavon) | Surface Pro 9 (13.5"/i7) | Arch Linux | i3 |
 
 
 ### Support for new Devices

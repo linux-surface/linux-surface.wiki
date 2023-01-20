@@ -70,7 +70,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Suspend          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓        |
 |Hibernate        | ✓¹   | ✓     | ?      | ❌     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ?     | ✓¹⁹       |
 |S0ix³            | ✓    | ?     | ✓      | ✓      | N/A   | N/A   | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ✓     | ✓²¹        |
-|Sensors          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ✓¹⁷   | ?          |
+|Sensors          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ✓¹⁷   | ❌          |
 |Battery Status   | ✓⁵   | ✓     | ✓      | ✓¹     | ✓     | ✓     | ✓     | ✓     | ✓⁸    | ✓⁸    | ✓⁹    | ✓⁹     | ✓⁹    | ✓⁹         |
 |Performance Modes| ❌   | ❌    | ❌     | ✓      | ❌    | ❌    | ❌    | ❌    | ✓⁹    | ✓⁹    | ✓⁹    | ✓⁹     | ✓⁹    | ✓⁹         |
 |Cameras          | ❌   | ¹⁰    | ¹⁰     | ❌     | ✓     | ✓     | ✓     | ¹⁰    | ¹⁰    | ¹⁰    | ❌    | ❌     | ❌    | ❌         |

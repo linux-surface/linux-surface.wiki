@@ -73,7 +73,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Sensors          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ✓¹⁷   | ?          |
 |Battery Status   | ✓⁵   | ✓     | ✓      | ✓¹     | ✓     | ✓     | ✓     | ✓     | ✓⁸    | ✓⁸    | ✓⁹    | ✓⁹     | ✓⁹    | ✓⁹         |
 |Performance Modes| ❌   | ❌    | ❌     | ✓      | ❌    | ❌    | ❌    | ❌    | ✓⁹    | ✓⁹    | ✓⁹    | ✓⁹     | ✓⁹    | ✓⁹         |
-|Cameras          | ❌   | ¹⁰    | ¹⁰     | ❌     | ✓     | ✓     | ✓     | ¹⁰    | ¹⁰    | ¹⁰    | ❌    | ❌     | ❌    | ❌         |
+|Cameras          | ❌   | ¹⁰    | ¹⁰     | ¹⁰/²²  | ✓     | ✓     | ✓     | ¹⁰    | ¹⁰    | ¹⁰    | ❌    | ❌     | ❌    | ❌         |
 
 
 ### Surface Books and Surface Laptop Studio
@@ -147,6 +147,8 @@ Not all features are supported equally on all devices. Please check the dedicate
   * (SL5) not fully tested on the existed SP9 issues at this moment, if there any issues that not mentioned in "Surface Laptop 5" wiki page, you could see the workaround and information on page "Surface Pro 9 (Intel)".
 * ²⁰ Requires linux-surface kernel >=6.0.8-3
 * ²¹ s0ix performance is poor on Runtime Screen Off (tested by [S0ixSelftestTool](https://github.com/intel/S0ixSelftestTool))
+* ²² only specific camera works:
+ - Surface Go 3: Front and Rear
 
 ## Features provided by the Surface Aggregator Module
 

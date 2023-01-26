@@ -38,7 +38,6 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [zoltantamasvajda](https://github.com/zoltantamasvajda) | Surface Go (8GB, 128GB) | Ubuntu 21.04 | Gnome (Wayland) |
 | [thomas-ah](https://github.com/thomas-ah) | Surface Pro 7+ (i7, 16G) | Arch Linux | Plasma 5 (Xorg) |
 | [enp1s0](https://github.com/enp1s0) | Surface Laptop 4 (13.5"/i7) | Arch Linux | (Xmonad) (Xorg) |
-| [NP-chaonay](https://github.com/NP-chaonay) | Surface Laptop Studio (i5/SSD512GB/RAM16GB/NoDGPU) | Ubuntu 22.04 LTS | Ubuntu GNOME session on both Wayland and X11 |
 | [nickdepinet](https://github.com/nickdepinet) | Surface Laptop Go (8gb/128) | LMDE5 | Cinnamon |
 | [nickdepinet](https://github.com/nickdepinet) | Surface Laptop Go 2 (8gb/256) | Ubuntu 22.04 | Gnome |
 | [rlad78](https://github.com/rlad78) | Surface Laptop Go (8gb/128) | Fedora | Gnome |

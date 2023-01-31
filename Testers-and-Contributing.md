@@ -43,6 +43,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [rlad78](https://github.com/rlad78) | Surface Laptop Go (8gb/128) | Fedora | Gnome |
 | [zavon](https://github.com/Zavon) | Surface Pro 9 (13.5"/i7) | Arch Linux | i3 |
 | [Tyler-Italiano](https://github.com/Tyler-Italiano) | Surface Go 3 | Fedora | Gnome |
+| [PhilDevProg](https://github.com/PhilDevProg) | Surface Go 3 (i3/8GB/128GB) | Fedora | GNOME |
 
 ### Support for new Devices
 

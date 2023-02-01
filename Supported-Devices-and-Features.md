@@ -59,8 +59,8 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Keyboard         | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓¹    | ✓¹         |
 |Touchpad         | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓¹    | ✓¹         |
 |Tablet Mode      | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓¹         |
-|Touchscreen      | ✓⁵   | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ✓⁶    | ✓¹³    | ✓¹³   | ✓¹³        |
-|Pen              | ✓⁵   | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | 🧪¹⁴  | 🧪¹⁴   | 🧪¹⁴  | 🧪¹⁴        |
+|Touchscreen      | ✓⁵   | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ✓¹    | ✓¹     | ✓¹    | ✓¹         |
+|Pen              | ✓⁵   | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ✓¹    | ✓¹     | ✓¹    | ✓¹         |
 |WiFi             | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓          |
 |LTE              | ✓⁵   | ✓⁷    | ✓⁷     | ✓⁷     | N/A   | N/A   | N/A   | N/A   | ✓⁷    | N/A   | N/A   | ✓      | ✓     | N/A        |
 |Bluetooth        | ✓¹⁵  | ✓     | ✓      | ✓      | ✓     | ✓     | ✓¹⁵   | ✓¹⁵   | ✓¹⁵   | ✓¹⁵   | ✓     | ✓      | ✓     | ✓          |
@@ -82,9 +82,9 @@ Not all features are supported equally on all devices. Please check the dedicate
 |:---------------:|:----:|:-----:|:-----:|:-----:|
 |Keyboard         | ✓    | ✓     | ✓⁹    | ✓⁹    |
 |Touchpad         | ✓    | ✓     | ✓⁹    | ✓¹²   |
-|Tablet Mode      | ✓    | ✓     | ✓     | ✓¹⁶    |
-|Touchscreen      | ✓¹   | ✓¹    | ✓⁶    | ✓¹³   |
-|Pen              | ✓¹   | ✓¹    | ❌     |  🧪¹⁴  |
+|Tablet Mode      | ✓    | ✓     | ✓     | ✓¹⁶   |
+|Touchscreen      | ✓¹   | ✓¹    | ✓¹    | ✓¹    |
+|Pen              | ✓¹   | ✓¹    | ✓¹    | ✓¹    |
 |WiFi             | ✓    | ✓     | ✓     | ✓     |
 |Bluetooth        | ✓¹⁵  | ✓¹⁵   | ✓     | ✓     |
 |Speakers         | ✓    | ✓     | ✓     | ✓     |
@@ -106,8 +106,8 @@ Not all features are supported equally on all devices. Please check the dedicate
 |:---------------:|:----:|:-----:|:--------:|:--------:|:---------:|:--------:|:-------:|:-----:|:------:|:------:|
 |Keyboard         | ✓⁹   | ✓⁹    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓²⁰     | ✓     | ✓      | ✓      |
 |Touchpad         | ✓⁹   | ✓⁹    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓²⁰     | ✓     | ✓      | ✓      |
-|Touchscreen      | ✓¹   | ✓¹    | ❌        | ✓⁶       | ❌         | ✓¹³      | ?     | ✓     | ✓      | N/A    |
-|Pen              | ✓¹   | ✓¹    | ❌        | ❌        | ❌         | 🧪¹⁴      | ?     | N/A   | N/A    | N/A    |
+|Touchscreen      | ✓¹   | ✓¹    | ❌        | ✓¹       | ❌         | ✓¹      | ✓¹     | ✓     | ✓      | N/A    |
+|Pen              | ✓¹   | ✓¹    | ❌        | ✓¹       | ❌         | ✓¹      | ✓¹     | N/A   | N/A    | N/A    |
 |WiFi             | ✓    | ✓     | ✓        | ✓        | ✓         | ✓        | ?     | ✓     | ✓      | ✓      |
 |Bluetooth        | ✓¹⁵  | ✓¹⁵   | ✓        | ✓        | ✓         | ✓        | ?     | ✓     | ✓      | ✓      |
 |Speakers         | ✓    | ✓     | ✓        | ✓        | ✓         | ✓        | ?     | ✓     | ✓      | ✓      |
@@ -125,16 +125,12 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ³ Also called "Modern Standby" / "Connected Standby"
 * ⁴ [Suspends, but only wakes up from external keyboard](https://github.com/archseer/arch-linux-surface/issues/4)
 * ⁵ Visit Surface 3 page for details: [Surface 3](Surface-3)
-* ⁶ Requires linux-surface kernel 5.5+ for singletouch, look at ¹⁴ for experimental multitouch support
 * ⁷ See [[this page|Surface-Go-2#enabling-the-lte-modem]] for setup information
 * ⁸ Requires linux 5.12+ or linux-surface kernel
 * ⁹ Requires linux 5.13+ or linux-surface kernel
 * ¹⁰ [Camera Work in Progress](https://github.com/linux-surface/linux-surface/wiki/Camera-Support)
 * ¹¹ Partially working with additional patches [#458](https://github.com/linux-surface/linux-surface/issues/458)
 * ¹² Requires quirk for libinput. See [this](https://github.com/linux-surface/linux-surface/wiki/Surface-Laptop-Studio#touchpad-quirks) wiki entry for details.
-* ¹³ Requires ithc driver: https://github.com/quo/ithc-linux, for multitouch see ¹⁴.
-* ¹⁴ Experimental , at this moment required compiled daemon from linux-surface/iptsd GitHub (the official package manager repository of linux-surface does not contains the change yet, so you have to compile or get the file from GitHub Action)
-  * For device that not marked for used with ithc driver: the related driver "itps" have to recompile from the repo linux-surface/intel-precise-touch at this moment.
 * ¹⁵ Marvell Wi-Fi/Bluetooth chip has a firmware bug where system powersaving is prohibited if any Bluetooth Low Energy devices are paired (yes: paired, not connected). For best battery life, make sure not to pair any BT LE devices (that includes the Surface Pen).
 * ¹⁶ Requires linux-surface kernel >=5.18.4
 * ¹⁷ Requires linux-surface kernel >=5.18.7

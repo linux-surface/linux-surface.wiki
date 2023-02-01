@@ -108,14 +108,10 @@ sudo apt update
 
 If you encounter any issues reading "Error 401 Unauthorized" during the update or the installation below, please have a look at [this](https://github.com/linux-surface/linux-surface/wiki/Known-Issues-and-FAQ#apt-update-fails-on-ubuntudebian-based-distributions-with-error-401-unauthorized).
 
-Now you can install the linux-surface kernel and its dependencies. You should also
-enable the iptsd service for touchscreen support.
+Now you can install the linux-surface kernel and its dependencies.
 
 ```bash
 sudo apt install linux-image-surface linux-headers-surface iptsd libwacom-surface
-```
-```bash
-sudo systemctl enable iptsd
 ```
 
 After that you can install our secureboot key.
@@ -173,8 +169,7 @@ Server = https://pkg.surfacelinux.com/arch/
 ```
 
 After doing that you need to refresh the repository metadata, then you can install the
-linux-surface kernel and its dependencies. You should also enable the iptsd service for
-touchscreen support.
+linux-surface kernel and its dependencies.
 
 **NOTE:** `libwacom-surface` is packaged through the AUR, so you need to install it from there.
 
@@ -183,9 +178,6 @@ sudo pacman -Syu
 ```
 ```bash
 sudo pacman -S linux-surface linux-surface-headers iptsd
-```
-```bash
-sudo systemctl enable iptsd
 ```
 
 For some models (Surface Pro 4, 5, and 6, Book 1 and 2, Laptop 1 and 2) you need to install
@@ -239,13 +231,9 @@ sudo dnf config-manager \
 ```
 
 After doing that, you can install the linux-surface kernel and its dependencies.
-You should also enable the iptsd service for touchscreen support.
 
 ```bash
 sudo dnf install --allowerasing kernel-surface iptsd libwacom-surface
-```
-```bash
-sudo systemctl enable iptsd
 ```
 
 If you plan on installing/building any kernel modules, you will also need to install the `kernel-surface-devel` package.
@@ -359,12 +347,6 @@ Finally, reboot your system and you should boot into the linux-surface kernel. P
 you are actually using the right kernel by checking if the output of `uname -a` contains the string
 `surface`. If it doesn't contain that string, you are still using the default kernel.
 
-After rebooting you can also enable the iptsd service for touchscreen support.
-
-```bash
-sudo systemctl enable --now iptsd
-```
-
 ## Post-Installation
 
 Congratulations! You now have a Surface device running Linux.
@@ -402,20 +384,27 @@ sudo hwclock --systohc --localtime
 ```
 
 ### Touch controls
+The touchscreen on older surface devices is called Intel Precise Touch & Stylus, or short IPTS. Newer devices call it Intel Touch Host Controller, or short ITHC. All Intel-based devices from Surface Pro 4 upwards use IPTS or ITHC, except for the Surface Go lineup.
+
+To calibrate your touchscreen, you can follow this guide: https://github.com/linux-surface/iptsd/wiki/Calibrating-iptsd
+
 If you want to use touchscreen gestures (touch scroll, pinch zoom etc), you'll need to know a few things:
 
-The touchscreen on most surfaces is called Intel Precise Touch & Stylus, or short IPTS. All devices from Surface Pro 4 upwards
-use IPTS, except for the Surface Go lineup and the Surface Laptop 3 AMD.
-
-- Different kernel versions have different touch driver implementations and thus different levels of support, as, due to
-  upstream kernel changes, we are not able to use the "original" IPTS implementation on v5.4 kernels and newer.
 - You should make sure that you are running a Wayland desktop session, instead of an X11 / Xorg session. Wayland has native
   support for touch inputs, while Xorg essentially emulates a mouse pointer when you touch the screen. You can select the
   session type at your system's login screen.
-- Currently, there is no such thing as system-wide support for touch gestures - it's up to the authors of individual applications
-  to support touch controls. As such, you'll need to set up touch gestures on a per-application basis. By default, the system will
+- It is important, that your applications run on Wayland as well. If your desktop runs on Wayland, but the applications use the XWayland 
+  compatibility layer, the X11 protocol becomes the limiting factor again. To check whether an application runs on X11 or Wayland, run `xkill` 
+  in a terminal window and then click on the window of the application. If it closes, the app runs on X11, if nothing happens it runs on 
+  Wayland.
+- Any gesture functionality is dependent on the software you are running. This includes both, the application (e.g. Firefox) and the desktop
+  environment (e.g. GNOME). The driver can only provide a set of input coordinates to the applications. By default, the system will
   behave as if you've clicked at the point of a single touch, or mouse-button dragged when you single-finger drag.
-  - **Firefox** supports touch inputs by default if it runs using Wayland. If you are running a Wayland session, add `MOZ_ENABLE_WAYLAND=1` to `/etc/environment` (some distros do this by default). If you are running an X11 session, you can use `MOZ_USE_XINPUT2=1` instead. To improve the zoom behaviour you can enable `apz.allow_zoom` in `about:config`.
-  - **Visual Studio Code** uses the command-line switch `--touch-events`. One way to enable this is by editing
-    `/usr/share/applications/code.desktop` and adding the switch to the `Exec` lines. This might also work for other
-	Electron-based applications.
+
+#### Firefox
+Firefox supports touch inputs by default if it runs on Wayland. If you are running a Wayland session, add `MOZ_ENABLE_WAYLAND=1` to `/etc/environment` (some distros do this by default). If you are running an X11 session, you can use `MOZ_USE_XINPUT2=1` instead. To improve the zoom behaviour you can enable `apz.allow_zoom` in `about:config`.
+
+#### Visual Studio Code
+Visual Studio Code uses the command-line switch `--touch-events`. One way to enable this is by editing `/usr/share/applications/code.desktop` and adding the switch to the `Exec` lines. 
+
+This might also work for other Electron-based applications.

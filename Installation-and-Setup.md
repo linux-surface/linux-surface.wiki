@@ -111,8 +111,10 @@ If you encounter any issues reading "Error 401 Unauthorized" during the update o
 Now you can install the linux-surface kernel and its dependencies.
 
 ```bash
-sudo apt install linux-image-surface linux-headers-surface iptsd libwacom-surface
+sudo apt install linux-image-surface linux-headers-surface libwacom-surface iptsd
 ```
+
+**Important:** Support for iptsd only goes back to the latest LTS release at the time of writing (Debian 11 and Ubuntu 22.04). If you are using an older release, and the above command fails, then please remove `iptsd` from it. You will still be able to use basic singletouch through the kernel driver, but multitouch and the stylus will not work.
 
 After that you can install our secureboot key.
 This will import the key that the linux-surface kernel is signed with into your bootloader, so that the kernel is bootable without disabling

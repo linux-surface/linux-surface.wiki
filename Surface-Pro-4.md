@@ -60,8 +60,8 @@ PositionMinAmp = 50
 
  FreqMinMag = 10000
 
-Then you need to change the 'Detection' command to advanced, the 'TemporalWindows' to 5 and the 'SizeMin' to 0.3. It should look something like this:[iptsd.conf.txt](https://github.com/linux-surface/linux-surface/files/10583100/iptsd.conf.txt)
-Once done the touchscreen should be working correctly minus multitouch, unfortunately for now I haven't found any solution to that but expect updates to this wiki page once I find out more
+The commands above are already edited but in your case you'll need to change these: change the 'Detection' command  to = advanced, the 'TemporalWindows' to = 5 and the 'SizeMin' to = 0.3. It should look something like this:[iptsd.conf.txt](https://github.com/linux-surface/linux-surface/files/10583100/iptsd.conf.txt)
+Once done the touchscreen should be working correctly minus multitouch, unfortunately for now I haven't found any solution to that but expect updates to this wiki page once I or the community find out more
 
 
 If this does not work or you want to disable touch input partially in`/etc/iptsd.conf` change `DisableOnStylus = false’ to true (at least for build from recent commit of iptsd Github repo) and same for `DisableOnPalm` or if you want to disable it completely you can do it via libinput configuration.

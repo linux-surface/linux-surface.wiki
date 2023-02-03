@@ -12,17 +12,27 @@ Be weary of testing for the lowest value that works can cause the phantom touch 
 If this doesn’t work try this config mentioned in issue: https://github.com/linux-surface/linux-surface/issues/1046
 
 [Config]
+
 TouchThreshold = 50
+
 StabilityThreshold = 0.55
 
+
 [Touch]
+
 CheckStability = true
+
 DisableOnPalm = false
+
 DisableOnStylus = false
 
+
 [Contacts]
+
 Detection = advanced
+
 TemporalWindow = 5
+
 SizeMin = 0.3
 
 Erase everything in the ipts.conf file and replace it with this.

@@ -60,7 +60,7 @@ PositionMinAmp = 50
 
  FreqMinMag = 10000
 
-The commands above are already edited but in your case you'll need to change these: change the 'Detection' command  to = advanced, the 'TemporalWindows' to = 5 and the 'SizeMin' to = 0.3. It should look something like this:[iptsd.conf.txt](https://github.com/linux-surface/linux-surface/files/10583100/iptsd.conf.txt)
+The commands above are already edited but in your case you'll need to change these: change the 'Detection' command  to = advanced, the 'TemporalWindow' to = 5 and the 'SizeMin' to = 0.3. It should look something like this:[iptsd.conf.txt](https://github.com/linux-surface/linux-surface/files/10583100/iptsd.conf.txt)
 Once done the touchscreen should be working correctly minus multitouch, unfortunately for now I haven't found any solution to that but expect updates to this wiki page once I or the community find out more
 
 

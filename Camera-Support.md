@@ -192,7 +192,7 @@ Note that you may need to change `camera-name`, `v4l2sink device`, and/or other 
 | Device  | ISP   | Front Sensor | Front Module | Rear Sensor | Rear Module | IR Sensor | IR Module |
 |---------|-------|--------------|--------------|-------------|-------------|-----------|-----------|
 | SGo1    | IPU3  | OV5693       | YHCU         | OV8865      | YHCT        | OV7251    | YHCV      |
-| SGo2    | IPU3  | OV5693       | YHCU         | OV8865      | YHCT        | OV7251    | YHCV      |
+| SGo2/3    | IPU3  | OV5693       | YHCU         | OV8865      | YHCT        | OV7251    | YHCV      |
 | SB1     | IPU3  | OV5693       | MSHW0070     | OV8865      | MSHW0071    | OV7251    | MSHW0072  |
 | SB2 13" | IPU3  | OV5693       | MSHW0140     | OV8865      | MSHW0141    | OV7251    | MSHW0142  |
 | SB2 15" | IPU3  | OV5693       | MSHW0150     | OV8865      | MSHW0151    | OV7251    | MSHW0152  |

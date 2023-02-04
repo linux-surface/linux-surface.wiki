@@ -184,6 +184,8 @@ gst-launch-1.0 libcamerasrc camera-name='\\\_SB_.PCI0.I2C2.CAMF' ! \
 to create the loopback device.
 Note that you may need to change `camera-name`, `v4l2sink device`, and/or other parameters for your setup.
 
+This guide also explains how to automatically load v4l2loopback on startup and how to create a terminal command to start the cameras quicker: https://neilzone.co.uk/2021/08/working-front-and-rear-cameras-on-debian-11-on-a-surface-pro-6
+
 
 # Development Information
 

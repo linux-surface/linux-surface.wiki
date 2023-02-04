@@ -170,7 +170,7 @@ Cheese uses Gstreamer to read from cameras, and should work as long as the gstre
 
 Right now only applications using libcamera (directly or indirectly, e.g. via the gstreamer plugin) are supported.
 It is, however, possible to use gstreamer to create a loopback device.
-To do this, you have to install `v4l2loopback-dkms` and run
+To do this, you have to install `v4l2loopback-dkms` (if you're using Secure Boot you have to also follow this guide: https://github.com/umlaeute/v4l2loopback/wiki/Secure-Boot) and run
 ```
 sudo modprobe v4l2loopback video_nr=42 card_label="virtualcam" exclusive_caps=1
 ```

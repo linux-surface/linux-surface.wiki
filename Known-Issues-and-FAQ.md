@@ -49,3 +49,16 @@ The value should be non-zero after suspend (s2idle) if your device entered S0ix.
 
 Further info about S0ix on Linux from Intel:
 - https://01.org/blogs/qwang59/2020/linux-s0ix-troubleshooting
+
+## Suspend (aka sleep) vs. lid closing/opening events
+
+On at least Surface Pro 4 and Surface Pro 5 there exist cases where closing the lid (aka Typecover) while in Suspend will wake up the device.
+
+As a current workaround, or also to just not be bothered by any lid events with regards to the power state, disable or blacklist the "surface_gpe" module in the kernel:
+```bash
+sudo modprobe -r surface_gpe
+```
+```bash
+sudo bash -c 'echo -e "\n# Blacklisting lid vs. suspend issue module\nblacklist surface_gpe" >> /etc/modprobe.d/blacklist.conf'
+```
+Checkout [linux-surface/linux-surface#1060](https://github.com/linux-surface/linux-surface/issues/1060) for any updates or fixes with regards to the lid closing issue.

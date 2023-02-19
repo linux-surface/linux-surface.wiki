@@ -62,3 +62,13 @@ sudo modprobe -r surface_gpe
 sudo bash -c 'echo -e "\n# Blacklisting lid vs. suspend issue module\nblacklist surface_gpe" >> /etc/modprobe.d/blacklist.conf'
 ```
 Checkout [linux-surface/linux-surface#1060](https://github.com/linux-surface/linux-surface/issues/1060) for any updates or fixes with regards to the lid closing issue.
+
+## Simulate middle mouse button
+
+Since the Surface Typecover does not posses a middle button, which is a convenient feature under Linux for accessing the Primary Clipboard or to open links in new tabs for various web browser, the following command can be used to simulate the middle button (*xdotool* needs to be installed): 
+```bash
+xdotool click --clearmodifiers 2
+```
+For instance, one could put the latter command onto the keyboard shortcut: Super+v (aka W+v) ... to have a primary clipboard paste shortcut.
+
+Alternatively, it might be an alternative to define a middle button through a specific tap area on the Typecover touchpad. (If someone could link an according instruction.)

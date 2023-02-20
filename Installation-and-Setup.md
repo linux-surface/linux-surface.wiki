@@ -51,7 +51,7 @@ via Windows Update. It should fix various hardware-level bugs.
 
 3. **[Disable secure boot](https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/disabling-secure-boot)**
    - Only do this if your distribution doesn't support Secure Boot.
-   - Fedora and Debian / Ubuntu both support it, while Arch doesn't.
+   - Fedora and Debian / Ubuntu both support it, while Arch installation media doesn't. (can enable after install)
    - If the USB doesn't boot because of verification errors, just disable it.
 
 4. **[Boot into UEFI to change the boot order to allow booting from USB](https://support.microsoft.com/en-us/help/4023511/surface-boot-surface-from-a-usb-device)**.  If you're leaving secure boot enabled, make sure that it allows non-MS signatures ("Microsoft & 3rd party CA") 

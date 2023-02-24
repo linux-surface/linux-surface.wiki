@@ -7,17 +7,11 @@
   ref: https://github.com/linux-surface/linux-surface/issues/862#issuecomment-1234634343
 
 ## Machine Power State/Operation
+
 ### Overall
-- ACPI S4 (platform ACPI hibernation or regular hibernation) / S5 (ACPI shutdown or regular shutdown) don't work, ACPI rebooting and regular rebooting + Suspending is normal.
 - S0ix operates normally but poor-power-saving on S0ix runtime screen-off.
-### Shutdown
-  - Symptoms: it sticks, the screen becomes totally black, but the light on usb device is still on, it doesn't respond to any keyboard input. If you left it like that, the next morning you'll find it pretty warm, like 50+ degrees. In this case, just hold the power button to force a power off. 
-  - Workarounds: see in [here](https://github.com/linux-surface/linux-surface/wiki/Intel-12th-Generation-Devices-Issues#s5-acpi-shutdown-or-regular-shutdown-does-not-work)
-### Hibernate
-  - Symptoms: same as shutdown
-  - Workarounds:
-    - Setting hibernate mechanism in PM/init system to hibernate-then-reboot. (For systemd, you have to set `HibernateMode=reboot` in /etc/systemd/sleep.conf and then reboot)
-    - Applied with shutdown workaround above, when system reboots after hibernate.
+- Shutdown should work properly with kernels v6.1.12-2 and later. If you experience any issues, please have a look at https://github.com/linux-surface/linux-surface/issues/1058 and leave a comment.
+- For hibernation, you may have to set the hibernate mechanism in PM/init system to hibernate-then-reboot. (For systemd, you have to set `HibernateMode=reboot` in /etc/systemd/sleep.conf and then reboot)
 
 ### S0ix
   the full log [s0ix.log](https://github.com/linux-surface/linux-surface/files/10014240/s0ix.log)

@@ -69,6 +69,6 @@ Since the Surface Typecover does not posses a middle button, which is a convenie
 ```bash
 xdotool click --clearmodifiers 2
 ```
-For instance, one could put the latter command onto the keyboard shortcut: Super+v (aka W+v) ... to have a primary clipboard paste shortcut.
+For instance, one could put the latter command onto the keyboard shortcut: Ctrl+Alt+v ... to have a primary clipboard paste shortcut.
 
 Alternatively, it might be an alternative to define a middle button through a specific tap area on the Typecover touchpad. (If someone could link an according instruction.)

@@ -2,7 +2,7 @@
   To solve it:
   1. open `/etc/default/grub`
   2. add `i915.enable_psr=0` to `GRUB_CMDLINE_LINUX_DEFAULT`
-  looks like: `GRUB_CMDLINE_LINUX_DEFAULT="i915.enable_psr=0"`
+  looks like: `GRUB_CMDLINE_LINUX_DEFAULT="i915.enable_psr=0 intel_idle.max_cstate=0"`
 
   ref: https://github.com/linux-surface/linux-surface/issues/862#issuecomment-1234634343
 

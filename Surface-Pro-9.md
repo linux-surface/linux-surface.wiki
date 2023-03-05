@@ -5,6 +5,7 @@
   looks like: `GRUB_CMDLINE_LINUX_DEFAULT="i915.enable_psr=0 intel_idle.max_cstate=0"`
 
   ref: https://github.com/linux-surface/linux-surface/issues/862#issuecomment-1234634343
+  ref: https://github.com/linux-surface/linux-surface/issues/1082#issuecomment-1455026651
 
 ## Machine Power State/Operation
 

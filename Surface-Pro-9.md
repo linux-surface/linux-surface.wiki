@@ -8,10 +8,19 @@
 
 ## Journald ACPI spamming after powered wake up from sleep
   To solve it:
-  1. open `/etc/default/grub`
-  2. add `intel_idle.max_cstate=0` to `GRUB_CMDLINE_LINUX_DEFAULT`
+  1. open `/etc/systemd/sleep.conf`
+  2. add
+```
+[Sleep]
+AllowSuspend=yes
+AllowHibernation=no
+AllowSuspendThenHibernate=no
+AllowHybridSleep=no
+```
 
-  ref: https://github.com/linux-surface/linux-surface/issues/1082#issuecomment-1455026651
+Note: power consumption during sleep will increase when not hibernating at all, however it then wakes up reliably.
+
+  ref: https://github.com/linux-surface/linux-surface/issues/1082#issuecomment-1462932564
 
 ## Machine Power State/Operation
 

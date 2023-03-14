@@ -90,7 +90,7 @@ The recommended route uses package repositories:
 
 ### Debian / Ubuntu
 
-Starting with Debian Bookworm, you can install the 'extrepo' and 'extrepo-data' package via apt. Then you can enable the surface-linux repo like this:
+Starting with Debian Bookworm, you can install the `extrepo` and `extrepo-data` package via apt. Then you can enable the surface-linux repo like this:
 
 ```bash
 sudo extrepo enable surface-linux && sudo apt update

@@ -361,7 +361,7 @@ you are actually using the right kernel by checking if the output of `uname -a` 
 
 ### OpenSUSE Tumbleweed
 
-> This kernel maintained by [@Taivas Jumala](https://github.com/Taivasjumala) is under testing. If you encountered **openSUSE** dedicated package issues, you are welcomed to add a commont in [this](https://build.opensuse.org/package/show/home:TaivasJumala:Surface/kernel-default) page.
+> This kernel maintained by [@Taivas Jumala](https://github.com/Taivasjumala) is under testing. If you encountered **openSUSE** dedicated package issues, you are welcomed to add a commont in [this](https://build.opensuse.org/package/show/home:TaivasJumala:Surface/kernel-source) page.
 > 
 > Open Build Service (OSC) is set to automatically build this kernel package  every time upstream ([kernel-source](https://build.opensuse.org/package/show/Kernel:stable/kernel-source)) make any changes to keep up updates.  However, the "linux-surface"" part of code is in `patches.addons`(You can read [this](https://build.opensuse.org/package/view_file/home:TaivasJumala:Surface/kernel-source/README.SUSE?expand=1) from line:385 to learn how our patches are added), normal updates should work fine, just be carefull to do a kernel update when there is a new [**"Announcements and updates"**](https://github.com/linux-surface/linux-surface/issues/96) because I may not apply those changes to our kernel that quickly. So it is highly recommended to subscribe that issue.
 

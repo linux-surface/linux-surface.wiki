@@ -43,7 +43,7 @@ via Windows Update. It should fix various hardware-level bugs.
     - [Ubuntu instructions](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows)
     - [Arch instructions](https://wiki.archlinux.org/index.php/USB_flash_installation_media)
     - [Fedora instructions](https://docs.fedoraproject.org/en-US/fedora/f31/install-guide/install/Preparing_for_Installation/#sect-preparing-boot-media)
-
+    - [openSUSE instructions](https://en.opensuse.org/Create_installation_USB_stick)
 2. **Shrink the windows partition**
     - This step can be skipped if you don't want to keep a Windows install
     - Go to Control Panel -> System and Security -> Administrative Tools -> Computer Management -> Storage -> Disk Management.
@@ -51,7 +51,7 @@ via Windows Update. It should fix various hardware-level bugs.
 
 3. **[Disable secure boot](https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/disabling-secure-boot)**
    - Only do this if your distribution doesn't support Secure Boot.
-   - Fedora and Debian / Ubuntu both support it, while Arch installation media doesn't. (can enable after install)
+   - Fedora, Debian / Ubuntu and openSUSE all support it, while Arch installation media doesn't. (can enable after install)
    - If the USB doesn't boot because of verification errors, just disable it.
 
 4. **[Boot into UEFI to change the boot order to allow booting from USB](https://support.microsoft.com/en-us/help/4023511/surface-boot-surface-from-a-usb-device)**.  If you're leaving secure boot enabled, make sure that it allows non-MS signatures ("Microsoft & 3rd party CA") 
@@ -87,6 +87,7 @@ The recommended route uses package repositories:
 - [Arch](#Arch)
 - [Fedora](#Fedora)
 - [Fedora Silverblue](#Fedora-Silverblue)
+- [openSUSE Tumbleweed](#openSUSE-Tumbleweed)
 
 ### Debian / Ubuntu
 
@@ -357,6 +358,60 @@ rpm-ostree install surface-secureboot
 Finally, reboot your system and you should boot into the linux-surface kernel. Please make sure
 you are actually using the right kernel by checking if the output of `uname -a` contains the string
 `surface`. If it doesn't contain that string, you are still using the default kernel.
+
+### OpenSUSE Tumbleweed
+
+> This kernel maintained by [@Taivas Jumala](https://github.com/Taivasjumala) is under testing. If you encountered **openSUSE** dedicated package issues, you are welcomed to add a commont in [this](https://build.opensuse.org/package/show/home:TaivasJumala:Surface/kernel-default) page.
+> 
+> Open Build Service (OSC) is set to automatically build this kernel package  every time upstream ([kernel-source](https://build.opensuse.org/package/show/Kernel:stable/kernel-source)) make any changes to keep up updates.  However, the "linux-surface"" part of code is in `patches.addons`(You can read [this](https://build.opensuse.org/package/view_file/home:TaivasJumala:Surface/kernel-source/README.SUSE?expand=1) from line:385 to learn how our patches are added), normal updates should work fine, just be carefull to do a kernel update when there is a new [**"Announcements and updates"**](https://github.com/linux-surface/linux-surface/issues/96) because I may not apply those changes to our kernel that quickly. So it is highly recommended to subscribe that issue.
+
+There are three ways to install kernel:
+
+#### Method 1.openSUSE Software——[kernel-default](https://software.opensuse.org/package/kernel-default)
+
+ In distribution choose openSUSE Tumbleweed→Show commnity packages→find `home:TaivasJumala:Surface`→`1 Click Install`, then downloaed run `kernel-default.ymp`.
+
+#### Method 2.Use zypper
+
+Add repo by URL:
+
+```bash
+sudo zypper addrepo https://download.opensuse.org/repositories/home:/TaivasJumala:/Surface/openSUSE_Tumbleweed/home:TaivasJumala:Surface.repo
+```
+
+Install the package:
+
+```bash
+sudo zypper install -r 'Linux Surface (openSUSE_Tumbleweed)' kernel-default
+```
+
+#### Method 3. Use OPI (OBS Package Install)
+
+You can check its [Github Repo](https://github.com/openSUSE/opi) to learn how to use it, here we'll just quickly go through:
+
+Install opi:
+
+```bash
+sudo zypper install opi
+```
+
+Install `kernel-default`:
+
+```bash
+opi kernel-default
+```
+
+It will ask you to pick a number to decide which package you want install, chose the name that exactly matched, which should be `1`. Then pick number before `home:TaivasJumala:Surface !`.
+
+After installing, it will ask you wether to keep the repo, keep it for future updating. It's ok if you missed it, you can add it back use install method 2.
+
+After install you may need to visit `yast` to config grub to ensure that you will use the new kernel, espacially when you set time out time in `0` and didn't change default boot kernel. It's recommended to **NOT** to uninstall the original kernel for safty, in case of an emergency situation you can still got a fine proper kernel.
+
+**Secure boot** is supported for openSUSE, on you first reboot you will need to `Enroll MOK` and enter your root password.
+
+> Unlike other distros listed above, because I have some difficulties to build them on OBS, `iptsd` and `libwacom` packages are missed in my repo. (Help wanted, [mail me](emailto:TaivasJumala@outook.com).) However, unlike Linux kernel will take a long time to build, you can build them from source quite fast. 
+> 
+> People in China mainland may have network issue with OBS's server which you should deal it your own.
 
 ## Post-Installation
 

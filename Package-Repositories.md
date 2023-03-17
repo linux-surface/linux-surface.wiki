@@ -75,6 +75,22 @@ sudo dnf config-manager \
     --add-repo=https://pkg.surfacelinux.com/fedora/linux-surface.repo
 ```
 
+## openSUSE Tumbleweed Repository
+
+This repo is maintained by [@Taivas Jumala](https://github.com/Taivasjumala) on [Open Build Service](https://build.opensuse.org/project/show/home:TaivasJumala:Surface)
+
+Add repo by URL:
+
+```bash
+sudo zypper addrepo https://download.opensuse.org/repositories/home:/TaivasJumala:/Surface/openSUSE_Tumbleweed/home:TaivasJumala:Surface.repo
+```
+
+Refresh the repository
+
+```bash
+sudo zypper refresh
+```
+
 ## Gentoo Overlay
 
 A package overlay for Gentoo is provided by @phunyguy, with instructions on how to use it at https://www.phuntoo.org/overlay.

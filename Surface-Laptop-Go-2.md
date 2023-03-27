@@ -1,0 +1,5 @@
+## Thermal Throttling
+
+Like many other Surface devices, this model performs well until it hits a thermal wall and then suddenly drops to 200-400mhz for nearly a minute until everything has cooled down. This means that demanding games will cycle between a smooth framerate and being unplayably choppy.
+
+A custom thermald configuration that resolves the issue for the Surface Laptop Go 2 can be found at [contrib/thermald](https://github.com/linux-surface/linux-surface/tree/master/contrib/thermald) in the `surface_laptop_go_2` folder. It works by reducing the clockspeed a bit (to ~1500mhz) when the CPU heats up, cooling the system before it hits the critical temperature that tanks performance. You'll most likely need to follow the instructions on the aforementioned link about editing the service to remove the `--adaptive` flag if you're using an up-to-date version of thermald.

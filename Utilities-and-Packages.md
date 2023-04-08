@@ -30,7 +30,12 @@ The main daemon can be configured via the [`/etc/surface-dtx/surface-dtx-daemon.
 Please have a look at this file and the [default script](https://github.com/linux-surface/surface-dtx-daemon/blob/master/etc/dtx/detach.sh) run when detachment has been requested for more information on how to configure it.
 The per-user daemon takes care of notifications, i.e. it notifies you when the latch has been unlocked and the clipboard can be detached, or when the attachment process has completed and the device can be fully used again.
 
+## Remapper for the Bluetooth (Eraser) Button of the Surface Pen
+
+[This][linux-surface-pen-button-remap] provides an easy tool to remap the actions (their key combinations) of the Bluetooth back button.
+
 
 [surface-control]: https://github.com/linux-surface/surface-control
 [surface-perfmode]: https://github.com/linux-surface/surface-aggregator-module/wiki/Performance-Modes
 [surface-dtx-daemon]: https://github.com/linux-surface/surface-dtx-daemon
+[linux-surface-pen-button-remap]: https://github.com/qzed/linux-surface-pen-button-remap

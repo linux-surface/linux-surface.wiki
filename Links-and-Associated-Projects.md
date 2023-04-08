@@ -29,6 +29,7 @@ Please refer to the [[utilities and packages|Utilities-and-Packages]] page for m
   This allows you to run scripts (e.g. for unmounting USB devices) before the clipboard can be 
   detached from the base of the Surface Book 2 and 3. Also speeds up the detachment process as it,
   without this daemon, will wait for a time-out.
+- https://github.com/qzed/linux-surface-pen-button-remap: Remap the actions (the key combinations) of the Bluetooth Back Button of the Surface Pen.
 
 ## Firmware
 

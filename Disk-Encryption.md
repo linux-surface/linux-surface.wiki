@@ -1,3 +1,5 @@
+_Please note that most distros currently don't have an onscreen keyboard for the disk encryption dialog so you will need a physical keyboard for most distros. More information: https://github.com/linux-surface/linux-surface/issues/400 and https://github.com/linux-surface/linux-surface/issues/1001_
+
 ## Disk Encryption on Devices with Keyboard Connected via the Surface Aggregator Module
 
 On devices where the keyboard is connected via the Surface Aggregator Module, i.e. the Surface Laptop 2, 3, and 4, the Surface Book 3, as well as the Surface Laptop Studio, you need to ensure that the required drivers are included in the initramfs/initrd.

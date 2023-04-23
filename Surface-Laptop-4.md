@@ -100,9 +100,14 @@ Fully turn off the system and boot directly into Linux and try again.
 
 ### Backlight control not working
 
-ACPI backlight control (`/sys/class/backlight/acpi_video0`) does not seem to be working.
-Try adding `acpi_backlight=vendor` to the kernel parameters.
+_This is reportedly no longer required on the latest kernels (v6.2 and upwards)._
+
+On older kernels, ACPI backlight control (`/sys/class/backlight/acpi_video0`) does not seem to be working.
+You can try adding `acpi_backlight=vendor` to the kernel parameters.
 This will remove the ACPI backlight device and should leave the `amdgpu_bl0` device, which should be functional.
+
+On newer kernels, however, adding this parameter may break the backlight.
+If you encounter any issues, please make sure to test both variations with the same kernel version.
 
 ### Using the Built-In Keyboard with Disk Encryption
 See [Disk Encryption](https://github.com/linux-surface/linux-surface/wiki/Disk-Encryption).

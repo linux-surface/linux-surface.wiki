@@ -108,6 +108,7 @@ This will remove the ACPI backlight device and should leave the `amdgpu_bl0` dev
 
 On newer kernels, however, adding this parameter may break the backlight.
 If you encounter any issues, please make sure to test both variations with the same kernel version.
+In particular, try removing the option if you have it set already and are experiencing this problem after an update.
 
 ### Using the Built-In Keyboard with Disk Encryption
 See [Disk Encryption](https://github.com/linux-surface/linux-surface/wiki/Disk-Encryption).

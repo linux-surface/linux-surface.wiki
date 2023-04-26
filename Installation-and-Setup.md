@@ -355,10 +355,6 @@ kernel is signed with into your bootloader, so that the kernel is bootable witho
 secureboot. This package will print instructions to the terminal, so please install it on its
 own, not as part of a bigger batch of packages.
 
-**NOTE:** This is currently untested on silverblue. While it should theoretically work, it might
-also fail outright. If it doesn't work, you might need to import the key manually, or install the
-package from a normal Fedora install or live disk. The key will persist across reinstalls.
-
 ```bash
 rpm-ostree install surface-secureboot
 ```

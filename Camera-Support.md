@@ -57,7 +57,6 @@ To test the cameras on the Surface devices we need [libcamera](https://libcamera
 Some flavours of Linux have repositories containing versions of libcamera, which you can install without building libcamera from source.
 
 #### Fedora
-_Fedora 37 doesn't ship the latest libcamera so some cameras might not work. If this is the case for you, you can build libcamera yourself._
 
 It has been reported that, on Fedora 36, as long as you have linux-surface kernel 5.18 or newer installed, you should be able to install libcamera components via `dnf`:
 

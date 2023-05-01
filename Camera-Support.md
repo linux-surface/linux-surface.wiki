@@ -95,7 +95,7 @@ $ cd libcamera
 
 Configure libcamera minimally for the Surface
 ```
-$ meson build -Dpipelines=uvcvideo,vimc,ipu3 -Dipas=vimc,ipu3 -Dprefix=/usr -Dgstreamer=enabled
+$ meson build -Dpipelines=uvcvideo,vimc,ipu3 -Dipas=vimc,ipu3 -Dprefix=/usr -Dgstreamer=enabled -Dv4l2=true
 $ ninja -C build
 $ sudo ninja -C build install
 ```

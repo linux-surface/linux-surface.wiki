@@ -64,6 +64,12 @@ It has been reported that, on Fedora 36, as long as you have linux-surface kerne
 sudo dnf install libcamera libcamera-tools libcamera-qcam libcamera-gstreamer libcamera-ipa
 ```
 
+If you're using an immutable variant of Fedora (Silverblue, Kinoite,Sericea, etc), you should use `rpm-ostree`:
+
+```
+rpm-ostree install libcamera libcamera-tools libcamera-qcam libcamera-gstreamer libcamera-ipa
+```
+
 #### Arch Linux
 
 Arch now ships a stable `libcamera` package (`pacman -S libcamera`). You may also want to install the following packages:

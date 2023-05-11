@@ -11,6 +11,8 @@ of the following repositories:
 - NixOS
   - https://github.com/NixOS/nixos-hardware for general instructions and [nixos-hardware/microsoft/surface](https://github.com/NixOS/nixos-hardware/blob/master/microsoft/surface/README.md) for the surface patches
   - https://github.com/hpfr/system/blob/2e5b3b967b0436203d7add6adbd6b6f55e87cf3c/hosts/linux-surface.nix
+- Void Linux
+  - https://github.com/linux-surface/linux-surface/wiki/Compiling-the-Kernel-from-Source#for-systems-running-void-linux
 
 You should also read the [post-installation notes](#Post-Installation).
 

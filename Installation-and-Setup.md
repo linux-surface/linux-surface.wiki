@@ -348,8 +348,12 @@ rpm-ostree override replace ./*.rpm \
 	--remove kernel-core \
 	--remove kernel-modules \
 	--remove kernel-modules-extra \
+        --remove libwacom \
+        --remove libwacom-data \
 	--install kernel-surface \
-	--install iptsd
+	--install iptsd \
+        --install libwacom-surface \
+        --install libwacom-surface-data
 ```
 
 After that, you can install our secureboot key. This will import the key that the linux-surface

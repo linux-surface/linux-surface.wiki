@@ -37,4 +37,4 @@ echo -e "8250_dw\nsurface_hid_core\nsurface_hid\nsurface_aggregator_registry\nsu
 update-initramfs -u -k all
 ```
 
-It is important to remember that all manipulations to rebuild iniramfs and add surface modules are done on a system booted from the linux-surface kernel.
+It is important to remember that all manipulations to rebuild initramfs and add surface modules are done on a system booted from the linux-surface kernel.

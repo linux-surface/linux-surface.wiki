@@ -31,7 +31,7 @@ If you have successfully enabled your camera on a device not yet in this table, 
 | Surface Laptop 5 		| (USB/UVC)	| ?	 	| N/A		|  ?	 	|
 | Surface Laptop Studio 	| (USB/UVC)	| ?	 	| N/A		|  ? 		|
 
-**The Surface Pro 7 and the Surface Book 3 uses an IPU4 which can not be supported at this time**
+**The Surface Pro 7, Surface Laptop 3 (Intel) and the Surface Book 3 use an IPU4 which can not be supported at this time**
 
 # Kernel Support
 

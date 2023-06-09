@@ -282,7 +282,7 @@ However, if the default kernel has a higher version than the surface kernel it w
 override the surface kernel and get booted by default. You can use a systemd path unit to
 fix this.
 See [contrib/fedora-default-kernel](https://github.com/linux-surface/linux-surface/tree/master/contrib/fedora-default-kernel) for instructions.
-This will monitor /boot for any changes made by upgrades and set the default kernel for booting to the linux-surface kernel in that event. 
+This will monitor `/boot` for any changes made by upgrades and set the default kernel for booting to the linux-surface kernel in that event. 
 
 To make sure the linux-surface kernel is booted the next time you reboot, run:
 ```bash 

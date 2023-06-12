@@ -281,12 +281,16 @@ GRUB will pick up the kernel by default, you don't need to update the bootloader
 However, if the default kernel has a higher version than the surface kernel it will
 override the surface kernel and get booted by default. You can use a systemd path unit to
 fix this.
-See [contrib/fedora-default-kernel](https://github.com/linux-surface/linux-surface/tree/master/contrib/fedora-default-kernel) for instructions.
+We've included such a unit with the latest Fedora kernel packages (v6.3.6 and later).
+To enable it, simply run
+```bash
+sudo systemctl enable --now linux-surface-default-kernel.path
+```
 This will monitor `/boot` for any changes made by upgrades and set the default kernel for booting to the linux-surface kernel in that event. 
 
 To make sure the linux-surface kernel is booted the next time you reboot, run:
 ```bash 
-sudo grubby --set-default /boot/vmlinuz*surface*
+sudo linux-surface-default-kernel.sh
 ```
 
 Finally, reboot your system and you should boot into the linux-surface kernel. Please make sure

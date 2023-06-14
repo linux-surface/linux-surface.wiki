@@ -97,6 +97,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Battery Status   | ✓    | ✓⁸    | ✓⁹    | ✓⁹    |
 |Performance Modes| ❌    | ✓⁸    | ✓⁹    | ✓⁹    |
 |Dedicated GPU    | ✓¹   | ✓⁹    | ✓⁹    | ✓     |
+|Clipboard Detachment| ?  |   ✓²² |   ✓²² | N/A | 
 |Cameras          | ¹⁰   | ¹⁰    | ❌     | ✓     |
 
 
@@ -138,6 +139,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ¹⁹ For Intel 12th generation devices that has problem that seem to be affected across that Intel generation of Surface devices, see device specified and "Intel 12th Generation Devices Issues" wiki page for more information.
 * ²⁰ Requires linux-surface kernel >=6.0.8-3
 * ²¹ s0ix performance is poor on Runtime Screen Off (tested by [S0ixSelftestTool](https://github.com/intel/S0ixSelftestTool))
+* ²² Visit your device's wiki page for more details
 
 ## Features provided by the Surface Aggregator Module
 

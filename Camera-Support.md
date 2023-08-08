@@ -68,13 +68,13 @@ Some flavours of Linux have repositories containing versions of libcamera, which
 It has been reported that, on Fedora 36, as long as you have linux-surface kernel 5.18 or newer installed, you should be able to install libcamera components via `dnf`:
 
 ```
-sudo dnf install libcamera libcamera-tools libcamera-qcam libcamera-gstreamer libcamera-ipa
+sudo dnf install libcamera libcamera-tools libcamera-qcam libcamera-gstreamer libcamera-ipa pipewire-plugin-libcamera
 ```
 
 If you're using an immutable variant of Fedora (Silverblue, Kinoite,Sericea, etc), you should use `rpm-ostree`:
 
 ```
-rpm-ostree install libcamera libcamera-tools libcamera-qcam libcamera-gstreamer libcamera-ipa
+rpm-ostree install libcamera libcamera-tools libcamera-qcam libcamera-gstreamer libcamera-ipa pipewire-plugin-libcamera
 ```
 
 #### Arch Linux

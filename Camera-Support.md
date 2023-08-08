@@ -178,6 +178,9 @@ and running qcam should (all being well) get you a view of the video capture.
 
 Cheese uses Gstreamer to read from cameras, and should work as long as the gstreamer libcamerasrc plugin is correctly built and installed.
 
+## Firefox
+Since version 116, Firefox added experimental support to pipewire camera. Navigate to `about:config`, enable `media.webrtc.camera.allow-pipewire` and restard Firefox. Make sure the plugin `pipewire-plugin-libcamera` is installed in your distribution.
+
 ## GStreamer Loopback Device for other Applications
 
 Right now only applications using libcamera (directly or indirectly, e.g. via the gstreamer plugin) are supported.

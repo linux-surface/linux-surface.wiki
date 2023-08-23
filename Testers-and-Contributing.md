@@ -44,6 +44,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [zavon](https://github.com/Zavon) | Surface Pro 9 (13.5"/i7) | Arch Linux | i3 |
 | [Tyler-Italiano](https://github.com/Tyler-Italiano) | Surface Go 3 | Fedora | Gnome |
 | [PhilDevProg](https://github.com/PhilDevProg) | Surface Go 3 (i3/8GB/128GB) | Fedora | GNOME |
+| [Dinnerboard](https://github.com/Dinnerboard) | Surface Go 3 (Pentium/8GB/128GB) | Ubuntu22.04.2 LTS |
 
 ### Support for new Devices
 

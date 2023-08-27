@@ -93,22 +93,6 @@ The recommended route uses package repositories:
 
 ### Debian / Ubuntu
 
-#### Using extrepo
-
-Starting with Debian Bookworm, you can install the `extrepo` and `extrepo-data` package via apt. Then you can enable the surface-linux repo like this:
-
-```bash
-sudo extrepo enable surface-linux && sudo apt update
-```
-
-After running this command, continue with installing the surface kernel and its dependencies, as explained in the manual setup guide below.
-
-**Please note that the extrepo integration is not maintained by the linux-surface maintainers!**
-
-If you encounter issues with the repository that extrepo sets up, please remove it by running `sudo extrepo disable surface-linux` and try following the manual guide first. If that fixes it, please report the issue to extrepo and **NOT** to linux-surface. If it doesn't, it is an issue on our side. In that case, do **NOT** report the issue to extrepo, report it to linux-surface.
-
-#### Manually installing the repository
-
 First you need to import the keys we use to sign packages.
 
 ```bash

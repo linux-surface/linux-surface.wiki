@@ -1,7 +1,3 @@
-## Type Cover Keyboard and Touchpad
-
-Currently the upstream kernel does not support Type Cover out of the box. If your Type Cover isn't working, you'll need an external set of keyboard and mouse to complete the setup and install linux-surface kernel to make them work.
-
 ## Enable 120Hz and Solve Screen Flickering
 
 By default, it seems that the upstream kernel (which based by many Linux distribution's kernel and linux-surface kernel) have implement something that change into this behaviour. (see [#905 comment](https://github.com/linux-surface/linux-surface/issues/905#issuecomment-1221305822))

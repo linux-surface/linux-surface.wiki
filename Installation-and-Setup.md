@@ -128,8 +128,9 @@ sudo apt install linux-surface-secureboot-mok
 ```
 This package will print instructions to the terminal.
 In case you missed those: It will ask you to reboot.
-Then, upon reboot, a blue menu should pop up, asking you whether you want to enroll the key.
+Then, upon reboot, a blue menu (MokManager) should pop up, asking you whether you want to enroll the key.
 Confirm with `ok`/`yes` and when asked for a password enter `surface`.
+Note that MokManager expects a QWERTY keyboard layout, you may need to adjust your input accordingly.
 In case you missed the menu or accidentally chose the wrong options, you can uninstall (fully) and then reinstall the package and reboot to trigger the menu again. 
 
 Note that this will only work if your Debian derivative supports secure boot out-of-the-box.

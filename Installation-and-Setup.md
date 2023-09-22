@@ -11,6 +11,8 @@ of the following repositories:
 - NixOS
   - https://github.com/NixOS/nixos-hardware for general instructions and [nixos-hardware/microsoft/surface](https://github.com/NixOS/nixos-hardware/blob/master/microsoft/surface/README.md) for the surface patches
   - https://github.com/hpfr/system/blob/2e5b3b967b0436203d7add6adbd6b6f55e87cf3c/hosts/linux-surface.nix
+  - As of 2023-06-17, the nixos-hardware overlay [probably won't work](https://github.com/linux-surface/linux-surface/issues/1190). However, you can specify your own kernel build in `configuration.nix`, see the example https://github.com/NixOS/nixpkgs/issues/240612#issuecomment-1635859341. 
+  - Beware that building takes quite a few hours, and until you fix the thermal management, the SP7 spends a lot of time at 0.2GHz due to short bouts at 3.7GHz. The build will go smoother if you cap it at 2GHz with `cpupower frequency-set -u 2GHz`.
 - Void Linux
   - https://github.com/linux-surface/linux-surface/wiki/Compiling-the-Kernel-from-Source#for-systems-running-void-linux
 

@@ -161,11 +161,14 @@ curl -s https://raw.githubusercontent.com/linux-surface/linux-surface/master/pkg
     | sudo pacman-key --add -
 ```
 
-It is recommended to check and verify the fingerprint of the key and then locally sign it.
+It is recommended to check and verify the fingerprint of the key.
 
 ```bash
 sudo pacman-key --finger 56C464BAAC421453
 ```
+
+Finally, you must locally sign the imported key.
+
 ```bash
 sudo pacman-key --lsign-key 56C464BAAC421453
 ```

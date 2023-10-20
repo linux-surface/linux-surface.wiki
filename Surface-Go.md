@@ -50,4 +50,7 @@ https://github.com/linux-surface/linux-surface/wiki/Surface-Go-2#dual-booting-li
 
 If you are using a USB-A memory stick as the installation media for your initial operating system installation, and a USB-C hub with multiple USB-A ports, you may need to try different USB-A ports on your hub before you find one which is recognized by the Surface Go at pre-boot stage, to allow you to boot from it.
 
+### Trouble booting from USB drive?
+Sometimes regardless of the USB flash drive working in other machines and your surface UEFI options set to boot from USB, it just won't recognize it. One solution that works is to use GParted to wipe your drive and format it to FAT32, then mount it and use UNetbootin to copy the installation ISO to the drive. I believe the issue is that the surface doesn't read non-FAT32 formatted drives. It specifically didn't work with an ISO9960 drive (a copy of the an ISO file). 
+
 [1] https://github.com/jakeday/linux-surface/issues/554#issuecomment-682290246

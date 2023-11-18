@@ -44,6 +44,7 @@
   - [[Marvell 88W8897 quirks|Marvell-88W8897-quirks]]
   - [[UEFI|UEFI]]
   - [[Systemd]]
+  -[[Thermald setup and configuration]]
 - [[Known Issues / FAQ|Known-Issues-and-FAQ]]
 - [[Links and Associated Projects|Links-and-Associated-Projects]]
 - [[Testers and Contributing|Testers-and-Contributing]]

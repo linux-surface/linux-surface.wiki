@@ -4,7 +4,7 @@ This is a bug in APT, which mangles certain redirect URLs issued by GitHub's CDN
 The easiest solution is for you to update your distribution to a newer release.
 Anything based on Ubuntu 21.04 and above (or comparable Debian versions) should work. 
 
-Alternatively, a workaround can be found in https://github.com/linux-surface/linux-surface/issues/625.
+Alternatively, a workaround can be found in https://github.com/linux-surface/linux-surface/issues/625#issuecomment-1843506675.
 In essence, this requires you to install a patched APT version via:
 ```sh
 sudo add-apt-repository ppa:gpxbv/apt-urlfix

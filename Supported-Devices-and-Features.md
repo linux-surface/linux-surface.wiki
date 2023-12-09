@@ -78,48 +78,48 @@ Not all features are supported equally on all devices. Please check the dedicate
 
 ### Surface Books and Surface Laptop Studio
 
-|**Hardware**     |**SB**|**SB2**|**SB3**|**SLS**|
-|:---------------:|:----:|:-----:|:-----:|:-----:|
-|Keyboard         | ✓    | ✓     | ✓⁹    | ✓⁹    |
-|Touchpad         | ✓    | ✓     | ✓⁹    | ✓¹²   |
-|Tablet Mode      | ✓    | ✓     | ✓     | ✓¹⁶   |
-|Touchscreen      | ✓¹   | ✓¹    | ✓¹    | ✓¹    |
-|Pen              | ✓¹   | ✓¹    | ✓¹    | ✓¹    |
-|WiFi             | ✓    | ✓     | ✓     | ✓     |
-|Bluetooth        | ✓¹⁵  | ✓¹⁵   | ✓     | ✓     |
-|Speakers         | ✓    | ✓     | ✓     | ✓     |
-|Buttons          | ✓    | ✓     | ✓     | ✓     |
-|SD Card Reader   | ✓    | ✓     | ✓     | N/A   |
-|Suspend          | ✓    | ✓     | ✓     | ✓     |
-|Hibernate        | ✓    | ✓     | ✓     | ✓     |
-|S0ix ³           | ?    | ✓¹    | ?     | ✓     |
-|Sensors          | ✓    | ✓     | ?     | ✓     |
-|Battery Status   | ✓    | ✓⁸    | ✓⁹    | ✓⁹    |
-|Performance Modes| ❌    | ✓⁸    | ✓⁹    | ✓⁹    |
-|Dedicated GPU    | ✓¹   | ✓⁹    | ✓⁹    | ✓     |
-|Clipboard Detachment| ?  |   ✓²² |   ✓²² | N/A | 
-|Cameras          | ¹⁰   | ¹⁰    | ❌     | ✓     |
+|**Hardware**        |**SB**|**SB2**|**SB3**|**SLS1**|**SLS2**|
+|:------------------:|:----:|:-----:|:-----:|:------:|:------:|
+|Keyboard            | ✓    | ✓     | ✓⁹    | ✓⁹     | ✓      |
+|Touchpad            | ✓    | ✓     | ✓⁹    | ✓¹²    | ❌      |
+|Tablet Mode         | ✓    | ✓     | ✓     | ✓¹⁶    | ✓      |
+|Touchscreen         | ✓¹   | ✓¹    | ✓¹    | ✓¹     | ?      |
+|Pen                 | ✓¹   | ✓¹    | ✓¹    | ✓¹     | ?      |
+|WiFi                | ✓    | ✓     | ✓     | ✓      | ?      |
+|Bluetooth           | ✓¹⁵  | ✓¹⁵   | ✓     | ✓      | ?      |
+|Speakers            | ✓    | ✓     | ✓     | ✓      | ?      |
+|Buttons             | ✓    | ✓     | ✓     | ✓      | ?      |
+|SD Card Reader      | ✓    | ✓     | ✓     | N/A    | N/A    |
+|Suspend             | ✓    | ✓     | ✓     | ✓      | ?      |
+|Hibernate           | ✓    | ✓     | ✓     | ✓      | ?      |
+|S0ix ³              | ?    | ✓¹    | ?     | ✓      | ?      |
+|Sensors             | ✓    | ✓     | ?     | ✓      | ?      |
+|Battery Status      | ✓    | ✓⁸    | ✓⁹    | ✓⁹     | ?      |
+|Performance Modes   | ❌    | ✓⁸    | ✓⁹    | ✓⁹     | ✓      |
+|Dedicated GPU       | ✓¹   | ✓⁹    | ✓⁹    | ✓      | ?      |
+|Clipboard Detachment| ?    | ✓²²   | ✓²²   | N/A    | N/A    | 
+|Cameras             | ¹⁰   | ¹⁰    | ❌     | ✓      | ?      |
 
 
 ### Surface Laptops
 
-|**Hardware**     |**SL**|**SL2**|**SL3(A)**|**SL3(I)**|**SL4(A)** |**SL4(I)**|**SL5¹⁹**|**SLG**|**SLG2**|**SLSE**|
-|:---------------:|:----:|:-----:|:--------:|:--------:|:---------:|:--------:|:-------:|:-----:|:------:|:------:|
-|Keyboard         | ✓⁹   | ✓⁹    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓²⁰     | ✓     | ✓      | ✓      |
-|Touchpad         | ✓⁹   | ✓⁹    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓²⁰     | ✓     | ✓      | ✓      |
-|Touchscreen      | ✓¹   | ✓¹    | ❌        | ✓¹       | ❌         | ✓¹      | ✓¹     | ✓     | ✓      | N/A    |
-|Pen              | ✓¹   | ✓¹    | ❌        | ✓¹       | ❌         | ✓¹      | ✓¹     | N/A   | N/A    | N/A    |
-|WiFi             | ✓    | ✓     | ✓        | ✓        | ✓         | ✓        | ?     | ✓     | ✓      | ✓      |
-|Bluetooth        | ✓¹⁵  | ✓¹⁵   | ✓        | ✓        | ✓         | ✓        | ?     | ✓     | ✓      | ✓      |
-|Speakers         | ✓    | ✓     | ✓        | ✓        | ✓         | ✓        | ?     | ✓     | ✓      | ✓      |
-|Buttons          | ✓    | ✓     | ✓²       | ✓²       | ✓¹        | ✓¹       | ?     | ✓     | ✓      | ✓      |
-|Suspend          | ✓    | ✓     | ⁴        | ✓        | ?         | ?        | ¹⁹    | ✓     | ✓      | ✓      |
-|Hibernate        | ✓    | ✓     | ✓        | ✓        | ?         | ?        | ?     | ✓     | ✓      | ✓      |
-|S0ix³            | ✓    | ✓     | ✓        | ✓        | ✓¹¹       | ✓        | ?     | ✓     | ✓      | ?      |
-|Sensors          | ✓    | ✓     | ✓        | ❌        | ✓         | ?        | ?     | ✓     | ✓      | ✓      |
-|Battery Status   | ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓     | ✓⁹    | ✓¹⁸    | ✓      |
-|Performance Modes| ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓²⁰     | ✓⁹    | ✓¹⁸    | ?      |
-|Cameras          | ❌    | ❌     | ✓        | ✓        | ✓         | ✓        | ✓     | ✓     | ✓      | ✓      |
+|**Hardware**     |**SL**|**SL2**|**SL3(A)**|**SL3(I)**|**SL4(A)** |**SL4(I)**|**SL5¹⁹**|**SLG**|**SLG2**|**SLG3**|**SLSE**|
+|:---------------:|:----:|:-----:|:--------:|:--------:|:---------:|:--------:|:-------:|:-----:|:------:|:------:|:------:|
+|Keyboard         | ✓⁹   | ✓⁹    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓²⁰     | ✓     | ✓      | ✓      | ✓      |
+|Touchpad         | ✓⁹   | ✓⁹    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓²⁰     | ✓     | ✓      | ✓      | ✓      |
+|Touchscreen      | ✓¹   | ✓¹    | ❌        | ✓¹       | ❌         | ✓¹       | ✓¹      | ✓     | ✓      | ?      | N/A    |
+|Pen              | ✓¹   | ✓¹    | ❌        | ✓¹       | ❌         | ✓¹       | ✓¹      | N/A   | N/A    | ?      | N/A    |
+|WiFi             | ✓    | ✓     | ✓        | ✓        | ✓         | ✓        | ?       | ✓     | ✓      | ?      | ✓      |
+|Bluetooth        | ✓¹⁵  | ✓¹⁵   | ✓        | ✓        | ✓         | ✓        | ?       | ✓     | ✓      | ?      | ✓      |
+|Speakers         | ✓    | ✓     | ✓        | ✓        | ✓         | ✓        | ?       | ✓     | ✓      | ?      | ✓      |
+|Buttons          | ✓    | ✓     | ✓²       | ✓²       | ✓¹        | ✓¹       | ?       | ✓     | ✓      | ?      | ✓      |
+|Suspend          | ✓    | ✓     | ⁴        | ✓        | ?         | ?        | ¹⁹      | ✓     | ✓      | ?      | ✓      |
+|Hibernate        | ✓    | ✓     | ✓        | ✓        | ?         | ?        | ?       | ✓     | ✓      | ?      | ✓      |
+|S0ix³            | ✓    | ✓     | ✓        | ✓        | ✓¹¹       | ✓        | ?       | ✓     | ✓      | ?      | ?      |
+|Sensors          | ✓    | ✓     | ✓        | ❌        | ✓         | ?        | ?       | ✓     | ✓      | ?      | ✓      |
+|Battery Status   | ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓       | ✓⁹    | ✓¹⁸    | ✓      | ✓      |
+|Performance Modes| ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓²⁰     | ✓⁹    | ✓¹⁸    | ✓      | ?      |
+|Cameras          | ❌    | ❌     | ✓        | ✓        | ✓         | ✓        | ✓       | ✓     | ✓      | ?      | ✓      |
 
 * ¹ Requires linux-surface kernel
 * ² Requires linux 5.4+ (including ubuntu 20.04+ (Not sure what Linux version earlier versions of Ubuntu use))

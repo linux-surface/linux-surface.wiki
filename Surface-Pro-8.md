@@ -1,3 +1,6 @@
+## grub Issues with UEFI
+On the Surface Pro 8 it may be necessary to downgrade the UEFI version before installing distributions that use grub to boot (e.g., Ubuntu, Fedora). If you only see a Windows logo when trying to boot, you are probably affected. Distributions that use systemd-boot (e.g., Arch, Manjaro) are not affected. For detailed information, see issue #1179.
+
 ## Enable 120Hz and Solve Screen Flickering
 
 By default, it seems that the upstream kernel (which based by many Linux distribution's kernel and linux-surface kernel) have implement something that change into this behaviour. (see [#905 comment](https://github.com/linux-surface/linux-surface/issues/905#issuecomment-1221305822))

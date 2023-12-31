@@ -117,8 +117,8 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Hibernate        | ✓    | ✓     | ✓        | ✓        | ?         | ?        | ?       | ✓     | ✓      | ✓      | ✓      |
 |S0ix³            | ✓    | ✓     | ✓        | ✓        | ✓¹¹       | ✓        | ?       | ✓     | ✓      | ✓      | ?      |
 |Sensors          | ✓    | ✓     | ✓        | ❌        | ✓         | ?        | ?       | ✓     | ✓      | ✓      | ✓      |
-|Battery Status   | ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓       | ✓⁹    | ✓¹⁸    | ✓¹     | ✓      |
-|Performance Modes| ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓²⁰     | ✓⁹    | ✓¹⁸    | ✓      | ?      |
+|Battery Status   | ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓       | ✓⁹    | ✓¹⁸    | ✓¹⁸     | ✓      |
+|Performance Modes| ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓²⁰     | ✓⁹    | ✓¹⁸    | ✓¹⁸     | ?      |
 |Cameras          | ❌    | ❌     | ✓        | ✓        | ✓         | ✓        | ✓       | ✓     | ✓      | ✓      | ✓      |
 
 * ¹ Requires linux-surface kernel

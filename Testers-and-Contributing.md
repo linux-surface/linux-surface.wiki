@@ -45,6 +45,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [Tyler-Italiano](https://github.com/Tyler-Italiano) | Surface Go 3 | Fedora | Gnome |
 | [PhilDevProg](https://github.com/PhilDevProg) | Surface Go 3 (i3/8GB/128GB) | Fedora | GNOME |
 | [Dinnerboard](https://github.com/Dinnerboard) | Surface Go 3 (Pentium/8GB/128GB) | Ubuntu22.04.2 LTS | GNOME |
+| [wtfcxt](https://github.com/wtfcxt) | Surface Laptop Go 3 (8GB/256GB) | Ubuntu 23.10 | GNOME (Wayland) |
 
 ### Support for new Devices
 

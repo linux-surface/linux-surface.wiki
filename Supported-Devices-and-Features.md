@@ -107,11 +107,11 @@ Not all features are supported equally on all devices. Please check the dedicate
 |:---------------:|:----:|:-----:|:--------:|:--------:|:---------:|:--------:|:-------:|:-----:|:------:|:------:|:------:|
 |Keyboard         | ✓⁹   | ✓⁹    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓²⁰     | ✓     | ✓      | ✓      | ✓      |
 |Touchpad         | ✓⁹   | ✓⁹    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓²⁰     | ✓     | ✓      | ✓      | ✓      |
-|Touchscreen      | ✓¹   | ✓¹    | ❌        | ✓¹       | ❌         | ✓¹       | ✓¹      | ✓     | ✓      | ?      | N/A    |
-|Pen              | ✓¹   | ✓¹    | ❌        | ✓¹       | ❌         | ✓¹       | ✓¹      | N/A   | N/A    | ?      | N/A    |
-|WiFi             | ✓    | ✓     | ✓        | ✓        | ✓         | ✓        | ?       | ✓     | ✓      | ?      | ✓      |
-|Bluetooth        | ✓¹⁵  | ✓¹⁵   | ✓        | ✓        | ✓         | ✓        | ?       | ✓     | ✓      | ?      | ✓      |
-|Speakers         | ✓    | ✓     | ✓        | ✓        | ✓         | ✓        | ?       | ✓     | ✓      | ?      | ✓      |
+|Touchscreen      | ✓¹   | ✓¹    | ❌        | ✓¹       | ❌         | ✓¹       | ✓¹      | ✓     | ✓      | ✓      | N/A    |
+|Pen              | ✓¹   | ✓¹    | ❌        | ✓¹       | ❌         | ✓¹       | ✓¹      | N/A   | N/A    | N/A    | N/A    |
+|WiFi             | ✓    | ✓     | ✓        | ✓        | ✓         | ✓        | ?       | ✓     | ✓      | ✓      | ✓      |
+|Bluetooth        | ✓¹⁵  | ✓¹⁵   | ✓        | ✓        | ✓         | ✓        | ?       | ✓     | ✓      | ✓      | ✓      |
+|Speakers         | ✓    | ✓     | ✓        | ✓        | ✓         | ✓        | ?       | ✓     | ✓      | ✓      | ✓      |
 |Buttons          | ✓    | ✓     | ✓²       | ✓²       | ✓¹        | ✓¹       | ?       | ✓     | ✓      | ?      | ✓      |
 |Suspend          | ✓    | ✓     | ⁴        | ✓        | ?         | ?        | ¹⁹      | ✓     | ✓      | ?      | ✓      |
 |Hibernate        | ✓    | ✓     | ✓        | ✓        | ?         | ?        | ?       | ✓     | ✓      | ?      | ✓      |
@@ -119,7 +119,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Sensors          | ✓    | ✓     | ✓        | ❌        | ✓         | ?        | ?       | ✓     | ✓      | ?      | ✓      |
 |Battery Status   | ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓       | ✓⁹    | ✓¹⁸    | ✓      | ✓      |
 |Performance Modes| ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓²⁰     | ✓⁹    | ✓¹⁸    | ✓      | ?      |
-|Cameras          | ❌    | ❌     | ✓        | ✓        | ✓         | ✓        | ✓       | ✓     | ✓      | ?      | ✓      |
+|Cameras          | ❌    | ❌     | ✓        | ✓        | ✓         | ✓        | ✓       | ✓     | ✓      | ✓      | ✓      |
 
 * ¹ Requires linux-surface kernel
 * ² Requires linux 5.4+ (including ubuntu 20.04+ (Not sure what Linux version earlier versions of Ubuntu use))

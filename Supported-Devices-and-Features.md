@@ -112,11 +112,11 @@ Not all features are supported equally on all devices. Please check the dedicate
 |WiFi             | ✓    | ✓     | ✓        | ✓        | ✓         | ✓        | ?       | ✓     | ✓      | ✓      | ✓      |
 |Bluetooth        | ✓¹⁵  | ✓¹⁵   | ✓        | ✓        | ✓         | ✓        | ?       | ✓     | ✓      | ✓      | ✓      |
 |Speakers         | ✓    | ✓     | ✓        | ✓        | ✓         | ✓        | ?       | ✓     | ✓      | ✓      | ✓      |
-|Buttons          | ✓    | ✓     | ✓²       | ✓²       | ✓¹        | ✓¹       | ?       | ✓     | ✓      | ?      | ✓      |
-|Suspend          | ✓    | ✓     | ⁴        | ✓        | ?         | ?        | ¹⁹      | ✓     | ✓      | ?      | ✓      |
-|Hibernate        | ✓    | ✓     | ✓        | ✓        | ?         | ?        | ?       | ✓     | ✓      | ?      | ✓      |
+|Buttons          | ✓    | ✓     | ✓²       | ✓²       | ✓¹        | ✓¹       | ?       | ✓     | ✓      | ✓      | ✓      |
+|Suspend          | ✓    | ✓     | ⁴        | ✓        | ?         | ?        | ¹⁹      | ✓     | ✓      | ✓      | ✓      |
+|Hibernate        | ✓    | ✓     | ✓        | ✓        | ?         | ?        | ?       | ✓     | ✓      | ✓      | ✓      |
 |S0ix³            | ✓    | ✓     | ✓        | ✓        | ✓¹¹       | ✓        | ?       | ✓     | ✓      | ?      | ?      |
-|Sensors          | ✓    | ✓     | ✓        | ❌        | ✓         | ?        | ?       | ✓     | ✓      | ?      | ✓      |
+|Sensors          | ✓    | ✓     | ✓        | ❌        | ✓         | ?        | ?       | ✓     | ✓      | ✓      | ✓      |
 |Battery Status   | ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓       | ✓⁹    | ✓¹⁸    | ✓¹     | ✓      |
 |Performance Modes| ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓²⁰     | ✓⁹    | ✓¹⁸    | ✓      | ?      |
 |Cameras          | ❌    | ❌     | ✓        | ✓        | ✓         | ✓        | ✓       | ✓     | ✓      | ✓      | ✓      |

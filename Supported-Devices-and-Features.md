@@ -31,6 +31,7 @@ Unknown/Data needed:
 - [[Surface Studio 1|Surface-Studio]]
 - [[Surface Studio 2|Surface-Studio-2]]
 - [[Surface Studio 2+|Surface-Studio-2p]]
+- [[Surface Go 4|Surface-Go-4]] (SGO4)
 
 Unsupported:
 - Surface RT 1, Surface RT 2 (See [Open Surface RT]( https://openrt.gitbook.io/open-surfacert/) instead.)

@@ -110,9 +110,9 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Touchpad         | ✓⁹   | ✓⁹    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓²⁰     | ✓     | ✓      | ✓      | ✓      |
 |Touchscreen      | ✓¹   | ✓¹    | ❌        | ✓¹       | ❌         | ✓¹       | ✓¹      | ✓     | ✓      | ✓      | N/A    |
 |Pen              | ✓¹   | ✓¹    | ❌        | ✓¹       | ❌         | ✓¹       | ✓¹      | N/A   | N/A    | N/A    | N/A    |
-|WiFi             | ✓    | ✓     | ✓        | ✓        | ✓         | ✓        | ?       | ✓     | ✓      | ✓      | ✓      |
-|Bluetooth        | ✓¹⁵  | ✓¹⁵   | ✓        | ✓        | ✓         | ✓        | ?       | ✓     | ✓      | ✓      | ✓      |
-|Speakers         | ✓    | ✓     | ✓        | ✓        | ✓         | ✓        | ?       | ✓     | ✓      | ✓      | ✓      |
+|WiFi             | ✓    | ✓     | ✓        | ✓        | ✓         | ✓        | ✓       | ✓     | ✓      | ✓      | ✓      |
+|Bluetooth        | ✓¹⁵  | ✓¹⁵   | ✓        | ✓        | ✓         | ✓        | ✓       | ✓     | ✓      | ✓      | ✓      |
+|Speakers         | ✓    | ✓     | ✓        | ✓        | ✓         | ✓        | ✓       | ✓     | ✓      | ✓      | ✓      |
 |Buttons          | ✓    | ✓     | ✓²       | ✓²       | ✓¹        | ✓¹       | ?       | ✓     | ✓      | ✓      | ✓      |
 |Suspend          | ✓    | ✓     | ⁴        | ✓        | ?         | ?        | ¹⁹      | ✓     | ✓      | ✓      | ✓      |
 |Hibernate        | ✓    | ✓     | ✓        | ✓        | ?         | ?        | ?       | ✓     | ✓      | ✓      | ✓      |

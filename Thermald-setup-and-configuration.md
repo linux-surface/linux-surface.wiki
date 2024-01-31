@@ -94,7 +94,7 @@ download `example_thermal-conf.txt` , rename it to `thermal-conf.xml` then copy 
 then open it:
 `sudo nano /etc/thermald/thermal-conf.xml` you can replace `nano` with any other text editors.
 
-explanation:
+## explanation:
 `<Preference>QUIET|PERFORMANCE</Preference>` use quiet for passive cooling and performance if you can freely control cooling fan.
 `<Name>Example Platform Name</Name>` write any name you want inside.
 
@@ -107,10 +107,11 @@ after `<ThermalSensors>` you can list the thermal sensors that is needed for the
     <ThermalSensor>
 information for sensor 2
     <ThermalSensor>
+<ThermalSensors>
 ```
 this way you can list may sensors.
 
-` <Type>example_sensor_1</Type>` enter the word after the index (like: hwmon, acpitz,etc) or name it.
+` <Type>example_sensor_1</Type>` give the sensor a name.
 
 `<Path>/some_path</Path>` enter the path for the sensor example:`<Path>/sys/class/hwmon/hwmon5/temp3_input</Path>`
 
@@ -125,6 +126,7 @@ info for zone 1
     <ThermalZone>
 info for zone 2
     <ThermalZone>
+<ThermalZones>
 ```
 `<Type>Example Zone type</Type>` name the zone.
 

@@ -45,6 +45,7 @@
   - [[UEFI|UEFI]]
   - [[Systemd]]
   - [[Thermald setup and configuration]]
+  - [[Low-End gaming on surface pro go lineup]]
 - [[Known Issues / FAQ|Known-Issues-and-FAQ]]
 - [[Links and Associated Projects|Links-and-Associated-Projects]]
 - [[Testers and Contributing|Testers-and-Contributing]]

@@ -134,9 +134,11 @@ end=powerprofilesctl set balanced
 ; Timeout for scripts (seconds). Scripts will be killed if they do not complete within this time.
 script_timeout=15
 ```
+this config is optimized by disabling features and reduce pulling rate, in addition to power configuration control.
+
 **note:** if you use KDE or Gnome then you are good to go. if you dont, then check that your desktop environment support powerdevel, if not:
 
-if the DE has its own power manager or doesn,t use then you need to change the last few lines,nameingly:
+if the DE has its own power manager or doesn,t use any power management app then you need to change the last few lines,nameingly:
 `sleep 10 && powerprofilesctl set power-saver` and `powerprofilesctl set balanced`. delete them or edit them accordingly.
 
 more information about powerdevel and others power managers can be found [here](https://wiki.archlinux.org/title/Power_management):

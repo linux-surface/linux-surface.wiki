@@ -18,13 +18,13 @@ this section will help getting longer play time while keeping device temperature
 
 using GOverlay go to performance tab, then change VSYNC options:
 
-for Vulkan set to on
+for Vulkan set to `on`
 
-for OpenGL set to -N-
+for OpenGL set to `-N-`
 
    then in frame limiter section:
 
-change FPS limit to custom, then write the desired FPS.
+change FPS limit to `custom`, then write the desired FPS.
 
 for the FPS aim for value between 20 and 30 FPS, 30 being more responsive and smooth and 20 being battery saving (but guttry) with 24 being recommended. less than 20 is not recommended.
 
@@ -136,7 +136,7 @@ script_timeout=15
 ```
 this config is optimized by disabling features and reduce pulling rate, in addition to power configuration control.
 
-**note:** if you use KDE or Gnome then you are good to go. if you dont, then check that your desktop environment support powerdevel, if not:
+**note:** if you use KDE or Gnome then you are good to go. if you dont, then check that your desktop environment support powerprofileselect, if not:
 
 if the DE has its own power manager or doesn,t use any power management app then you need to change the last few lines,nameingly:
 `sleep 10 && powerprofilesctl set power-saver` and `powerprofilesctl set balanced`. delete them or edit them accordingly.
@@ -150,3 +150,6 @@ it is useful to monitor battery discharge, estimated remaining time, battery rem
 
 until now,INTEL integrated GPU information are not supported. you can use `intel-gpu-top`by command in terminal `sudo intel_gpu_top`
 
+# troubleshooting:
+## audio cracking:
+this is due to low CPU clock and relatively high load, to solve this we increase latency using `PULSE_LATENCY_MSEC=75` where 75 is latency amount (can be increased).

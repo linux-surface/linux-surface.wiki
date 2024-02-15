@@ -11,6 +11,7 @@ Devices supported by linux-surface:
 - [[Surface Laptop 5|Surface-Laptop-5]] (SL5)
 - [[Surface Laptop Go 1|Surface-Laptop-Go]] (SLG1)
 - [[Surface Laptop Go 2|Surface-Laptop-Go-2]] (SLG2)
+- [[Surface Laptop Go 3|Surface-Laptop-Go-3]] (SLG3)
 - [[Surface Laptop SE|Surface-Laptop-SE]] (SLSE)
 - [[Surface Go 1|Surface-Go]] (SGO1)
 - [[Surface Go 2|Surface-Go-2]] (SGO2)

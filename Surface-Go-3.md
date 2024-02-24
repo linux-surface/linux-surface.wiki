@@ -25,7 +25,8 @@ If you are using the detachable keyboard, and a single tap isn't working, see [h
 To enable the LTE modem, follow the [instructions from the Go 2 wiki page](https://github.com/linux-surface/linux-surface/wiki/Surface-Go-2#enabling-the-lte-modem). For bidirectional SMS-capability, depending on your Distro and use-case, you might want to install ModemManager GUI (tested on Fedora 36, i3 8gb) (mmcli btw. worked only for receiving).
 
 There are minor modifications in the Surface Go 3 modem setup compared to the Surface Go 2. The accurate script is as follows.
-`#!/usr/bin/bash
+``` sh
+#!/usr/bin/bash
 
 echo 16383 | tee /sys/bus/usb/devices/2-3/2-3:1.0/net/wwan0/cdc_ncm/rx_max
 echo 16383 | tee /sys/bus/usb/devices/2-3/2-3:1.0/net/wwan0/cdc_ncm/tx_max
@@ -33,4 +34,5 @@ echo 16383 | tee /sys/bus/usb/devices/2-3/2-3:1.0/net/wwan0/cdc_ncm/tx_max
 echo 16384 | tee /sys/bus/usb/devices/2-3/2-3:1.0/net/wwan0/cdc_ncm/rx_max
 echo 16384 | tee /sys/bus/usb/devices/2-3/2-3:1.0/net/wwan0/cdc_ncm/tx_max
 
-systemctl restart ModemManager`
+systemctl restart ModemManager
+```

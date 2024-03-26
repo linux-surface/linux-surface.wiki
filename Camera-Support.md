@@ -27,7 +27,7 @@ If you have successfully enabled your camera on a device not yet in this table, 
 | Surface Laptop 2		| IPU3		| OV9734 🚫 	| N/A		|  OV7251 🚫 	|
 | Surface Laptop 3 (Intel)	| IPU4		| OV9734 🚫 	| N/A		|  OV7251 🚫 	|
 | Surface Laptop 3 (AMD)	| (USB/UVC)	| OV5693 ✅ 	| N/A		|  OV7251 ✅ 	|
-| Surface Laptop 4 		| (USB/UVC)	| ?	 	| N/A		|  ?	 	|
+| Surface Laptop 4 		| (USB/UVC)	| ✅	 	| N/A		|  ?	 	|
 | Surface Laptop 5 		| (USB/UVC)	| ?	 	| N/A		|  ?	 	|
 | Surface Laptop Studio 	| (USB/UVC)	| ?	 	| N/A		|  ? 		|
 

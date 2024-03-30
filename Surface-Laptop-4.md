@@ -116,4 +116,5 @@ See [Disk Encryption](https://github.com/linux-surface/linux-surface/wiki/Disk-E
 # Intel
 
 - `nomodeset` seems to aleviate [system instability](https://github.com/linux-surface/linux-surface/issues/538) but sacrifices significant video performance and [prevents brightness adjustments from being made](https://github.com/linux-surface/linux-surface/issues/535).
+- Adding `enable_guc=3` to the i915 kernel module options can lower power consumption by 1-2W (tested on Arch w/ kernel 6.8.2) 
 - [Wifi / networking may be unstable](https://github.com/linux-surface/linux-surface/issues/539).

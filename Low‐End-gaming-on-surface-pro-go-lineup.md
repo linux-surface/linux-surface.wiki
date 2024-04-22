@@ -143,6 +143,19 @@ if the DE has its own power manager or doesn,t use any power management app then
 
 more information about powerdevel and others power managers can be found [here](https://wiki.archlinux.org/title/Power_management):
 
+# stylus button remapping:
+it is possible to remap stylus button to right click as example thanks to [input_remapper](https://github.com/sezanzeb/input-remapper) .
+for an up-to-date installation and how-to-use follow instructions in `input_remapper` github repo.
+
+if you want to map only for games, then create an empty preset `empty` and the needed preset `main` as example.
+in steam under games launch options add `input-remapper-control --command start /home/yassen/.config/input-remapper-2/presets/IPTS/main.json`
+to auto load `empty` preset with gamemode add `input-remapper-control --command start /home/yassen/.config/input-remapper-2/presets/IPTS/empty.json` to `end` section in config file to be `end= powerprofilesctl set balanced && input-remapper-control --command start /home/yassen/.config/input-remapper-2/presets/IPTS/empty.json`
+## tips and tricks:
+* if the UI is laggy try debugging via typing `input-remapper-gtk -d` in terminal.
+* to map touch or stylus select `IPTS device` NOT `IPTS xxxx:xxxx touchscreen`.
+* when recording, an axis move might be recorded,after recording select the record and open the advanced tab to remove axis move.
+* if you want to repeat a mapping or got stylus movement issue, disable `release input` in advance tab.
+
 # Data monitoring:
 for data monitoring, you can use mangoHUD. and you can configure it using GOerlay.
 

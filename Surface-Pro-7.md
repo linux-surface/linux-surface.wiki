@@ -30,6 +30,10 @@ Example config file:
 
 Then run `sudo cpupower-gui profile balanced22` or select the profile in the GUI app instead. 
 
+### Using auto-cpufreq to get better battery life
+
+An alternative to `cpupower-gui` that you can use is [`auto-cpufreq`](https://github.com/AdnanHodzic/auto-cpufreq). It is an automatic CPU speed & power optimizer for Linux. It monitors the computer's battery state, CPU usage, CPU temperature, and system load to automatically adjust your CPU speed, CPU turbo mode, and power.
+
 ### Using surface-control to decrease fan noise (for models that come with a fan)
 
 Setting the surface profile to `balanced` prevents the fans from ramping up. Useful in combination with [cpupower-gui](https://github.com/vagnum08/cpupower-gui). See [surface-control](https://github.com/linux-surface/surface-control).

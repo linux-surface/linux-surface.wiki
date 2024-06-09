@@ -280,7 +280,7 @@ This will monitor `/boot` for any changes made by upgrades and set the default k
 
 To make sure the linux-surface kernel is booted the next time you reboot, run:
 ```bash 
-sudo linux-surface-default-watchdog.sh
+sudo linux-surface-default-watchdog.py
 ```
 
 Finally, reboot your system and you should boot into the linux-surface kernel. Please make sure

@@ -100,7 +100,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Battery Status      | ✓    | ✓⁸    | ✓⁹    | ✓⁹     | ?      |
 |Performance Modes   | ❌    | ✓⁸    | ✓⁹    | ✓⁹     | ✓      |
 |Dedicated GPU       | ✓¹   | ✓⁹    | ✓⁹    | ✓      | ?      |
-|Clipboard Detachment| ?    | ✓²²   | ✓²²   | N/A    | N/A    | 
+|Clipboard Detachment| ✓    | ✓²²   | ✓²²   | N/A    | N/A    | 
 |Cameras             | ¹⁰   | ¹⁰    | ❌     | ✓      | ?      |
 
 

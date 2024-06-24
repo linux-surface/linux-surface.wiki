@@ -37,7 +37,7 @@ via Windows Update. It should fix various hardware-level bugs.
 - If you are planning to use disk encryption (or have it set up already), make sure the required modules specified at [[this wiki page|Disk-Encryption]] are included in your initram.
   I.e. make sure that these modules are loaded when the disk encryption unlocking screen appears, or else you will be unable to unlock your drive because the keyboard won't work.
   - It is critical to proceed with the note below because some devices requires some extra configuration.
-  - See the "Disk Encryption" wiki only for configuring on after-installed system, you have to adapt instructions and do some extra tasks if you enable it from the installer system.
+  - See the [Disk Encryption wiki](https://github.com/linux-surface/linux-surface/wiki/Disk-Encryption) only for configuring on after-installed system, you have to adapt instructions and do some extra tasks if you enable it from the installer system.
   - If you decide to enable disk encryption later, you will have to do this step if you have not done so already.
 
 **Note:** Each device comes with its own set of quirks that need some tweaking. Visit the [[Hardware|Supported-Devices-and-Features]] page, and look at your device's wiki page to find more instructions. You may want to have a look at those before you start your installation process (and likely also afterwards).

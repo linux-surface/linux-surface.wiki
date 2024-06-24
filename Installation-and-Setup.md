@@ -342,11 +342,11 @@ you are actually using the right kernel by checking if the output of `uname -a` 
 
 There are three ways to install kernel:
 
-#### Method 1.openSUSE Software——[kernel-default](https://software.opensuse.org/package/kernel-default)
+#### Method 1: openSUSE Software——[kernel-default](https://software.opensuse.org/package/kernel-default)
 
  In distribution choose openSUSE Tumbleweed→Show community packages→find `home:TaivasJumala:Surface`→`1 Click Install`, then download run `kernel-default.ymp`.
 
-#### Method 2.Use zypper
+#### Method 2: Use zypper
 
 Add repo by URL:
 
@@ -360,7 +360,7 @@ Install the package:
 sudo zypper install -r 'Linux Surface (openSUSE_Tumbleweed)' kernel-default
 ```
 
-#### Method 3. Use OPI (OBS Package Install)
+#### Method 3: Use OPI (OBS Package Install)
 
 You can check its [Github Repo](https://github.com/openSUSE/opi) to learn how to use it, here we'll just quickly go through:
 

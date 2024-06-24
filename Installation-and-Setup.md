@@ -129,7 +129,7 @@ secureboot.
 sudo apt install linux-surface-secureboot-mok
 ```
 This package will print instructions to the terminal.
-In case you missed those: It will ask you to reboot.
+In case you missed those, it will ask you to reboot.
 Then, upon reboot, a blue menu (MokManager) should pop up, asking you whether you want to enroll the key.
 Confirm with `ok`/`yes` and when asked for a password enter `surface`.
 Note that MokManager expects a QWERTY keyboard layout, you may need to adjust your input accordingly.
@@ -208,7 +208,7 @@ This package will print instructions to the terminal.
 sudo pacman -S linux-surface-secureboot-mok
 ```
 
-In case you missed those: It will ask you to reboot.
+In case you missed those, it will ask you to reboot.
 Then, upon reboot, a blue menu should pop up, asking you whether you want to enroll the key.
 Confirm with `ok`/`yes` and when asked for a password enter `surface`.
 In case you missed the menu or accidentally chose the wrong options, you can uninstall (fully) and then reinstall the package and reboot to trigger the menu again. 
@@ -258,7 +258,7 @@ This package will print instructions to the terminal.
 ```bash
 sudo dnf install surface-secureboot
 ```
-In case you missed those: It will ask you to reboot.
+In case you missed those, it will ask you to reboot.
 Then, upon reboot, a blue menu should pop up, asking you whether you want to enroll the key.
 Confirm with `ok`/`yes` and when asked for a password enter `surface`.
 In case you missed the menu or accidentally chose the wrong options, you can uninstall (fully) and then reinstall the package and reboot to trigger the menu again. 
@@ -336,15 +336,15 @@ you are actually using the right kernel by checking if the output of `uname -a` 
 
 ### OpenSUSE Tumbleweed
 
-> This kernel maintained by [@Taivas Jumala](https://github.com/Taivasjumala) is under testing. If you encountered **openSUSE** dedicated package issues, you are welcomed to add a commont in [this](https://build.opensuse.org/package/show/home:TaivasJumala:Surface/kernel-source) page.
+> This kernel maintained by [@Taivas Jumala](https://github.com/Taivasjumala) is under testing. If you encountered **openSUSE** dedicated package issues, you are welcome to add a comment in [this](https://build.opensuse.org/package/show/home:TaivasJumala:Surface/kernel-source) page.
 > 
-> Open Build Service (OSC) is set to automatically build this kernel package  every time upstream ([kernel-source](https://build.opensuse.org/package/show/Kernel:stable/kernel-source)) make any changes to keep up updates.  However, the "linux-surface"" part of code is in `patches.addons`(You can read [this](https://build.opensuse.org/package/view_file/home:TaivasJumala:Surface/kernel-source/README.SUSE?expand=1) from line:385 to learn how our patches are added), normal updates should work fine, just be carefull to do a kernel update when there is a new [**"Announcements and updates"**](https://github.com/linux-surface/linux-surface/issues/96) because I may not apply those changes to our kernel that quickly. So it is highly recommended to subscribe that issue.
+> Open Build Service (OSC) is set to automatically build this kernel package  every time upstream ([kernel-source](https://build.opensuse.org/package/show/Kernel:stable/kernel-source)) make any changes to keep up updates.  However, the "linux-surface"" part of code is in `patches.addons`(You can read [this](https://build.opensuse.org/package/view_file/home:TaivasJumala:Surface/kernel-source/README.SUSE?expand=1) from line:385 to learn how our patches are added), normal updates should work fine, just be careful to do a kernel update when there is a new [**"Announcements and updates"**](https://github.com/linux-surface/linux-surface/issues/96) because I may not apply those changes to our kernel that quickly. So it is highly recommended to subscribe that issue.
 
 There are three ways to install kernel:
 
 #### Method 1.openSUSE Software——[kernel-default](https://software.opensuse.org/package/kernel-default)
 
- In distribution choose openSUSE Tumbleweed→Show commnity packages→find `home:TaivasJumala:Surface`→`1 Click Install`, then downloaed run `kernel-default.ymp`.
+ In distribution choose openSUSE Tumbleweed→Show community packages→find `home:TaivasJumala:Surface`→`1 Click Install`, then download run `kernel-default.ymp`.
 
 #### Method 2.Use zypper
 
@@ -378,9 +378,9 @@ opi kernel-default
 
 It will ask you to pick a number to decide which package you want install, chose the name that exactly matched, which should be `1`. Then pick number before `home:TaivasJumala:Surface !`.
 
-After installing, it will ask you wether to keep the repo, keep it for future updating. It's ok if you missed it, you can add it back use install method 2.
+After installing, it will ask you whether to keep the repo, keep it for future updating. It's ok if you missed it, you can add it back use install method 2.
 
-After install you may need to visit `yast` to config grub to ensure that you will use the new kernel, espacially when you set time out time in `0` and didn't change default boot kernel. It's recommended to **NOT** to uninstall the original kernel for safty, in case of an emergency situation you can still got a fine proper kernel.
+After install you may need to visit `yast` to config grub to ensure that you will use the new kernel, especially when you set time out time in `0` and didn't change default boot kernel. It's recommended to **NOT** to uninstall the original kernel for safety, in case of an emergency situation you can still got a fine proper kernel.
 
 **Secure boot** is supported for openSUSE, on your first reboot you will need to `Enroll MOK` and enter your root password.
 
@@ -443,7 +443,7 @@ If you want to use touchscreen gestures (touch scroll, pinch zoom etc), you'll n
   behave as if you've clicked at the point of a single touch, or mouse-button dragged when you single-finger drag.
 
 #### Firefox
-Firefox supports touch inputs by default if it runs on Wayland. If you are running a Wayland session, add `MOZ_ENABLE_WAYLAND=1` to `/etc/environment` (some distros do this by default). If you are running an X11 session, you can use `MOZ_USE_XINPUT2=1` instead. To improve the zoom behaviour you can enable `apz.allow_zoom` in `about:config`.
+Firefox supports touch inputs by default if it runs on Wayland. If you are running a Wayland session, add `MOZ_ENABLE_WAYLAND=1` to `/etc/environment` (some distros do this by default). If you are running an X11 session, you can use `MOZ_USE_XINPUT2=1` instead. To improve the zoom behavior you can enable `apz.allow_zoom` in `about:config`.
 
 #### Visual Studio Code
 Visual Studio Code uses the command-line switch `--touch-events`. One way to enable this is by editing `/usr/share/applications/code.desktop` and adding the switch to the `Exec` lines. 

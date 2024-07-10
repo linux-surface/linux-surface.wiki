@@ -336,6 +336,9 @@ you are actually using the right kernel by checking if the output of `uname -a` 
 
 ### OpenSUSE Tumbleweed
 
+> I'm sorry that this will not be actively maintained for personal reasons, if you want to get newest kernel, you may want look at this script[
+update_kernel_source.sh](https://gist.github.com/TaivasJumala/436d1707f3655435fe824ce542fdc53c) to build your own. It has bugs but may help you get through the process. I'm also at linux-surface matrix space with same id.
+>
 > This kernel maintained by [@Taivas Jumala](https://github.com/Taivasjumala) is under testing. If you encountered **openSUSE** dedicated package issues, you are welcome to add a comment in [this](https://build.opensuse.org/package/show/home:TaivasJumala:Surface/kernel-source) page.
 > 
 > Open Build Service (OSC) is set to automatically build this kernel package  every time upstream ([kernel-source](https://build.opensuse.org/package/show/Kernel:stable/kernel-source)) make any changes to keep up updates. However, the `linux-surface` part of code is in `patches.addons`(You can read [this](https://build.opensuse.org/package/view_file/home:TaivasJumala:Surface/kernel-source/README.SUSE?expand=1) from line:385 to learn how our patches are added), normal updates should work fine, just be careful to do a kernel update when there is a new [**"Announcements and updates"**](https://github.com/linux-surface/linux-surface/issues/96) because I may not apply those changes to our kernel that quickly. So it is highly recommended to subscribe that issue.

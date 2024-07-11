@@ -11,7 +11,8 @@ You might notice that your touchpad does not work as intended. Instead, it funct
 1. Go to [this action](https://github.com/linux-surface/iptsd/actions/runs/8767400244) and download the file that corresponds to your distro (only tested on Ubuntu 24.04 choosing debian-latest). Unfortunately, you need to be logged in to GitHub in order to download this file.
 2. Extract the zip file
 3. Open the folder debian-latest from the command line, and execute ```sudo dpkg -i iptsd_2-1_amd64.deb```
-4. Reboot your surface.\
+4. Reboot your surface.
+
 Steps from [here](https://github.com/linux-surface/linux-surface/issues/1272#issuecomment-2067776645).
 
 If after this the touchpad works, but not very well, you might have to calibrate the touchpad. To do this, create a file ```/etc/iptsd.d/50-touchpad.conf``` with contents

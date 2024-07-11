@@ -86,18 +86,18 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Keyboard            | ✓    | ✓     | ✓⁹    | ✓⁹     | ✓      |
 |Touchpad            | ✓    | ✓     | ✓⁹    | ✓¹²    | ❌      |
 |Tablet Mode         | ✓    | ✓     | ✓     | ✓¹⁶    | ✓      |
-|Touchscreen         | ✓¹   | ✓¹    | ✓¹    | ✓¹     | ?      |
+|Touchscreen         | ✓¹   | ✓¹    | ✓¹    | ✓¹     | ✓      |
 |Pen                 | ✓¹   | ✓¹    | ✓¹    | ✓¹     | ?      |
-|WiFi                | ✓    | ✓     | ✓     | ✓      | ?      |
+|WiFi                | ✓    | ✓     | ✓     | ✓      | ✓      |
 |Bluetooth           | ✓¹⁵  | ✓¹⁵   | ✓     | ✓      | ?      |
-|Speakers            | ✓    | ✓     | ✓     | ✓      | ?      |
+|Speakers            | ✓    | ✓     | ✓     | ✓      | ✓      |
 |Buttons             | ✓    | ✓     | ✓     | ✓      | ?      |
-|SD Card Reader      | ✓    | ✓     | ✓     | N/A    | N/A    |
+|SD Card Reader      | ✓    | ✓     | ✓     | N/A    | ?      |
 |Suspend             | ✓    | ✓     | ✓     | ✓      | ?      |
 |Hibernate           | ✓    | ✓     | ✓     | ✓      | ?      |
 |S0ix ³              | ?    | ✓¹    | ?     | ✓      | ?      |
 |Sensors             | ✓    | ✓     | ?     | ✓      | ?      |
-|Battery Status      | ✓    | ✓⁸    | ✓⁹    | ✓⁹     | ?      |
+|Battery Status      | ✓    | ✓⁸    | ✓⁹    | ✓⁹     | ✓      |
 |Performance Modes   | ❌    | ✓⁸    | ✓⁹    | ✓⁹     | ✓      |
 |Dedicated GPU       | ✓¹   | ✓⁹    | ✓⁹    | ✓      | ?      |
 |Clipboard Detachment| ✓    | ✓²²   | ✓²²   | N/A    | N/A    | 

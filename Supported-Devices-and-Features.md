@@ -84,7 +84,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |**Hardware**        |**SB**|**SB2**|**SB3**|**SLS1**|**SLS2**|
 |:------------------:|:----:|:-----:|:-----:|:------:|:------:|
 |Keyboard            | ✓    | ✓     | ✓⁹    | ✓⁹     | ✓      |
-|Touchpad            | ✓    | ✓     | ✓⁹    | ✓¹²    | ❌      |
+|Touchpad            | ✓    | ✓     | ✓⁹    | ✓¹²    | ✓²²    |
 |Tablet Mode         | ✓    | ✓     | ✓     | ✓¹⁶    | ✓      |
 |Touchscreen         | ✓¹   | ✓¹    | ✓¹    | ✓¹     | ✓¹     |
 |Pen                 | ✓¹   | ✓¹    | ✓¹    | ✓¹     | ?      |

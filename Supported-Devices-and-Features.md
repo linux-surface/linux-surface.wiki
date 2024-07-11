@@ -86,7 +86,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Keyboard            | ✓    | ✓     | ✓⁹    | ✓⁹     | ✓      |
 |Touchpad            | ✓    | ✓     | ✓⁹    | ✓¹²    | ❌      |
 |Tablet Mode         | ✓    | ✓     | ✓     | ✓¹⁶    | ✓      |
-|Touchscreen         | ✓¹   | ✓¹    | ✓¹    | ✓¹     | ✓      |
+|Touchscreen         | ✓¹   | ✓¹    | ✓¹    | ✓¹     | ✓¹     |
 |Pen                 | ✓¹   | ✓¹    | ✓¹    | ✓¹     | ?      |
 |WiFi                | ✓    | ✓     | ✓     | ✓      | ✓      |
 |Bluetooth           | ✓¹⁵  | ✓¹⁵   | ✓     | ✓      | ?      |

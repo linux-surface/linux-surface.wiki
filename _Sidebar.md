@@ -10,6 +10,7 @@
   - [[Surface Book 2|Surface-Book-2]]
   - [[Surface Book 3|Surface-Book-3]]
   - [[Surface Laptop Studio|Surface-Laptop-Studio]]
+  - [[Surface Laptop Studio 2|Surface-Laptop-Studio-2]]
   - [[Surface Laptop 1|Surface-Laptop]]
   - [[Surface Laptop 2|Surface-Laptop-2]]
   - [[Surface Laptop 3|Surface-Laptop-3]]

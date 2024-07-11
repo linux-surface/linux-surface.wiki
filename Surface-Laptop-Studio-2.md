@@ -13,6 +13,7 @@ You might notice that your touchpad does not work as intended. Instead, it funct
 3. Open the folder debian-latest from the command line, and execute ```sudo dpkg -i iptsd_2-1_amd64.deb```
 4. Reboot your surface.
 
+Keep in mind that every time you ```apt upgrade```, it will reinstall the old IPTSD and break your touchscreen again.
 Steps from [here](https://github.com/linux-surface/linux-surface/issues/1272#issuecomment-2067776645).
 
 If after this the touchpad works, but not very well, you might have to calibrate the touchpad. To do this, create a file ```/etc/iptsd.d/50-touchpad.conf``` with contents

@@ -91,8 +91,8 @@ Not all features are supported equally on all devices. Please check the dedicate
 |WiFi                | ✓    | ✓     | ✓     | ✓      | ✓      |
 |Bluetooth           | ✓¹⁵  | ✓¹⁵   | ✓     | ✓      | ?      |
 |Speakers            | ✓    | ✓     | ✓     | ✓      | ✓      |
-|Buttons             | ✓    | ✓     | ✓     | ✓      | ?      |
-|SD Card Reader      | ✓    | ✓     | ✓     | N/A    | ?      |
+|Buttons             | ✓    | ✓     | ✓     | ✓      | ✓      |
+|SD Card Reader      | ✓    | ✓     | ✓     | N/A    | ✓      |
 |Suspend             | ✓    | ✓     | ✓     | ✓      | ?      |
 |Hibernate           | ✓    | ✓     | ✓     | ✓      | ?      |
 |S0ix ³              | ?    | ✓¹    | ?     | ✓      | ?      |

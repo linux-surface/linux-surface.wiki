@@ -101,7 +101,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Performance Modes   | ❌    | ✓⁸    | ✓⁹    | ✓⁹     | ✓      |
 |Dedicated GPU       | ✓¹   | ✓⁹    | ✓⁹    | ✓      | ?      |
 |Clipboard Detachment| ✓    | ✓²²   | ✓²²   | N/A    | N/A    | 
-|Cameras             | ¹⁰   | ¹⁰    | ❌     | ✓      | ?      |
+|Cameras             | ¹⁰   | ¹⁰    | ❌     | ✓      | ✓      |
 
 
 ### Surface Laptops

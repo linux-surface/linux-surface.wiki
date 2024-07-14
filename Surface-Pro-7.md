@@ -39,3 +39,17 @@ An alternative to `cpupower-gui` that you can use is [`auto-cpufreq`](https://gi
 Setting the surface profile to `balanced` prevents the fans from ramping up. Useful in combination with [cpupower-gui](https://github.com/vagnum08/cpupower-gui). See [surface-control](https://github.com/linux-surface/surface-control).
 
 `sudo surface profile set balanced`
+
+### Booting Fedora ISO
+
+If you're having issues with getting passed the "_" when booting into Fedora ISO, try following these step from [Discussions#1455](https://github.com/linux-surface/linux-surface/discussions/1455#discussioncomment-9790505) & [Issue#1162](https://github.com/linux-surface/linux-surface/issues/1162#issuecomment-2005363664):
+
+* Use Ventoy to boot into Fedora Live USB
+  * Some might need to select grub2 in Ventoy when booting into the Live USB/ISO
+* Connect to WiFi/Internet
+* Install Fedora
+* Without rebooting, `chroot` into your installation: `sudo chroot /mnt/sysimage`
+* Add linux-surface repos: `dnf config-manager --add-repo=https://pkg.surfacelinux.com/fedora/linux-surface.repo`
+* Install linux-surface kernel:  `dnf --disablerepo=updates install --allowerasing kernel-surface iptsd libwacom-surface`
+* Enroll secure boot keys: `dnf install surface-secureboot`
+* Reboot which should begin Mokmanager prompt, enroll keys, and then boot successfully.

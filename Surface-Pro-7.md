@@ -52,4 +52,4 @@ If you're having issues with getting passed the "_" when booting into Fedora ISO
 * Add linux-surface repos: `dnf config-manager --add-repo=https://pkg.surfacelinux.com/fedora/linux-surface.repo`
 * Install linux-surface kernel:  `dnf --disablerepo=updates install --allowerasing kernel-surface iptsd libwacom-surface`
 * Enroll secure boot keys: `dnf install surface-secureboot`
-* Reboot which should begin Mokmanager prompt, enroll keys, and then boot successfully.
+* Reboot which should begin Mokmanager prompt, enroll keys (password `surface`), and then boot successfully.

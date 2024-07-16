@@ -89,7 +89,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Touchscreen         | ✓¹   | ✓¹    | ✓¹    | ✓¹     | ✓¹     |
 |Pen                 | ✓¹   | ✓¹    | ✓¹    | ✓¹     | ?      |
 |WiFi                | ✓    | ✓     | ✓     | ✓      | ✓      |
-|Bluetooth           | ✓¹⁵  | ✓¹⁵   | ✓     | ✓      | ?      |
+|Bluetooth           | ✓¹⁵  | ✓¹⁵   | ✓     | ✓      | ✓      |
 |Speakers            | ✓    | ✓     | ✓     | ✓      | ✓      |
 |Buttons             | ✓    | ✓     | ✓     | ✓      | ✓      |
 |SD Card Reader      | ✓    | ✓     | ✓     | N/A    | ✓      |

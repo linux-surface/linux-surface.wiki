@@ -6,21 +6,14 @@
 
   ref: https://github.com/linux-surface/linux-surface/issues/862#issuecomment-1234634343
 
-## Journald ACPI spamming after powered wake up from sleep
-  To solve it:
-  1. open `/etc/systemd/sleep.conf`
-  2. add
-```
-[Sleep]
-AllowSuspend=yes
-AllowHibernation=no
-AllowSuspendThenHibernate=no
-AllowHybridSleep=no
-```
+## ACPI interrupt storm
 
-Note: power consumption during sleep will increase when not hibernating at all, however it then wakes up reliably.
+An interrupt storm can be triggered by various actions, including closing the lid with the charger plugged in, hot-plugging a thunderbolt device or resuming from suspend via the lid switch. When triggered, the kernel `dmesg` log gets flooded with thousands of errors about bogus ACPI events.
 
-  ref: https://github.com/linux-surface/linux-surface/issues/1082#issuecomment-1462932564
+To mitigate it:
+- Add `pci=hpiosize=0` to the kernel cmdline.
+
+  ref: https://github.com/linux-surface/linux-surface/issues/1082#issuecomment-2241851384
 
 ## Machine Power State/Operation
 

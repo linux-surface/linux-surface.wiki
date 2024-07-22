@@ -1,5 +1,5 @@
-Running the cameras on Surface is a work in progress. 
-Follow https://github.com/linux-surface/linux-surface/issues/91 for the ongoing discussions.
+Running the cameras on Surface is a work in progress.  
+Check out https://github.com/linux-surface/linux-surface/issues/91#issuecomment-1917874317 for links to ongoing discussions.
 
 
 Please note that where your camera is marked as working (✅), the image quality is not expected to be perfect yet. The algorithms are still undergoing development, and need some camera specific tuning.

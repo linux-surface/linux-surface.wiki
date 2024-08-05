@@ -12,7 +12,7 @@ Example kernel configurations for Debian and Arch Linux can be found at https://
 
 1. Install the required build-dependencies:
    ```
-   sudo apt install build-essential binutils-dev libncurses5-dev libssl-dev ccache bison flex libelf-dev
+   sudo apt install build-essential binutils-dev libncurses5-dev libssl-dev ccache bison flex libelf-dev debhelper
    ```
 
 2. Clone the kernel repository:

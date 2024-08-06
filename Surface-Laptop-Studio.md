@@ -97,7 +97,7 @@ Then, you'll have to patch the driver files in order to make it work on newer ke
 - [Kernel 6.8 patch](https://aur.archlinux.org/cgit/aur.git/tree/kernel-6.8.patch?h=nvidia-525xx-utils)
 - [Kernel 6.10 patch](https://aur.archlinux.org/cgit/aur.git/tree/kernel-6.10.patch?h=nvidia-525xx-utils)
 
-After patching the relevant files, you can install the drivers by running the 'nvidia-installer' file found in the root of the extracted driver folder.
+After patching the relevant files, you can install the drivers by running the `nvidia-installer` file found in the root of the extracted driver folder.
 
 The benefits of this approach is that this driver is the final version where you can manually set the GPU power limit using:
 

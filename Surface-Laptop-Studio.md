@@ -85,7 +85,7 @@ cat /sys/bus/pci/devices/0000:f3:00.0/power_state
 Which should always return `D0` even if the GPU is not being utilized. Note that this method will decrease battery life because the GPU is always powered on. Also, disabling Runtime D3 will only restore 35W out of the maximum 50W, the remaining 15W is handled by Dynamic Boost, however the Dynamic Boost daemon, `nvidia-powerd` does not seem to work properly on the SLS.
 
 
-For the second method, you'll have to download the [https://www.nvidia.com/download/driverResults.aspx/213920/en-us/ (525.147.05 installer .run file) and extract the contents by running:
+For the second method, you'll have to download the [525.147.05 installer .run file](https://www.nvidia.com/download/driverResults.aspx/213920/en-us/) and extract the contents by running:
 
 ```
 ./NVIDIA-Linux-x86_64-525.147.05.run --extract-only

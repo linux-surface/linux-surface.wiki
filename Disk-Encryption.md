@@ -17,7 +17,7 @@ Depending on whether GPIO support was compiled into your kernel, you may also ne
 - `pinctrl_amd` (only on the AMD models)
 - `intel_lpss` and `intel_lpss_pci` (only on the Intel models)
 - `pinctrl_icelake` for Ice Lake Intel CPUs (Surface Laptop 3/Surface Book 3)
-- `pinctrl_tigerlake` for Tiger Lake Intel CPUs (Surface Laptop 4/Surface Laptop Studio)
+- `pinctrl_tigerlake` for Tiger Lake Intel CPUs or later (Surface Laptop 4/Surface Laptop Studio/Surface Laptop Studio 2)
 
 Example for adding keyboard drivers to Fedora 35 (run as root):
 ```

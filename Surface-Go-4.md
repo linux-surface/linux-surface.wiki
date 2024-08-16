@@ -1,3 +1,5 @@
+The device is very similar to previous Surface Go models and almost everything written about these models is relevant here too -- except the UFS drive.
+
 ## UFS
 
 Unlike previous models, The Surface Go 4 uses a [UFS drive](https://en.wikipedia.org/wiki/Universal_Flash_Storage), which is much more common in phones than computers, so some Linux installers may encounter issues with it under various setups.

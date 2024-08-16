@@ -45,6 +45,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [Dinnerboard](https://github.com/Dinnerboard) | Surface Go 3 (Pentium/8GB/128GB) | Ubuntu22.04.2 LTS | GNOME |
 | [wtfcxt](https://github.com/wtfcxt) | Surface Laptop Go 3 (8GB/256GB) | Ubuntu 23.10 | GNOME (Wayland) |
 | [miskcoo](https://github.com/miskcoo) | Surface Pro 8 | Arch Linux | KDE Plasma 6 |
+| [esm7](https://github.com/esm7) | Surface Go 4 (N200/8GB/256GB) | Manjaro Sway | Sway
 
 ### Support for new Devices
 

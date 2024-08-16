@@ -16,6 +16,7 @@ Devices supported by linux-surface:
 - [[Surface Go 1|Surface-Go]] (SGO1)
 - [[Surface Go 2|Surface-Go-2]] (SGO2)
 - [[Surface Go 3|Surface-Go-3]] (SGO3)
+- [[Surface Go 4|Surface-Go-4]] (SGO4)
 - [[Surface 3|Surface-3]] (S3)
 - [[Surface Pro 1|Surface-Pro-1]] (SP1)
 - [[Surface Pro 2|Surface-Pro-2]] (SP2)
@@ -33,7 +34,6 @@ Unknown/Data needed:
 - [[Surface Studio 1|Surface-Studio]]
 - [[Surface Studio 2|Surface-Studio-2]]
 - [[Surface Studio 2+|Surface-Studio-2p]]
-- [[Surface Go 4|Surface-Go-4]] (SGO4)
 
 Unsupported:
 - Surface RT 1, Surface RT 2 (See [Open Surface RT]( https://openrt.gitbook.io/open-surfacert/) instead.)
@@ -57,26 +57,26 @@ Not all features are supported equally on all devices. Please check the dedicate
 
 ### Surface Tablets
 
-|**Hardware**     |**S3**|**SGO**|**SGO2**|**SGO3**|**SP1**|**SP2**|**SP3**|**SP4**|**SP5**|**SP6**|**SP7**|**SP7+**|**SP8**|**SP9(I)¹⁹**|
-|:---------------:|:----:|:-----:|:------:|:------:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:------:|:-----:|:----------:|
-|Keyboard         | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓¹    | ✓¹         |
-|Touchpad         | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓¹    | ✓¹         |
-|Tablet Mode      | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓¹         |
-|Touchscreen      | ✓⁵   | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ✓¹    | ✓¹     | ✓¹    | ✓¹         |
-|Pen              | ✓⁵   | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ✓¹    | ✓¹     | ✓¹    | ✓¹         |
-|WiFi             | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓          |
-|LTE              | ✓⁵   | ✓⁷    | ✓⁷     | ✓⁷     | N/A   | N/A   | N/A   | N/A   | ✓⁷    | N/A   | N/A   | ✓      | ✓     | N/A        |
-|Bluetooth        | ✓¹⁵  | ✓     | ✓      | ✓      | ✓     | ✓     | ✓¹⁵   | ✓¹⁵   | ✓¹⁵   | ✓¹⁵   | ✓     | ✓      | ✓     | ✓          |
-|Speakers         | ✓⁵   | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓          |
-|Buttons          | ✓    | ✓     | ✓      | ✓¹     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓²    | ✓²     | ✓     | ✓¹         |
-|SD Card Reader   | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | N/A   | N/A        |
-|Suspend          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓        |
-|Hibernate        | ✓¹   | ✓     | ?      | ❌     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓¹⁹       |
-|S0ix³            | ✓    | ?     | ✓      | ✓      | N/A   | N/A   | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ✓     | ✓²¹        |
-|Sensors          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ✓¹⁷   | ?          |
-|Battery Status   | ✓⁵   | ✓     | ✓      | ✓¹     | ✓     | ✓     | ✓     | ✓     | ✓⁸    | ✓⁸    | ✓⁹    | ✓⁹     | ✓⁹    | ✓⁹         |
-|Performance Modes| ❌   | ❌    | ❌     | ❌      | ❌    | ❌    | ❌    | ❌    | ✓⁹    | ✓⁹    | ✓⁹    | ✓⁹     | ✓⁹    | ✓⁹         |
-|Cameras          | ❌   | ¹⁰    | ¹⁰     | ¹⁰     | ✓     | ✓     | ✓     | ¹⁰    | ¹⁰    | ¹⁰    | ❌    | ❌     | ❌    | ❌         |
+|**Hardware**     |**S3**|**SGO**|**SGO2**|**SGO3**|**SGO4**|**SP1**|**SP2**|**SP3**|**SP4**|**SP5**|**SP6**|**SP7**|**SP7+**|**SP8**|**SP9(I)¹⁹**|
+|:---------------:|:----:|:-----:|:------:|:------:|:------:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:------:|:-----:|:----------:|
+|Keyboard         | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓¹    | ✓¹         |
+|Touchpad         | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓¹    | ✓¹         |
+|Tablet Mode      | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓¹         |
+|Touchscreen      | ✓⁵   | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ✓¹    | ✓¹     | ✓¹    | ✓¹         |
+|Pen              | ✓⁵   | ✓     | ✓      | ✓      | ?     | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ✓¹    | ✓¹     | ✓¹    | ✓¹         |
+|WiFi             | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓          |
+|LTE              | ✓⁵   | ✓⁷    | ✓⁷     | ✓⁷     | ?     | N/A   | N/A   | N/A   | N/A   | ✓⁷    | N/A   | N/A   | ✓      | ✓     | N/A        |
+|Bluetooth        | ✓¹⁵  | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓¹⁵   | ✓¹⁵   | ✓¹⁵   | ✓¹⁵   | ✓     | ✓      | ✓     | ✓          |
+|Speakers         | ✓⁵   | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓          |
+|Buttons          | ✓    | ✓     | ✓      | ✓¹     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓²    | ✓²     | ✓     | ✓¹         |
+|SD Card Reader   | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | N/A   | N/A        |
+|Suspend          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓        |
+|Hibernate        | ✓¹   | ✓     | ✓      | ❌     | ?     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓¹⁹       |
+|S0ix³            | ✓    | ?     | ✓      | ✓      | ?     | N/A   | N/A   | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ✓     | ✓²¹        |
+|Sensors          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ✓¹⁷   | ?          |
+|Battery Status   | ✓⁵   | ✓     | ✓      | ✓¹     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓⁸    | ✓⁸    | ✓⁹    | ✓⁹     | ✓⁹    | ✓⁹         |
+|Performance Modes| ❌   | ❌    | ❌     | ❌      | ?     | ❌    | ❌    | ❌    | ❌    | ✓⁹    | ✓⁹    | ✓⁹    | ✓⁹     | ✓⁹    | ✓⁹         |
+|Cameras          | ❌   | ¹⁰    | ¹⁰     | ¹⁰     | ?     | ✓     | ✓     | ✓     | ¹⁰    | ¹⁰    | ¹⁰    | ❌    | ❌     | ❌    | ❌         |
 
 
 ### Surface Books and Surface Laptop Studio

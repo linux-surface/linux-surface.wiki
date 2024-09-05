@@ -446,7 +446,7 @@ If you want to use touchscreen gestures (touch scroll, pinch zoom etc), you'll n
   behave as if you've clicked at the point of a single touch, or mouse-button dragged when you single-finger drag.
 
 #### Firefox
-Firefox supports touch inputs by default if it runs on Wayland. If you are running a Wayland session, add `MOZ_ENABLE_WAYLAND=1` to `/etc/environment` (some distros do this by default). If you are running an X11 session, you can use `MOZ_USE_XINPUT2=1` instead. To improve the zoom behavior you can enable `apz.allow_zoom` in `about:config`.
+Firefox supports touch inputs by default if it runs on Wayland. However, if you are running an X11 session, add `MOZ_USE_XINPUT2=1` to `/etc/environment`. To improve the zoom behavior you can enable `apz.allow_zoom` in `about:config`.
 
 #### Visual Studio Code
 Visual Studio Code uses the command-line switch `--touch-events`. One way to enable this is by editing `/usr/share/applications/code.desktop` and adding the switch to the `Exec` lines. 

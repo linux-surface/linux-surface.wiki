@@ -9,6 +9,7 @@ Devices supported by linux-surface:
 - [[Surface Laptop 3|Surface-Laptop-3]] (SL3, SL3A = AMD, SL3I = Intel)
 - [[Surface Laptop 4|Surface-Laptop-4]] (SL4, SL4A = AMD, SL4I = Intel)
 - [[Surface Laptop 5|Surface-Laptop-5]] (SL5)
+- [[Surface Laptop 6|Surface-Laptop-6]] (SL6)
 - [[Surface Laptop Go 1|Surface-Laptop-Go]] (SLG1)
 - [[Surface Laptop Go 2|Surface-Laptop-Go-2]] (SLG2)
 - [[Surface Laptop Go 3|Surface-Laptop-Go-3]] (SLG3)
@@ -28,6 +29,7 @@ Devices supported by linux-surface:
 - [[Surface Pro 7+|Surface-Pro-7-plus]] (SP7+)
 - [[Surface Pro 8|Surface-Pro-8]] (SP8)
 - [[Surface Pro 9 (Intel)|Surface-Pro-9]] (SP9)
+- [[Surface Pro 10|Surface-Pro-10]] (SP10)
 - [[Surface Dock|Surface-Dock]]
 
 Unknown/Data needed:

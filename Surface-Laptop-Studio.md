@@ -64,9 +64,10 @@ There are two ways to fix this issue:
 - Disable Runtime D3 on NVIDIA driver versions >525.
 - Downgrade to driver version 525.147.05.
 
-For the first method, you can disable Runtime D3 by add the following to `/etc/modprobe.d/nvidia-pm.conf`.
+### Method 1: Disable Runtime D3
+You can disable Runtime D3 by adding the following line to `/etc/modprobe.d/nvidia-pm.conf`:
 
-```
+```bash
 options nvidia "NVreg_DynamicPowerManagement=0x00"
 ```
 
@@ -84,23 +85,95 @@ cat /sys/bus/pci/devices/0000:f3:00.0/power_state
 
 Which should always return `D0` even if the GPU is not being utilized. Note that this method will decrease battery life because the GPU is always powered on. Also, disabling Runtime D3 will only restore 35W out of the maximum 50W, the remaining 15W is handled by Dynamic Boost, however the Dynamic Boost daemon, `nvidia-powerd` does not seem to work properly on the SLS.
 
+### Method 2: Downgrade to Driver Version 525.147.05
+#### Step 1: Download the Installer
 
-For the second method, you'll have to download the [525.147.05 installer .run file](https://www.nvidia.com/download/driverResults.aspx/213920/en-us/) and extract the contents by running:
+Download the [525.147.05 installer .run file](https://www.nvidia.com/download/driverResults.aspx/213920/en-us/) and extract the contents by running:
 
 ```
 ./NVIDIA-Linux-x86_64-525.147.05.run --extract-only
 ```
 
-Then, you'll have to patch the driver files in order to make it work on newer kernel versions (6.8+).
+#### Step 2: Patch the Driver Files
 
-- [GCC-14 patch](https://aur.archlinux.org/cgit/aur.git/tree/gcc-14.patch?h=nvidia-525xx-utils)
-- [Kernel 6.8 patch](https://aur.archlinux.org/cgit/aur.git/tree/kernel-6.8.patch?h=nvidia-525xx-utils)
-- [Kernel 6.10 patch](https://aur.archlinux.org/cgit/aur.git/tree/kernel-6.10.patch?h=nvidia-525xx-utils)
+To ensure compatibility with newer kernel versions, you will need to patch the driver files. Follow these steps:
 
-After patching the relevant files, you can install the drivers by running the `nvidia-installer` file found in the root of the extracted driver folder.
+1. **Clone the AUR Repository**:
 
+   ```bash
+   git clone https://aur.archlinux.org/nvidia-525xx-utils.git
+   ```
+
+2. **Navigate to the Kernel Directory**:
+
+   Change to the directory of the extracted NVIDIA driver:
+
+   ```bash
+   cd NVIDIA-Linux-x86_64-525.147.05/kernel
+   ```
+
+3. **Apply the Patches**:
+
+   Run the following commands to apply the necessary patches:
+
+   ```bash
+   patch -p1 -i ../nvidia-525xx-utils/gcc-14.patch
+   patch -p1 -i ../nvidia-525xx-utils/kernel-6.8.patch
+   patch -p1 -i ../nvidia-525xx-utils/kernel-6.10.patch
+   ```
+
+#### Step 3: Install the NVIDIA Drivers
+
+After patching the files, you can proceed to install the drivers:
+
+1. **Switch to Runlevel 3**:
+
+   To install the drivers, switch to a lower runlevel to prevent any graphical sessions from interfering:
+
+   ```bash
+   sudo init 3
+   ```
+
+2. **Log Back In**:
+
+   After switching runlevels, log back into your account.
+
+3. **Navigate to the Extracted Driver Folder**:
+
+   Go to the folder where you extracted the NVIDIA driver.
+
+4. **Run the Installer**:
+
+   Execute the installer with the following command:
+
+   ```bash
+   sudo ./nvidia-installer
+   ```
+
+#### Step 4: Troubleshooting
+
+If the driver installs successfully but is not recognized, it may be loading too late. To resolve this, you can embed the driver into the initial RAM disk:
+
+1. **Edit the Initramfs Configuration**:
+
+   Add the following lines to the `/etc/initramfs-tools/modules` file:
+
+   ```
+   nvidia
+   nvidia-modeset
+   nvidia-drm
+   ```
+
+2. **Update the Initramfs**:
+
+   Run the following command to update the initramfs:
+
+   ```bash
+   sudo update-initramfs -u
+   ```
+
+#### Step 4: Set limit:
 The benefits of this approach is that this driver is the final version where you can manually set the GPU power limit using:
-
 ```
 nvidia-smi -pl 50
 ```

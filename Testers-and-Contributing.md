@@ -47,6 +47,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [wtfcxt](https://github.com/wtfcxt) | Surface Pro 9 (I7-1255U, 16GB/512GB) | Ubuntu 24.04 | GNOME (Wayland) |
 | [miskcoo](https://github.com/miskcoo) | Surface Pro 8 | Arch Linux | KDE Plasma 6 |
 | [esm7](https://github.com/esm7) | Surface Go 4 (N200/8GB/256GB) | Manjaro Sway | Sway
+| [CrazyWolf13](https://github.com/CrazyWolf13) | Surface Pro 5 (2017) | Arch Linux | Hyperland / Gnome (Wayland) |
 
 ### Support for new Devices
 

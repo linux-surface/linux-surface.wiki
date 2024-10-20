@@ -10,7 +10,7 @@ Front and back camera are working.
 In some Linux distros, like Arch/Manjaro,  you probably will need to (re)install firmware_marvell to get the Wi-Fi and BlueTooth working.
 
 ```
-sudo pacman S linux_firmware_marvell 
+sudo pacman -S linux-firmware-marvell 
 ```
 ## Stylus Pen
 Tested the cheap rechargeable "Stylus Pen" MPP 2.0 bought in AliExpress and it works even with touchscreen disabled.

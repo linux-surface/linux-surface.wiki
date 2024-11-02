@@ -235,11 +235,18 @@ you are actually using the right kernel by checking if the output of `uname -a` 
 configure your bootloader.
 
 ### Fedora
-You can add the repository through DNF.
+You can add the repository through DNF. Up to dnf4, this works as follows:
 
 ```bash
 sudo dnf config-manager \
     --add-repo=https://pkg.surfacelinux.com/fedora/linux-surface.repo
+```
+
+Since dnf5, however, the `--add-repo` option no longer exists in the config-manager command. Instead, there is now the subcommand `addrepo`:
+
+```bash
+sudo dnf config-manager \
+    addrepo --from-repofile=https://pkg.surfacelinux.com/fedora/linux-surface.repo
 ```
 
 After doing that, you can install the linux-surface kernel and its dependencies.

@@ -1,2 +1,1 @@
-
-
+[Install Instructions](https://github.com/linux-surface/linux-surface/wiki/Installation-and-Setup)

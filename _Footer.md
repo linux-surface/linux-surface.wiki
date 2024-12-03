@@ -1,1 +1,1 @@
-[Install Instructions](https://github.com/linux-surface/linux-surface/wiki/Installation-and-Setup)
+[Install Instructions](https://github.com/linux-surface/linux-surface/wiki/Installation-and-Setup) | [Feature Matrix](https://github.com/linux-surface/linux-surface/wiki/Supported-Devices-and-Features)

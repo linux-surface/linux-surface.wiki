@@ -124,7 +124,8 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Sensors          | ✓    | ✓     | ✓        | ✓        | ✓         | ?        | ?       | ✓     | ✓      | ✓      | ✓      |
 |Battery Status   | ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓       | ✓⁹    | ✓¹⁸    | ✓¹⁸     | ✓      |
 |Performance Modes| ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓²⁰     | ✓⁹    | ✓¹⁸    | ✓¹⁸     | ?      |
-|Cameras          | ❌    | ❌     | ✓        | ✓        | ✓         | ✓        | ✓       | ✓     | ✓      | ✓      | ✓      |
+|Cameras          | ❌    | ❌    | ✓        | ✓        | ✓         | ✓        | ✓       | ✓     | ✓      | ✓      | ✓      |
+|Fingerprint      |      |       |          |          |           |          |         |       |        | ❌      |        |
 
 * ¹ Requires linux-surface kernel
 * ² Requires linux 5.4+ (including ubuntu 20.04+ (Not sure what Linux version earlier versions of Ubuntu use))

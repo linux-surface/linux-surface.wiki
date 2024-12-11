@@ -6,7 +6,7 @@ After installing the kernel package from the [provided repo](https://github.com/
 
 ## Fingerprint
 
-On Ubuntu 24.04 with surface kernel, confirmed fingerprint reader not recognized with `fprintd`. 
+On Ubuntu 24.04 with surface kernel, fingerprint reader is not recognized with `fprintd` with error "No devices available".
 
 ## Performance Modes
 

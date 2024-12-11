@@ -4,6 +4,10 @@ On Ubuntu 24.04 and the last several LTS releases with the Ubuntu mainline kerne
 
 After installing the kernel package from the [provided repo](https://github.com/linux-surface/linux-surface/wiki/Installation-and-Setup#Debian--Ubuntu), the battery percentage and charge/discharge state appeared immediately with no further configuration required, and works like most other linux laptops.
 
+## Fingerprint
+
+On Ubuntu 24.04 with surface kernel, confirmed fingerprint reader not recognized with `fprintd`. 
+
 ## Performance Modes
 
 Untested

@@ -68,13 +68,16 @@ See https://wiki.archlinux.org/index.php/Pacman#Repositories_and_mirrors for det
 
 The repository for Fedora based distributions can be found at `https://pkg.surfacelinux.com/fedora/`.
 
-You can add and enable this repository by running
-
+You can add the repository through DNF. Up to dnf4, this works as follows:
 ```
 sudo dnf config-manager \
     --add-repo=https://pkg.surfacelinux.com/fedora/linux-surface.repo
 ```
-
+Since dnf5, however, the --add-repo option no longer exists in the config-manager command. Instead, there is now the subcommand addrepo:
+```
+sudo dnf config-manager \
+    addrepo --from-repofile=https://pkg.surfacelinux.com/fedora/linux-surface.repo
+```
 ## openSUSE Tumbleweed Repository
 
 This repo is maintained by [@Taivas Jumala](https://github.com/Taivasjumala) on [Open Build Service](https://build.opensuse.org/project/show/home:TaivasJumala:Surface)

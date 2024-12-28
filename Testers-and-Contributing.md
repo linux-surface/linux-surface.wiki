@@ -48,6 +48,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [miskcoo](https://github.com/miskcoo) | Surface Pro 8 | Arch Linux | KDE Plasma 6 |
 | [esm7](https://github.com/esm7) | Surface Go 4 (N200/8GB/256GB) | Manjaro Sway | Sway
 | [CrazyWolf13](https://github.com/CrazyWolf13) | Surface Pro 5 (2017) | Arch Linux | Hyperland / Gnome (Wayland) |
+| [chpetru64](https://github.com/chpetru64) | Surface Pro 7 (i5/8GB/128GB) | Debian Testing | GNOME (Wayland) |
 
 ### Support for new Devices
 

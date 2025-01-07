@@ -13,7 +13,8 @@ Depending on your Surface model:
 - `surface_hid` (Surface Laptop 3/Surface Book 3 and later)
 - `surface_kbd` (Surface Laptop 1 and 2).
 
-Depending on whether GPIO support was compiled into your kernel, you may also need to include the following module:
+Depending on whether GPIO support was compiled into your kernel, you may also need to include the following module.
+The module should be first in your module loading list.
 - `pinctrl_amd` (only on the AMD models)
 - `intel_lpss` and `intel_lpss_pci` (only on the Intel models)
 - `pinctrl_icelake` for Ice Lake Intel CPUs (Surface Laptop 3/Surface Book 3)

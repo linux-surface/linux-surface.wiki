@@ -65,6 +65,14 @@ To test the cameras on the Surface devices we need [libcamera](https://libcamera
 
 Some flavours of Linux have repositories containing versions of libcamera, which you can install without building libcamera from source.
 
+#### Ubuntu
+
+Use apt to install libcamera packages:
+
+```
+sudo apt install libcamera0.2 gstreamer1.0-libcamera libcamera-ipa pipewire-libcamera libcamera-tools
+```
+
 #### Fedora
 
 It has been reported that, on Fedora 36, as long as you have linux-surface kernel 5.18 or newer installed, you should be able to install libcamera components via `dnf`:

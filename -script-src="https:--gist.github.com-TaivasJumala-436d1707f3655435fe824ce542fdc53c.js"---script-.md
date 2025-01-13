@@ -1,0 +1,1 @@
+<script src="https://gist.github.com/TaivasJumala/436d1707f3655435fe824ce542fdc53c.js"></script>

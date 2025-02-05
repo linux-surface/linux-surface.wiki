@@ -1,38 +1,37 @@
-# important:
-this section is not only for surface pro/go , but for any low end device where the aim is longer battery life.
-this section will help getting longer play time while keeping device temperature low.
+# Important:
+This section is not only for Surface Pro/Go devices, but for any low-end device where the aim is longer battery life.
+This section will help in getting longer play time while keeping the device temperature low.
 
-**it is important to note** than this will not magically make your device faster. it will reduce game impact on device performance, but this comes at cost or scarifies.
+**It is important to note** that this will not magically make your device faster. It will reduce game impact on device performance, but this comes at a cost.
 
 
-# software needed:
-- [mangoHUD](https://github.com/flightlessmango/MangoHud)
+# Software needed:
+- [MangoHud](https://github.com/flightlessmango/MangoHud)
 - [GOverlay](https://github.com/benjamimgois/goverlay)
 - [gamemode](https://github.com/FeralInteractive/gamemode)
-- [powerdevel](https://github.com/KDE/powerdevil) or similar (optional, but recommended)
+- [powerdevil](https://github.com/KDE/powerdevil) or similar (optional, but recommended)
 
 
-# performance tweaks: 
+# Performance tweaks: 
 
 ## FPS reduction:
 
-using GOverlay go to performance tab, then change VSYNC options:
+In the GOverlay Performance tab, change the VSYNC options to the following:
 
-for Vulkan set to `on`
+Vulkan: `ON`
 
-for OpenGL set to `-N-`
+OpenGL: `-N-`
 
-   then in frame limiter section:
+In the FPS limiters:
 
-change FPS limit to `custom`, then write the desired FPS.
+Change the FPS limit to `Custom`, then enter the desired FPS.
 
-for the FPS aim for value between 20 and 30 FPS, 30 being more responsive and smooth and 20 being battery saving (but guttry) with 24 being recommended. less than 20 is not recommended.
+Aim for a FPS value between 20 and 30 FPS, 30 being more responsive and smooth and 20 being good for battery life (at a cost of overall responsiveness and smoothness) with 24 being recommended. less than 20 is not recommended.
 
-as shown in the image:
 ![image](https://github.com/linux-surface/linux-surface/assets/52582976/b92db966-7e63-4be8-97ed-76b2f797a6d5)
 
 ## GameMode tune:
-copy the following code to `~/.config/gamemode.ini`:
+Copy the following code to `~/.config/gamemode.ini`:
 ```
 [general]
 ; The reaper thread will check every 5 seconds for exited clients, for config file changes, and for the CPU/iGPU power balance
@@ -134,35 +133,39 @@ end=powerprofilesctl set balanced
 ; Timeout for scripts (seconds). Scripts will be killed if they do not complete within this time.
 script_timeout=15
 ```
-this config is optimized by disabling features and reduce pulling rate, in addition to power configuration control.
+This is an optimized configuration with features disabled, in addition to power configuration control.
 
-**note:** if you use KDE or Gnome then you are good to go. if you dont, then check that your desktop environment support powerprofileselect, if not:
+**Note:** Check that your DE supports `powerprofileselect` (like KDE Plasma and GNOME), if not:
 
-if the DE has its own power manager or doesn,t use any power management app then you need to change the last few lines,nameingly:
-`sleep 10 && powerprofilesctl set power-saver` and `powerprofilesctl set balanced`. delete them or edit them accordingly.
+If the DE has its own power manager or doesn't use any power management solution then you need to change the last few lines by deleting/editing the below:
+`sleep 10 && powerprofilesctl set power-saver` and `powerprofilesctl set balanced`.
 
-more information about powerdevel and others power managers can be found [here](https://wiki.archlinux.org/title/Power_management):
+More information about PowerDevil and others power managers can be found [here](https://wiki.archlinux.org/title/Power_management):
 
-# stylus button remapping:
-it is possible to remap stylus button to right click as example thanks to [input_remapper](https://github.com/sezanzeb/input-remapper) .
-for an up-to-date installation and how-to-use follow instructions in `input_remapper` github repo.
+# Surface Pen button remapping:
+It is possible to remap the Surface Pen button to, for example, right click, thanks to [input_remapper](https://github.com/sezanzeb/input-remapper) .
+for an up-to-date installation and usage guide, follow the instructions in the GitHub repo.
 
-if you want to map only for games, then create an empty preset `empty` and the needed preset `main` as example.
-in steam under games launch options add `input-remapper-control --command start /home/yassen/.config/input-remapper-2/presets/IPTS/main.json`
-to auto load `empty` preset with gamemode add `input-remapper-control --command start /home/yassen/.config/input-remapper-2/presets/IPTS/empty.json` to `end` section in config file to be `end= powerprofilesctl set balanced && input-remapper-control --command start /home/yassen/.config/input-remapper-2/presets/IPTS/empty.json`
-## tips and tricks:
-* if the UI is laggy try debugging via typing `input-remapper-gtk -d` in terminal.
-* to map touch or stylus select `IPTS device` NOT `IPTS xxxx:xxxx touchscreen`.
-* when recording, an axis move might be recorded,after recording select the record and open the advanced tab to remove axis move.
-* if you want to repeat a mapping or got stylus movement issue, disable `release input` in advance tab.
+If you want to remap the button only for games, then create an empty preset (`empty`) and preset (`main`).
+In Steam under under a game's launch options, add the following:
 
-# Data monitoring:
-for data monitoring, you can use mangoHUD. and you can configure it using GOerlay.
+`input-remapper-control --command start /home/$USER/.config/input-remapper-2/presets/IPTS/main.json`
 
-it is useful to monitor battery discharge, estimated remaining time, battery remaining power and more. vesit their page to learn more. 
+To auto load the `empty` preset with gamemode add:
 
-until now,INTEL integrated GPU information are not supported. you can use `intel-gpu-top`by command in terminal `sudo intel_gpu_top`
+`input-remapper-control --command start /home/$USER/.config/input-remapper-2/presets/IPTS/empty.json` to `end` section in config file to be `end= powerprofilesctl set balanced && input-remapper-control --command start /home/yassen/.config/input-remapper-2/presets/IPTS/empty.json`
 
-# troubleshooting:
-## audio cracking:
-this is due to low CPU clock and relatively high load, to solve this we increase latency using `PULSE_LATENCY_MSEC=75` where 75 is latency amount (can be increased).
+## Tips and tricks:
+* If the UI is laggy try debugging via typing `input-remapper-gtk -d` in the terminal.
+* To map touch or the pen, select `IPTS device` NOT `IPTS xxxx:xxxx touchscreen`.
+* When recording, an axis move might be recorded, after recording select the recorded file and open the advanced tab to remove axis move.
+* If you want to repeat a mapping or have a stylus movement issue, disable `release input` in the advanced tab.
+
+# Performance monitoring:
+For performance monitoring, you can use MangoHud, which you can configure via GOverlay.
+
+As of now, MangoHud cannot read the statistics and information of the Intel integrated GPU. As a workaround, you can use `sudo intel_gpu_top` in the terminal.
+
+# Troubleshooting:
+## Audio cracking:
+This is due to low CPU clock combined with a relatively high load, to solve this, increase the latency using `PULSE_LATENCY_MSEC=75` where `75` is the latency amount (The value can be increased).

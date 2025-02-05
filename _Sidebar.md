@@ -50,7 +50,7 @@
   - [[UEFI|UEFI]]
   - [[Systemd]]
   - [[Thermald setup and configuration]]
-  - [Low-End gaming on surface pro go lineup](https://github.com/linux-surface/linux-surface/wiki/Low%E2%80%90End-gaming-on-surface-pro-go-lineup)
+  - [Gaming configuration for Surface Pro/Go devices](https://github.com/linux-surface/linux-surface/wiki/Gaming-configuration-for-Surface-Pro-Go-devices)
 - [[Known Issues / FAQ|Known-Issues-and-FAQ]]
 - [[Links and Associated Projects|Links-and-Associated-Projects]]
 - [[Testers and Contributing|Testers-and-Contributing]]

@@ -1,37 +1,94 @@
-## Touchpad Cursor does not move 
+## Touchpad Cursor does not move
 
-_Note: You don't have to do this, if the problem is not occured (perhaps you're using a newer version of libinput)_
+The default _libinput_ settings can cause ***false positives*** in _palm detection_ on the ***Microsoft Precision Haptic Touchpad***. This requires a quirk to be applied to calibrate the sensor.
 
-Currently, the touchpad of the Surface Laptop Studio requires a quirk to work properly.
+### Identified Issues
 
-By default, libinput detects all touches as palms due to the default pressure thresholds for palm detection being off.
+- The cursor does not respond to touch events.
+- The cursor stops working when selecting text or dragging files.
 
-To fix this, you need to add the following quirk / hwdb entry to `/etc/libinput/local-overrides.quirks` (create that file and directory if it doesn't exist):
+**Note:** If you are **not** experiencing issues, you do not need to apply this fix. A future version of _libinput_ may resolve this issue. If unsure, you can either apply the quirk or first confirm the issue by tracking touch events using _libinput_.
 
+### Applying the Quirk for **Surface Laptop Studio** 
+
+1. Open `/etc/libinput/local-overrides.quirks` in a text editor:
+
+   ```bash
+   sudo nano /etc/libinput/local-overrides.quirks
+   ```
+
+2. Add the following configuration:
+
+   ```ini
+   [Microsoft Surface Laptop Studio Touchpad]
+   MatchVendor=0x045E
+   MatchProduct=0x09AF
+   MatchUdevType=touchpad
+   AttrPressureRange=25:10
+   AttrPalmPressureThreshold=500
+   ```
+
+3. Save and exit.
+
+4. Reload udev rules to apply the changes:
+
+   ```bash
+   sudo udevadm control --reload-rules && sudo udevadm trigger
+   ```
+
+
+**Note:** If the file does not exist, create it. Otherwise, append the above text to the end.
+
+### Calibration with **Libinput**
+
+If further tuning is required, you can gather pressure values using:
+
+```bash
+sudo libinput measure touchpad-pressure
 ```
-[Microsoft Surface Laptop Studio Touchpad]
-MatchVendor=0x045E
-MatchProduct=0x09AF
-MatchUdevType=touchpad
-AttrPressureRange=25:10
-AttrPalmPressureThreshold=500
-```
 
-You can tune those values and find more information about that at https://wayland.freedesktop.org/libinput/doc/latest/touchpad-pressure-debugging.html#touchpad-pressure-hwdb.
+For detailed calibration steps, refer to the official guide:  
+[Libinput Touchpad Pressure Debugging](https://wayland.freedesktop.org/libinput/doc/latest/touchpad-pressure-debugging.html#touchpad-pressure-hwdb).
 
-Specifically, `sudo libinput measure touchpad-pressure` can be used to inspect pressure values and resulting touch/palm detection.
-
+---
 ## Poor sound quality when playing on laptop speaker on 44.1kHz sample rate
 
-There is an issue that significantly drops sound quality on the laptop speakers at 44.1kHz (which does not appear in the Windows audio configuration). Perhaps it is caused by either DAC/driver's poor resampling code or misconfigured ALSA/driver. (```/proc/asound/PCH/codec#0``` reports that laptop speaker supports 44.1kHz)
 
-To fix this, you need to avoid using 44.1kHz on ALSA hw:0,0 and also on PulseAudio.
+There is an issue where playing audio at **44.1kHz** on the **laptop speakers** which results in noticeably degraded sound quality. This issue does **not** occur in Windows, nor is it seen when playing audio via **headphones**, which also support **44.1kHz** in Windows.
 
-For PulseAudio, since the default configuration of PulseAudio uses 44.1kHz as the main, you have to the change parameter `default-sample-rate` in PulseAudio daemon.conf to `48000`.
+This may be caused by **poor resampling in the DAC/driver** or a **misconfigured ALSA setup**. The codec reports **44.1kHz support** for the speakers, which can be verified by running:
 
-For PipeWire, it is set as 48kHz by default.
+```bash
+cat /proc/asound/PCH/codec#0
+```
 
-Note that the same configuration that causes low sound quality on the laptop speakers does not happen on headphones (which supports 44.1kHz in the Windows configuration).
+To avoid this issue, **do not use 44.1kHz on ALSA `hw:0,0` or in PulseAudio**.
+
+### **Fix: Force a 48kHz Sample Rate**
+If you experience this issue, configure **PulseAudio** to use **48kHz**:
+
+1. Open PulseAudio's configuration file:
+
+   ```bash
+   sudo nano /etc/pulse/daemon.conf
+   ```
+
+2. Locate (or add) the following lines:
+
+   ```ini
+   default-sample-rate = 48000
+   alternate-sample-rate = 48000
+   ```
+
+3. Save the file and restart PulseAudio:
+
+   ```bash
+   pulseaudio --kill && pulseaudio --start
+   ```
+
+**PipeWire defaults to 48kHz, so no adjustments should be required.**
+
+---
 
 ## Allow touchpad/keyboard on Wayland in slate mode
 
@@ -43,18 +100,23 @@ So you cannot use touchpad/keyboard on Wayland in slate-mode, like on Windows.
 
 This is only an issue on Wayland not X11. And only on kernel versions that implement Surface tablet mode for SLS.
 
-To fix this, you need to add the following quirk / hwdb entry to `/etc/libinput/local-overrides.quirks` (create that file and directory if it doesn't exist):
+To fix this, you need to add the following quirk / hwdb entry to /etc/libinput/local-overrides.quirks (create that file and directory if it doesn't exist):
 
-```
 [Microsoft Surface Laptop Studio Built-In Peripherals]
 MatchName=*Microsoft Surface*
 MatchDMIModalias=dmi:*svnMicrosoftCorporation:*pnSurfaceLaptopStudio:*
 ModelTabletModeNoSuspend=1
-```
 
-There is alternative way, by re-modprobe ```surface_aggregator_tabletsw``` with parameter of ```tablet_mode_in_slate_state=N```, note that this method also disable Linux tablet mode event from being triggered when put device in slate mode.
+
+There is alternative way, by re-modprobe 
+surface_aggregator_tabletsw
+ with parameter of 
+tablet_mode_in_slate_state=N
+, note that this method also disable Linux tablet mode event from being triggered when put device in slate mode.
 
 For more information see [here](https://github.com/linux-surface/linux-surface/issues/851#issuecomment-1172952359)
+
+---
 
 ## NVIDIA GPU locked at 10W power limit
 

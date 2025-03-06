@@ -117,7 +117,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |WiFi             | ✓    | ✓     | ✓        | ✓        | ✓         | ✓        | ✓       | ✓     | ✓      | ✓      | ✓      |
 |Bluetooth        | ✓¹⁵  | ✓¹⁵   | ✓        | ✓        | ✓         | ✓        | ✓       | ✓     | ✓      | ✓      | ✓      |
 |Speakers         | ✓    | ✓     | ✓        | ✓        | ✓         | ✓        | ✓       | ✓     | ✓      | ✓      | ✓      |
-|Buttons          | ✓    | ✓     | ✓²       | ✓²       | ✓¹        | ✓¹       | ?       | ✓     | ✓      | ✓      | ✓      |
+|Buttons          | ✓    | ✓     | ✓²       | ✓²       | ✓¹        | ✓¹       | ?       | ✓     | ✓      | ✓      | ❌<sup>25</sup>   |
 |Suspend          | ✓    | ✓     | ⁴        | ✓        | ?         | ?        | ¹⁹      | ✓     | ✓      | ✓      | ✓      |
 |Hibernate        | ✓    | ✓     | ✓        | ✓        | ?         | ?        | ?       | ✓     | ✓      | ✓      | ✓      |
 |S0ix³            | ✓    | ✓     | ✓        | ✓        | ✓¹¹       | ✓        | ?       | ✓     | ✓      | ✓      | ?      |
@@ -148,6 +148,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ²² Visit your device's wiki page for more details
 * ²³ Requires linux 5.15+ or linux-surface kernel
 * ²⁴ Requires linux 5.17+ or linux-surface kernel
+* <sup>25</sup> See [#767](https://github.com/linux-surface/linux-surface/issues/767)
 
 
 ## Features provided by the Surface Aggregator Module

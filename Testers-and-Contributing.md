@@ -50,6 +50,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [CrazyWolf13](https://github.com/CrazyWolf13) | Surface Pro 5 (2017) | Arch Linux | Hyperland / Gnome (Wayland) |
 | [chpetru64](https://github.com/chpetru64) | Surface Pro 7 (i5/8GB/128GB) | Debian Testing | GNOME (Wayland) |
 | [ZenerDeveloper](https://github.com/ZenerDeveloper) | Surface Pro 10 (i7/64GB/1TB) | Ubuntu / Manjaro | GNOME (Wayland) |
+| [Reasonable-Human](https://github.com/Reasonable-Human) | Surface Laptop Studio 2 (RTX 4070) | Debian Testing | KDE Plasma 6 (Wayland) |
 
 ### Support for new Devices
 

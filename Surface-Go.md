@@ -56,5 +56,5 @@ Sometimes regardless of the USB flash drive working in other machines and your s
 [1] https://github.com/jakeday/linux-surface/issues/554#issuecomment-682290246
 
 
-Older kernel does broke SGX!
+###Older kernel does broke SGX!
 On Linux with 5.1X kernels when you boot up the messages are that SGX is disabled and i you try to shutown the os will but the device wont shutdown just like MS-DOS. To fix this issues just install latest kernel and here you go! You dont need any special kernels i am running 6.13.0-generic kernel altough if you want you can install Linux surface kernel in order for secure boot becuase that generic kernel is unsigned howewer be sure to edit here i you find signed kernels for surface go 1 to make secure boot work

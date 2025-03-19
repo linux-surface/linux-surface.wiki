@@ -8,8 +8,6 @@ We provide a workaround that does this for you in the `surface-ath10k-firmware-o
 
 Your second option is to manually replace and remove the existing board files:
 
-- Replace `/usr/lib/firmware/ath10k/QCA6174/hw3.0/board-2.bin` with https://raw.githubusercontent.com/linux-surface/ath10k-firmware-override/main/board-2.bin
-
 ### LTE
 
 See [[this page|Surface-Go-2#enabling-the-lte-modem]] for setup information.

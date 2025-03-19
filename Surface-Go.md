@@ -4,12 +4,6 @@
 
 Your millage may vary but updates can be made without the need for Windows at your risk using: https://github.com/linux-surface/surface-uefi-firmware
 
-### Wi-Fi firmware
-
-_Note: This only applies to older firmware packages. Newer firmware releases have a fix. See https://github.com/linux-surface/linux-surface/issues/542 for details. Only continue with the text below if you experience any Wi-Fi related issues and/or your distribution does not provide recent firmware updates._
-
-To install and set up Wi-Fi firmware for the Surface Go, you will first need to install `linux-firmware` if you are not using Debian or `firmware-atheros` if you are.
-
 The upstream Wi-Fi firmware included in `linux-firmware`/`firmware-atheros` unfortunately does not contain the necessary board data (see e.g. [this](https://lore.kernel.org/ath10k/226790d7-75d8-bac3-9991-d73fa5b7df5b@hansg.org/T/#u) linux mailing-list post).
 To fix networking, you have to replace or override the firmware.
 This can be done in two ways:

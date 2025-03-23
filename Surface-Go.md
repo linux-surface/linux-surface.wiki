@@ -4,6 +4,8 @@
 
 Your millage may vary but updates can be made without the need for Windows at your risk using: https://github.com/linux-surface/surface-uefi-firmware
 
+### Wifi firmare for older firmare
+(This is only for older firmare which i dont have)
 We provide a workaround that does this for you in the `surface-ath10k-firmware-override` package. Simply installing this package and booting with a Surface kernel should fix any Wi-Fi issues. Wile the Surface Go works well without any special kernels, the packaged workaround unfortunately requires a patch that is not (and likely never will be, as it is a workaround) upstream. If you're interested in the details, have a look at the [repository](https://github.com/linux-surface/ath10k-firmware-override) of the package.
 
 Your second option is to manually replace and remove the existing board files:

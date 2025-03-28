@@ -41,6 +41,7 @@ Unsupported:
 - Surface RT 1, Surface RT 2 (See [Open Surface RT]( https://openrt.gitbook.io/open-surfacert/) instead.)
 - [[Surface Pro X|Surface-Pro-X]] (SPX) (see [here](https://github.com/linux-surface/surface-pro-x) and [here](https://github.com/Sonicadvance1/linux/issues/27) for ongoing work)
 - [[Surface Pro 9 (ARM/SQ3)|Surface-Pro-9-SQ3]]
+- [[Surface Pro 11 see this instead (https://github.com/dwhinham/linux-surface-pro-11)
 
 
 If your device is listed under "Unknown/Data needed" or not listed at all, feel free to help us out and have a look at providing us with some [diagnostic data](https://github.com/linux-surface/linux-surface/wiki/Testers-and-Contributing#support-for-new-devices).

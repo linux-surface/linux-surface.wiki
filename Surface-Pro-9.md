@@ -1,3 +1,11 @@
+## Disable "Secure Core" to Boot from USB
+
+If Secure Core is enabled in UEFI, then booting from USB Storage will not be attempted.
+
+Disable Secure Core during steps 3 or 4 of the [Installation and Setup Guide](https://github.com/linux-surface/linux-surface/wiki/Installation-and-Setup) (at the same time as when you adjust the secure boot settings)
+
+Secure Core can be re-enabled once the OS and patched surface kernel are fully installed.
+
 ## Screen flickering
   To solve it:
   1. open `/etc/default/grub`

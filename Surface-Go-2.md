@@ -48,12 +48,21 @@ Open a terminal and use the `efibootmgr --bootorder` option to alter the boot or
 
 you would enter `sudo efibootmgr --bootorder 0000,0001,0003,2001,2002` to tell the system to use the `rEFInd Boot Manager` first in the boot order.
 
+#### Disabling the Windows bootloader
 On any normal computer, the system would now boot the `rEFInd Boot Manager` on the next boot. But this is not the case with the Surface Go 2, where the `Windows Boot Manager` will force itself back to the top of the boot order.
 
 There is an easy workaround, though: **disable** the `Windows Boot Manager` with the `efibootmgr --inactive` option:
 
-`sudo efibootmgr --inactive --bootnum 0003` or `sudo efibootmgr -Ab 0003`
+`sudo efibootmgr --inactive --bootnum 0003` or `sudo efibootmgr -Ab 0003`  
 
+If you are using version 18 of `efibootmgr`, see `efibootmgr --version`, you will receive the following error:
+```
+efibootmgr: Boot entry 3 not found
+Could not set active state for Boot0003: No such file or directory
+```
+If so, either install version 17 of `efibootmgr` or build it from source at or after commit [3eac27c](https://github.com/rhboot/efibootmgr/commit/3eac27c5fccf93d2d6e634d6fe2a76d06708ec6e). See [#186](https://github.com/rhboot/efibootmgr/issues/186).
+
+#### Booting into Windows
 Both _GRUB_ and _rEFInd_ will auto-detect any Windows 10 installation and add it as a boot option in their boot menu, so you may still boot into Windows when you want or need to.
 
 ### WiFi

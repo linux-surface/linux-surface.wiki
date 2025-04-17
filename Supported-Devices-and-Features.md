@@ -83,29 +83,29 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Cameras          | ❌   | ¹⁰    | ¹⁰     | ¹⁰     | ?     | ✓     | ✓     | ✓     | ¹⁰    | ¹⁰    | ¹⁰    | ❌    | ❌     | ❌    | ❌         | ❌         | ❌         |
 
 
-### Surface Books and Surface Laptop Studio
+### Surface Books, Surface Laptop Studio and Surface Studios
 
-|**Hardware**        |**SB**|**SB2**|**SB3**|**SLS1**|**SLS2**|
-|:------------------:|:----:|:-----:|:-----:|:------:|:------:|
-|Keyboard            | ✓    | ✓     | ✓⁹    | ✓⁹     | ✓      |
-|Touchpad            | ✓    | ✓     | ✓⁹    | ✓¹²    | ✓²²    |
-|Tablet Mode         | ✓    | ✓     | ✓     | ✓¹⁶    | ✓      |
-|Touchscreen         | ✓¹   | ✓¹    | ✓¹    | ✓¹     | ✓¹     |
-|Pen                 | ✓¹   | ✓¹    | ✓¹    | ✓¹     | ?      |
-|WiFi                | ✓    | ✓     | ✓     | ✓      | ✓      |
-|Bluetooth           | ✓¹⁵  | ✓¹⁵   | ✓     | ✓      | ✓      |
-|Speakers            | ✓    | ✓     | ✓     | ✓      | ✓      |
-|Buttons             | ✓    | ✓     | ✓     | ✓      | ✓      |
-|SD Card Reader      | ✓    | ✓     | ✓     | N/A    | ✓      |
-|Suspend             | ✓    | ✓     | ✓     | ✓      | ?      |
-|Hibernate           | ✓    | ✓     | ✓     | ✓      | ?      |
-|S0ix ³              | ?    | ✓¹    | ?     | ✓      | ?      |
-|Sensors             | ✓    | ✓     | ?     | ✓      | ?      |
-|Battery Status      | ✓    | ✓⁸    | ✓⁹    | ✓⁹     | ✓      |
-|Performance Modes   | ❌    | ✓⁸    | ✓⁹    | ✓⁹     | ✓      |
-|Dedicated GPU       | ✓¹   | ✓⁹    | ✓⁹    | ✓      | ?      |
-|Clipboard Detachment| ✓    | ✓²²   | ✓²²   | N/A    | N/A    | 
-|Cameras             | ¹⁰   | ¹⁰    | ❌     | ✓      | ✓      |
+|**Hardware**        |**SB**|**SB2**|**SB3**|**SLS1**|**SLS2**|**SS1**|**SS2**|**SS2+**|
+|:------------------:|:----:|:-----:|:-----:|:------:|:------:|:------:|:------:|:------:|
+|Keyboard            | ✓    | ✓     | ✓⁹    | ✓⁹     | ✓      | ?    |   ?    |   ?    |
+|Touchpad            | ✓    | ✓     | ✓⁹    | ✓¹²    | ✓²²    | ?    |   ?    |   ?    |
+|Tablet Mode         | ✓    | ✓     | ✓     | ✓¹⁶    | ✓      | ?    |   ?    |   ?    |
+|Touchscreen         | ✓¹   | ✓¹    | ✓¹    | ✓¹     | ✓¹     | ?    |   ?    |   ?    |
+|Pen                 | ✓¹   | ✓¹    | ✓¹    | ✓¹     | ?      |  ?    |   ?    |   ?   |
+|WiFi                | ✓    | ✓     | ✓     | ✓      | ✓      |  ?
+|Bluetooth           | ✓¹⁵  | ✓¹⁵   | ✓     | ✓      | ✓      | ?    |   ?    |   ?    |
+|Speakers            | ✓    | ✓     | ✓     | ✓      | ✓      | ?    |   ?    |   ?    |
+|Buttons             | ✓    | ✓     | ✓     | ✓      | ✓      | ?    |   ?    |   ?    |
+|SD Card Reader      | ✓    | ✓     | ✓     | N/A    | ✓      | ?    |   ?    |   ?    |
+|Suspend             | ✓    | ✓     | ✓     | ✓      | ?      | ?    |   ?    |   ?    |
+|Hibernate           | ✓    | ✓     | ✓     | ✓      | ?      | ?    |   ?    |   ?    |
+|S0ix ³              | ?    | ✓¹    | ?     | ✓      | ?      | ?    |   ?    |   ?    |
+|Sensors             | ✓    | ✓     | ?     | ✓      | ?      | ?    |   ?    |   ?    |
+|Battery Status      | ✓    | ✓⁸    | ✓⁹    | ✓⁹     | ✓      | ?    |   ?    |   ?    |
+|Performance Modes   | ❌    | ✓⁸    | ✓⁹    | ✓⁹     | ✓      | ?    |   ?    |   ?    |
+|Dedicated GPU       | ✓¹   | ✓⁹    | ✓⁹    | ✓      | ?      | ?    |   ?    |   ?    |
+|Clipboard Detachment| ✓    | ✓²²   | ✓²²   | N/A    | N/A     | ?    |   ?    |   ?    |
+|Cameras             | ¹⁰   | ¹⁰    | ❌     | ✓      | ✓      | ?    |   ?    |   ?    |
 
 
 ### Surface Laptops

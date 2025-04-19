@@ -28,8 +28,12 @@ Why? Because ModemManager couldn’t even detect the modem. So I decided to go f
 # /usr/local/bin/lte_modem_fix.sh
 
 # Set cdc_ncm buffer sizes for stability
-tee /sys/bus/usb/devices/2-2/2-2:1.0/net/wwp0s20f0u2/cdc_ncm/rx_max <<< 16384
-tee /sys/bus/usb/devices/2-2/2-2:1.0/net/wwp0s20f0u2/cdc_ncm/tx_max <<< 16384
+echo 16383 | sudo tee /sys/bus/usb/devices/2-2/2-2:1.0/net/wwp0s20f0u2/cdc_ncm/rx_max
+echo 16383 | sudo tee /sys/bus/usb/devices/2-2/2-2:1.0/net/wwp0s20f0u2/cdc_ncm/tx_max
+
+echo 16384 | sudo tee /sys/bus/usb/devices/2-2/2-2:1.0/net/wwp0s20f0u2/cdc_ncm/rx_max
+echo 16384 | sudo tee /sys/bus/usb/devices/2-2/2-2:1.0/net/wwp0s20f0u2/cdc_ncm/tx_max
+
 
 # Turn on the modem
 mbimcli -d /dev/cdc-wdm0 --set-radio-state=on

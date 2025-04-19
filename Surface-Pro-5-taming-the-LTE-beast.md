@@ -90,7 +90,54 @@ Spoiler: It didn't work. `NotInitialized` and `ContextNotActivated` errors haunt
 
 Just to illustrate the madness:
 
-![LTE Saga Flowchart](images/surface-lte-saga.png)
++---------------------+
+| Power on Modem     |
+| (radio ON)         |
++---------+-----------+
+          |
+          v
++---------------------+
+| SIM Ready?          |
++---------+-----------+
+          |
+          v
++---------------------+
+| Network Registration|
+| (state: home)       |
++---------+-----------+
+          |
+          v
++---------------------+
+| Attach Packet Service
+| (often: NotInitialized)
++---------+-----------+
+          |
+          v
++---------------------+
+| Try Direct Connect  |
+| via mbimcli         |
+| (often: fails)      |
++---------+-----------+
+          |
+          v
++---------------------+
+| Try mbim-network    |
+| (says: Connected)   |
+| BUT no IP config    |
++---------+-----------+
+          |
+          v
++---------------------+
+| Retry everything.   |
+| Sacrifice coffee.   |
++---------+-----------+
+          |
+          v
++---------------------+
+| Final decision:     |
+| Buy USB LTE stick   |
++---------------------+
+
 
 ---
 

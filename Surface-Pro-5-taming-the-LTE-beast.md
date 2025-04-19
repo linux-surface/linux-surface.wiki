@@ -90,7 +90,7 @@ Spoiler: It didn't work. `NotInitialized` and `ContextNotActivated` errors haunt
 
 Just to illustrate the madness:
 
-![LTE Saga Flowchart](https://raw.githubusercontent.com/linux-surface/linux-surface/wiki/images/surface-lte-saga.png)
+![LTE Saga Flowchart](images/surface-lte-saga.png)
 
 ---
 

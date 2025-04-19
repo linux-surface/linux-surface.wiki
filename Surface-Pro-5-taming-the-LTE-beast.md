@@ -1,6 +1,7 @@
 # How I Tried to Tame the Surface LTE Modem under Linux (And Ended Up Buying a USB Stick)
 
 *An epic journey of bash, rage, and ritual LTE sacrifices.*
+Sorry, the comments in the script are German but I hope you get the point...
 
 ---
 

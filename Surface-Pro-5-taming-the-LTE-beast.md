@@ -1,14 +1,6 @@
-
 # How I Tried to Tame the Surface LTE Modem under Linux (And Ended Up Buying a USB Stick)
 
 *An epic journey of bash, rage, and ritual LTE sacrifices.*
-
----
-
-> ⚠️ **Note**: This is a community-driven workaround. The modem in the Surface Pro 5 is extremely picky.
-> If you want a reliable connection, consider using a USB LTE stick instead – see final notes below.
-
-> 🤖 **Special thanks to ChatGPT** for the code, ideas, and comic relief during this journey.
 
 ---
 
@@ -24,7 +16,7 @@
 
 ## ⚡ The Goal
 
-Use the built-in LTE modem *without* ModemManager.
+Use the built-in LTE modem *without* ModemManager.  
 Why? Because ModemManager couldn’t even detect the modem. So I decided to go full bash-samurai and do it myself.
 
 ---
@@ -90,7 +82,15 @@ Spoiler: It didn't work. `NotInitialized` and `ContextNotActivated` errors haunt
 
 ---
 
-## 🚫 The Endless Cycle
+## 🌀 A Messy Flowchart
+
+Just to illustrate the madness:
+
+![LTE Saga Flowchart](https://raw.githubusercontent.com/linux-surface/linux-surface/wiki/images/surface-lte-saga.png)
+
+---
+
+## 🔁 The Endless Cycle
 
 No matter what:
 - Radio: ON
@@ -138,6 +138,7 @@ function done() { echo -e "\e[32m[FERTIG]\e[0m $1"; }
 info "Starte LTE-Harakiri-Ritual für $DEVICE..."
 step "Setze Puffergrößen..."
 echo 16384 | sudo tee /sys/class/net/wwp0s20f0u2/cdc_ncm/rx_max
+
 echo 16384 | sudo tee /sys/class/net/wwp0s20f0u2/cdc_ncm/tx_max
 
 step "Aktiviere Funkmodul..."
@@ -173,22 +174,22 @@ It did nothing, except make me laugh. And that was *needed*.
 
 We ordered a **Huawei E3372h-320 USB LTE stick**.
 
-Because sometimes the smartest thing you can do is:
+Because sometimes the smartest thing you can do is:  
 > *"Turn off the Surface modem and turn on your sanity."*
 
 ---
 
 ## 🧪 A Word of Thanks
 
-This whole endeavor was made bearable thanks to ChatGPT who:
+This whole endeavor was made bearable thanks to [ChatGPT], who:
 - Offered scripts
 - Debugged bash commands
 - Provided moral support
 - Brought colors to despair
-- And created this glorious tale
+- Drew a flowchart and added levity
+- Helped publish this glorious tale
 
 If you're facing this exact hell, take my hand. Or a USB stick.
-
 
 **Happy Hacking.**
 
@@ -197,3 +198,4 @@ If you're facing this exact hell, take my hand. Or a USB stick.
 ---
 
 *PS: If this helped you or made you laugh while sobbing, star the repo and pour one out for `cdc-wdm0`. It tried.*
+

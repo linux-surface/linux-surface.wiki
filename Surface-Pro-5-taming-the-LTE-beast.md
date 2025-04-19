@@ -1,7 +1,14 @@
+
 # How I Tried to Tame the Surface LTE Modem under Linux (And Ended Up Buying a USB Stick)
 
 *An epic journey of bash, rage, and ritual LTE sacrifices.*
-Sorry, the comments in the script are German but I hope you get the point...
+
+---
+
+> ⚠️ **Note**: This is a community-driven workaround. The modem in the Surface Pro 5 is extremely picky.
+> If you want a reliable connection, consider using a USB LTE stick instead – see final notes below.
+
+> 🤖 **Special thanks to ChatGPT** for the code, ideas, and comic relief during this journey.
 
 ---
 
@@ -131,7 +138,6 @@ function done() { echo -e "\e[32m[FERTIG]\e[0m $1"; }
 info "Starte LTE-Harakiri-Ritual für $DEVICE..."
 step "Setze Puffergrößen..."
 echo 16384 | sudo tee /sys/class/net/wwp0s20f0u2/cdc_ncm/rx_max
-
 echo 16384 | sudo tee /sys/class/net/wwp0s20f0u2/cdc_ncm/tx_max
 
 step "Aktiviere Funkmodul..."
@@ -174,7 +180,7 @@ Because sometimes the smartest thing you can do is:
 
 ## 🧪 A Word of Thanks
 
-This whole endeavor was made bearable thanks to [ChatGPT] who:
+This whole endeavor was made bearable thanks to ChatGPT who:
 - Offered scripts
 - Debugged bash commands
 - Provided moral support
@@ -191,4 +197,3 @@ If you're facing this exact hell, take my hand. Or a USB stick.
 ---
 
 *PS: If this helped you or made you laugh while sobbing, star the repo and pour one out for `cdc-wdm0`. It tried.*
-

@@ -1,3 +1,4 @@
+
 # How I Tried to Tame the Surface LTE Modem under Linux (And Ended Up Buying a USB Stick)
 
 *An epic journey of bash, rage, and ritual LTE sacrifices.*
@@ -16,7 +17,7 @@
 
 ## ⚡ The Goal
 
-Use the built-in LTE modem *without* ModemManager.  
+Use the built-in LTE modem *without* ModemManager.
 Why? Because ModemManager couldn’t even detect the modem. So I decided to go full bash-samurai and do it myself.
 
 ---
@@ -27,15 +28,15 @@ Why? Because ModemManager couldn’t even detect the modem. So I decided to go f
 #!/bin/bash
 # /usr/local/bin/lte_modem_fix.sh
 
-# Set cdc_ncm buffer sizes for stability
+# Set initial buffer sizes (some firmwares need this twice, oddly enough)
 echo 16383 | sudo tee /sys/bus/usb/devices/2-2/2-2:1.0/net/wwp0s20f0u2/cdc_ncm/rx_max
 echo 16383 | sudo tee /sys/bus/usb/devices/2-2/2-2:1.0/net/wwp0s20f0u2/cdc_ncm/tx_max
 
+# Max out buffers again (some Surface modems apply the second one)
 echo 16384 | sudo tee /sys/bus/usb/devices/2-2/2-2:1.0/net/wwp0s20f0u2/cdc_ncm/rx_max
 echo 16384 | sudo tee /sys/bus/usb/devices/2-2/2-2:1.0/net/wwp0s20f0u2/cdc_ncm/tx_max
 
-
-# Turn on the modem
+# Turn on the modem’s radio
 mbimcli -d /dev/cdc-wdm0 --set-radio-state=on
 ```
 
@@ -86,7 +87,7 @@ Spoiler: It didn't work. `NotInitialized` and `ContextNotActivated` errors haunt
 
 ---
 
-## 🔁 The Endless Cycle
+## 🚫 The Endless Cycle
 
 No matter what:
 - Radio: ON
@@ -134,7 +135,6 @@ function done() { echo -e "\e[32m[FERTIG]\e[0m $1"; }
 info "Starte LTE-Harakiri-Ritual für $DEVICE..."
 step "Setze Puffergrößen..."
 echo 16384 | sudo tee /sys/class/net/wwp0s20f0u2/cdc_ncm/rx_max
-
 echo 16384 | sudo tee /sys/class/net/wwp0s20f0u2/cdc_ncm/tx_max
 
 step "Aktiviere Funkmodul..."
@@ -162,28 +162,35 @@ mbimcli -d $DEVICE --query-ip-configuration || fail "Keine IP erhalten. Opfer wu
 done "LTE Harakiri abgeschlossen. Ergebnis ungewiss."
 ```
 
-It did nothing, except make me laugh. And that was *needed*.
-
 ---
 
-## 🚪 The Final Straw
+## 🔁 ASCII Flowchart of Doom
 
-We ordered a **Huawei E3372h-320 USB LTE stick**.
-
-Because sometimes the smartest thing you can do is:  
-> *"Turn off the Surface modem and turn on your sanity."*
+```text
+Is LTE working?
+ └─> No?
+      └─> Did you try mbimcli?
+             ├─> Yes
+             │    └─> Still no IP?
+             │         ├─> Yes → Try mbim-network
+             │         │     ├─> Says connected?
+             │         │     │     ├─> IP received? → 🎉 Miracle!
+             │         │     │     └─> No → 🙃 False hope, return to Harakiri
+             │         │     └─> Says failed → 🙃 Return to Harakiri
+             │         └─> No → 🎉 You are the chosen one!
+             └─> No → Do it now, young padawan.
+```
 
 ---
 
 ## 🧪 A Word of Thanks
 
-This whole endeavor was made bearable thanks to [ChatGPT], who:
+This whole endeavor was made bearable thanks to [ChatGPT] who:
 - Offered scripts
 - Debugged bash commands
 - Provided moral support
 - Brought colors to despair
-- Drew a flowchart and added levity
-- Helped publish this glorious tale
+- And created this glorious tale
 
 If you're facing this exact hell, take my hand. Or a USB stick.
 
@@ -194,4 +201,3 @@ If you're facing this exact hell, take my hand. Or a USB stick.
 ---
 
 *PS: If this helped you or made you laugh while sobbing, star the repo and pour one out for `cdc-wdm0`. It tried.*
-

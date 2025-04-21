@@ -199,5 +199,54 @@ If you're facing this exact hell, take my hand. Or a USB stick.
 > "Not all who `mbimcli` are connected."
 
 ---
+## 📶 LTE on Surface Pro after OS Upgrade from Windows 10 to Manjaro
 
-*PS: If this helped you or made you laugh while sobbing, star the repo and pour one out for `cdc-wdm0`. It tried.*
+After ditching Windows 10 (with great relief) and installing **Manjaro Linux** on the **Surface Pro 5 (2017)**, the journey to enable LTE started with hope, descended into chaos, and ended with the ceremonial summoning of external USB hardware.
+
+---
+
+### 🛠️ Key Steps Taken:
+
+- Installed the [`linux-surface`](https://github.com/linux-surface/linux-surface) kernel
+- Removed `ModemManager` and wrote custom Bash scripts
+- Dug deep into `mbimcli`, `mbim-network`, and `cdc-wdm0` quirks
+- Battled the dreaded `NotInitialized` and `ContextNotActivated` errors
+- Rebooted. Repeatedly. Logged. Prayed.  
+- **Nothing worked**
+
+---
+
+### 🧪 Outcome:
+
+- The Surface’s internal LTE modem (ID `045e:094a`) is detected
+- SIM card registers successfully in the mobile network
+- Connection commands (`--connect`, `--attach-packet-service`) claim success
+- But the final IP configuration fails every time
+- Result: **No usable Internet** – just logs full of broken dreams
+
+---
+
+### ✅ Workaround: Use External Hardware
+
+> “If your modem doesn’t speak Linux, bring your own translator.”
+
+A **ZTE MF79U** USB LTE stick was ordered as a workaround:
+
+- Plug-and-play LTE + WiFi hotspot
+- Supports up to 10 devices
+- Fully compatible with NetworkManager
+- *And it just works*
+
+---
+
+### 🧞‍♂️ Lessons Learned:
+
+- Linux can tame many beasts, but some just bite
+- Bash scripts, `mbimcli`, and a good log file can show you the soul of your modem
+- If it says *“NotInitialized”*, it means *“NotToday”*
+- External USB modems: cheaper than therapy
+
+---
+
+> _Stay tuned for part two: “Between Despair and Hope – LTE with a Surface Pro Tablet PC (with USB stick)”_
+

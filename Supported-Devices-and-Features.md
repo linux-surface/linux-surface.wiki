@@ -80,7 +80,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Sensors          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ✓¹⁷   | ✓          | ✓         | ❌         |
 |Battery Status   | ✓⁵   | ✓     | ✓      | ✓²⁴    | ✓     | ✓     | ✓     | ✓     | ✓     | ✓⁸    | ✓⁸    | ✓⁹    | ✓⁹     | ✓⁹    | ✓⁹         | ✓⁹         | ❌         |
 |Performance Modes| ❌   | ❌    | ❌     | ❌      | ?     | ❌    | ❌    | ❌    | ❌    | ✓⁹    | ✓⁹    | ✓⁹    | ✓⁹     | ✓⁹    | ✓⁹         | ✓⁹         | ?         
-|Cameras          | ❌   | ¹⁰    | ¹⁰     | ¹⁰     | ?     | ✓     | ✓     | ✓     | ¹⁰    | ¹⁰    | ¹⁰    | ❌    | ❌     | ❌    | ❌         | ❌         | ❌         |
+|Cameras          | ❌   |  ✓²⁶ |   ✓²⁶  |  ✓²⁶     | ?     | ✓     | ✓     | ✓     |  ✓²⁶   |  ✓²⁶   |  ✓²⁶  | ❌    | ❌     | ❌    | ❌         | ❌         | ❌         |
 
 
 ### Surface Books, Surface Laptop Studio and Surface Studios
@@ -150,8 +150,8 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ²² Visit your device's wiki page for more details
 * ²³ Requires linux 5.15+ or linux-surface kernel
 * ²⁴ Requires linux 5.17+ or linux-surface kernel
-* <sup>25</sup> See [#767](https://github.com/linux-surface/linux-surface/issues/767)
-
+* ²⁵<sup>25</sup> See [#767](https://github.com/linux-surface/linux-surface/issues/767)
+* ²⁶ Requires either Linux-Surface Fedora or Zabbly kernel with libcamera installed.
 
 ## Features provided by the Surface Aggregator Module
 

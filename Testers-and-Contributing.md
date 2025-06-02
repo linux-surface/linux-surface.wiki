@@ -14,8 +14,8 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [Tyler-Italiano](https://github.com/Tyler-Italiano) | Surface Go 3 | Fedora | Gnome |
 | [PhilDevProg](https://github.com/PhilDevProg) | Surface Go 3 (i3/8GB/128GB) | Fedora | GNOME |
 | [Dinnerboard](https://github.com/Dinnerboard) | Surface Go 3 (Pentium/8GB/128GB) | Ubuntu22.04.2 LTS | GNOME |
-| [dacervera](https://github.com/dacerver) | Surface Go 3 (i3/8GB/256GB/LTE) | Linux Mint 22.1 | Cinnamon |
-| [dacervera](https://github.com/dacerver) | Surface Go 4 (N200/8GB/256GB) | Linux Mint 22.1 | Cinnamon |
+| [dacervera](https://github.com/dacervera) | Surface Go 3 (i3/8GB/256GB/LTE) | Linux Mint 22.1 | Cinnamon |
+| [dacervera](https://github.com/dacervera) | Surface Go 4 (N200/8GB/256GB) | Linux Mint 22.1 | Cinnamon |
 | [esm7](https://github.com/esm7) | Surface Go 4 (N200/8GB/256GB) | Manjaro Sway | Sway
 | [ceckertz](https://github.com/ceckertz)| Surface Laptop 1 (Intel, 8GB)| Fedora | Gnome/ KDE|
 | [lecram1989](https://github.com/lecram1989) | Surface Laptop 2 (Intel) | Manjaro | KDE Plasma 5 |

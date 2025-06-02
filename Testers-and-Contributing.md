@@ -33,7 +33,6 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [nickdepinet](https://github.com/nickdepinet) | Surface Laptop Go 2 (8gb/256) | Ubuntu 22.04 | Gnome |
 | [wtfcxt](https://github.com/wtfcxt) | Surface Laptop Go 3 (8GB/256GB) | Ubuntu 24.04 | GNOME (Wayland) |
 | [Reasonable-Human](https://github.com/Reasonable-Human) | Surface Laptop Studio 2 (RTX 4070) | Debian Testing | KDE Plasma 6 (Wayland) |
-| [Fred-Barclay](https://github.com/Fred-Barclay) | Surface Pro 2017  | Ubuntu 19.10 | Gnome 3 |
 | [benajminfaul2](https://github.com/benjaminfaul2) | Surface Pro 3 | Xubuntu 19.10 | Xfce 4.14 |
 | [dplrs](https://github.com/dplrs) | Surface Pro 3 | Ubuntu 20.04.1 LTS | GNOME 3 |
 | [Newbytee](https://github.com/Newbytee) | Surface Pro 3 | Fedora | GNOME 3 (Wayland) |
@@ -43,6 +42,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [taivlam](https://github.com/taivlam) | Surface Pro 4 (i5, 8 GB RAM) | Arch Linux | AwesomeWM |
 | [vaab](https://github.com/vaab) | Surface Pro 4 (i7, 16G) | Ubuntu 20.04 | Unity |
 | [sphh](https://github.com/sphh) | Surface Pro 5 (2017) | Linux Mint 19.3 | Cinnamon |
+| [Fred-Barclay](https://github.com/Fred-Barclay) | Surface Pro 2017  | Ubuntu 19.10 | Gnome 3 |
 | [CrazyWolf13](https://github.com/CrazyWolf13) | Surface Pro 5 (2017) | Arch Linux | Hyperland / Gnome (Wayland) |
 | [chpetru64](https://github.com/chpetru64) | Surface Pro 7 (i5/8GB/128GB) | Debian Testing | GNOME (Wayland) |
 | [buchwasa](https://github.com/buchwasa) | Surface Pro 7 (i5) | Pop!_OS/Arch | GNOME 3 (Wayland) |

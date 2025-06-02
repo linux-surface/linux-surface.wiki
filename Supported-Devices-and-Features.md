@@ -67,7 +67,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Touchpad         | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓¹    | ✓¹         | ✓¹         | ❌         |
 |Tablet Mode      | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓¹         | ✓¹         | ✓         |
 |Touchscreen      | ✓⁵   | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ✓¹    | ✓¹     | ✓¹    | ✓¹         | ✓¹         | ✓¹         
-|Pen              | ✓⁵   | ✓     | ✓      | ✓      | ?     | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ✓¹    | ✓¹     | ✓¹    | ✓¹         |  ✓¹        | ✓¹         
+|Pen              | ✓⁵   | ✓     | ✓      | ✓      | ✓²⁷   | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ✓¹    | ✓¹     | ✓¹    | ✓¹         |  ✓¹        | ✓¹         
 |WiFi             | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓          | ✓         | ❌         |
 |LTE              | ✓⁵   | ✓⁷    | ✓⁷     | ✓⁷     | ?     | N/A   | N/A   | N/A   | N/A   | ✓⁷    | N/A   | N/A   | ✓      | ✓     | N/A        | N/A         | ❌         |
 |Bluetooth        | ✓¹⁵  | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓¹⁵   | ✓   | ✓¹⁵   | ✓¹⁵   | ✓     | ✓      | ✓     | ✓          | ✓         | ✓         
@@ -152,6 +152,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ²⁴ Requires linux 5.17+ or linux-surface kernel
 * ²⁵<sup>25</sup> See [#767](https://github.com/linux-surface/linux-surface/issues/767)
 * ²⁶ Requires either Linux-Surface Fedora or Zabbly kernel with libcamera installed.
+* ²⁷ Tested with Surface Pen model 1776. Basic writing support; no noticeable support for gestures, eraser, etc.
 
 ## Features provided by the Surface Aggregator Module
 

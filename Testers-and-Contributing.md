@@ -51,8 +51,8 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [chpetru64](https://github.com/chpetru64) | Surface Pro 7 (i5/8GB/128GB) | Debian Testing | GNOME (Wayland) |
 | [ZenerDeveloper](https://github.com/ZenerDeveloper) | Surface Pro 10 (i7/64GB/1TB) | Ubuntu / Manjaro | GNOME (Wayland) |
 | [Reasonable-Human](https://github.com/Reasonable-Human) | Surface Laptop Studio 2 (RTX 4070) | Debian Testing | KDE Plasma 6 (Wayland) |
-| [dacervera](https://github.com/dacerver) | Surface Go 3 (i3/8GB/256GB/LTE) | Linux Mint | Cinnamon |
-| [dacervera](https://github.com/dacerver) | Surface Go 4 (N200/8GB/256GB) | Linux Mint | Cinnamon |
+| [dacervera](https://github.com/dacerver) | Surface Go 3 (i3/8GB/256GB/LTE) | Linux Mint 22.1 | Cinnamon |
+| [dacervera](https://github.com/dacerver) | Surface Go 4 (N200/8GB/256GB) | Linux Mint 22.1 | Cinnamon |
 
 
 ### Support for new Devices

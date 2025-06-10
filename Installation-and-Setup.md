@@ -44,6 +44,7 @@ via Windows Update. It should fix various hardware-level bugs.
 
 1. **Make a bootable USB**
     - Follow your distribution's guide to make an install medium that will be used for installing Linux.
+    - [Pop!_OS Instructions] (https://support.system76.com/articles/live-disk/)
     - [Ubuntu instructions](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows)
     - [Arch instructions](https://wiki.archlinux.org/index.php/USB_flash_installation_media)
     - [Fedora instructions](https://docs.fedoraproject.org/en-US/fedora/f31/install-guide/install/Preparing_for_Installation/#sect-preparing-boot-media)

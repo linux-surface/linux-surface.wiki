@@ -2,7 +2,7 @@ _Please note that most distros currently don't have an onscreen keyboard for the
 
 ## Disk Encryption on Devices with Keyboard Connected via the Surface Aggregator Module
 
-On devices where the keyboard is connected via the Surface Aggregator Module, i.e. the Surface Laptop 2, 3, and 4, the Surface Book 3, as well as the Surface Laptop Studio, you need to ensure that the required drivers are included in the initramfs/initrd.
+On devices where the keyboard is connected via the Surface Aggregator Module, i.e. the Surface Laptop 1, 2, 3, and 4, the Surface Book 3, as well as the Surface Laptop Studio, you need to ensure that the required drivers are included in the initramfs/initrd.
 
 To do this, you need to ensure that the following modules are included in the initramfs/initrd (e.g. by editing `mkinitcpio.conf` or alike depends on your used OS distribution):
 

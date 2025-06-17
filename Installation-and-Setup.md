@@ -39,6 +39,7 @@ via Windows Update. It should fix various hardware-level bugs.
   - It is critical to proceed with the note below because some devices requires some extra configuration.
   - See the [Disk Encryption wiki](https://github.com/linux-surface/linux-surface/wiki/Disk-Encryption) only for configuring on after-installed system, you have to adapt instructions and do some extra tasks if you enable it from the installer system.
   - If you decide to enable disk encryption later, you will have to do this step if you have not done so already.
+  - As a fallback, you may be able to unlock using a USB keyboard, although the above setup is still necessary in case this fails as well.
 
 **Note:** Each device comes with its own set of quirks that need some tweaking. Visit the [[Hardware|Supported-Devices-and-Features]] page, and look at your device's wiki page to find more instructions. You may want to have a look at those before you start your installation process (and likely also afterwards).
 

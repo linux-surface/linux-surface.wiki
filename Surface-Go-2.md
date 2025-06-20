@@ -151,5 +151,6 @@ Note that in this property, 10 = fastest and 50 = slowest. The number between pa
 Experiment with a value that works for you.
 
 4. If this works, now it still has to be made permanent, or else you need to repeat this fix on every boot. 
-A simple workaround is to create an scroll-fix.sh file, with this command inside `xinput setp-prop {device-id}{prop-id}{your-value}`, make it executable and add it to the starting apps of your system.
+A simple workaround is to create an scroll-fix.sh file, with this command inside: `xinput setp-prop {device-id}{prop-id}{your-value}`, make it executable and add it to the starting apps of your system.
+
 

@@ -115,7 +115,7 @@ If the script contains the correct interface name and USB device ID for your mod
 
 Once your script is working, have it run on system startup through a startup script, a rc.local file or a systemd service, depending on your Linux distribution.
 
-## Post install - Scroll Speed Fix
+### Post install - Scroll Speed Fix
 A common issue is that the scroll from the Surface Go Typecover touchpad is too fast / too sensitive. 
 Specifically for the Surface Go2, a simple fix is to directly adjust the xinput props.
 Step-by-Step: 
@@ -152,5 +152,12 @@ Experiment with a value that works for you.
 
 4. If this works, now it still has to be made permanent, or else you need to repeat this fix on every boot. 
 A simple workaround is to create an scroll-fix.sh file, with this command inside: `xinput setp-prop {device-id}{prop-id}{your-value}`, make it executable and add it to the starting apps of your system.
+
+## post install fix : Ubuntu Based Distros - Firefox touch scroll selecting text instead of scrolling
+As seen here: [Ask Ubuntu](https://askubuntu.com/questions/978226/how-to-make-touch-screen-scrolling-work-in-firefox-quantum)
+
+You need to launch Firefox with a xinput tweak, which can be made permanent by running the following command: 
+
+`sudo sed -i "s|Exec=|Exec=env MOZ_USE_XINPUT2=1 |g" /usr/share/applications/firefox.desktop`
 
 

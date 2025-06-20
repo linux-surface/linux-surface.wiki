@@ -114,3 +114,42 @@ If the script throws a `No such file or directory` error, check your modem's int
 If the script contains the correct interface name and USB device ID for your modem, but the modem is still not showing up in ModemManager, then reboot into Windows 10 and make sure that the LTE modem is configured to use your SIM card and not the eSIM. Then reboot into Linux and run the above script again.
 
 Once your script is working, have it run on system startup through a startup script, a rc.local file or a systemd service, depending on your Linux distribution.
+
+## Post install - Scroll Speed Fix
+A common issue is that the scroll from the Surface Go Typecover touchpad is too fast / too sensitive. 
+Specifically for the Surface Go2, a simple fix is to directly adjust the xinput props.
+Step-by-Step: 
+
+1. On a terminal, type `xinput` to list the devices and note the id number of the touchpad. On the example below, id = 11
+
+```bash
+ xinput
+⎡ Virtual core pointer                    	id=2	[master pointer  (3)]
+⎜   ↳ Virtual core XTEST pointer              	id=4	[slave  pointer  (2)]
+⎜   ↳ Microsoft Surface Type Cover Consumer Control	id=9	[slave  pointer  (2)]
+⎜   ↳ Microsoft Surface Type Cover Mouse      	id=10	[slave  pointer  (2)]
+⎜   ↳ Microsoft Surface Type Cover Touchpad   	id=11	[slave  pointer  (2)]
+⎜   ↳ ELAN9038:00 04F3:2A1C                   	id=12	[slave  pointer  (2)]
+⎣ Virtual core keyboard                   	id=3	[master keyboard (2)]
+    ↳ Virtual core XTEST keyboard             	id=5	[slave  keyboard (3)]
+    ↳ Video Bus                               	id=6	[slave  keyboard (3)]
+    ↳ Power Button                            	id=7	[slave  keyboard (3)]
+    ↳ Microsoft Surface Type Cover            	id=8	[slave  keyboard (3)]
+    ↳ ELAN9038:00 04F3:2A1C Stylus            	id=13	[slave  keyboard (3)]
+    ↳ Intel HID events                        	id=14	[slave  keyboard (3)]
+    ↳ Intel HID 5 button array                	id=15	[slave  keyboard (3)]
+    ↳ AT Translated Set 2 keyboard            	id=16	[slave  keyboard (3)]
+    ↳ Microsoft Surface Type Cover Consumer Control	id=17	[slave  keyboard (3)]
+
+```
+
+2. Now run `xinput list-props 11` (be sure to replace 11 by your id number) to list all of the properties for this device.
+One of the output lines should read  "libinput Scrolling Pixel Distance (346): xx" where xx is a value between 10 and 50. 
+Note that in this property, 10 = fastest and 50 = slowest. The number between parenthesis (in this example 346) is the property id. 
+
+3. Modify this property by running: `xinput set-prop 11 346 50` (in this example, device 11, property 346, set value to: 50 (slowest) )  
+Experiment with a value that works for you.
+
+4. If this works, now it still has to be made permanent, or else you need to repeat this fix on every boot. 
+A simple workaround is to create an scroll-fix.sh file, with this command inside `xinput setp-prop {device-id}{prop-id}{your-value}`, make it executable and add it to the starting apps of your system.
+

@@ -20,6 +20,7 @@ If you have successfully enabled your camera on a device not yet in this table, 
 | Surface Pro 7+		| IPU6		| OV5693 🚫 	| OV8865 🚫 	|  OV7251 🚫 	|
 | Surface Pro 8			| IPU6		| OV5693 🚫 	| OV13858 🚫 	|  VD55G0 🚫 	|
 | Surface Pro 9	(Intel)		| IPU6		| OV5693 🚫	| OV13858 🚫	|  VD55G0 (?) 🚫 |
+| Surface Pro 10        	| IPU6		| IMX681 🚫	| OV13858 🚫	|  VD55G0 🚫 	|
 | Surface Book 1		| IPU3		| OV5693 ✅ 	| OV8865 ✅	|  OV7251 🚫 	|
 | Surface Book 2 13"		| IPU3		| OV5693 ✅ 	| OV8865 ✅	|  OV7251 🚫 	|
 | Surface Book 3		| IPU4		| OV5693 🚫 	| OV8865 🚫	|  OV7251 🚫 	|

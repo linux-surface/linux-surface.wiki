@@ -56,8 +56,9 @@ via Windows Update. It should fix various hardware-level bugs.
     - Right click on the Windows partition and shrink the volume as much as you'd like (a minimum of 50 GB is recommended).
 
 3. **[Disable secure boot](https://docs.microsoft.com/en-us/windows-hardware/manufacture/desktop/disabling-secure-boot)**
+
 **Warning:**
-   - If a current drive or partition in the system has BitLocker or a similar disk encryption, *disable it before* disabling secure boot, or make sure you have a recovery key. Otherwise, you may lose all data on the encrypted drive.
+   - If a current drive or partition in the system has BitLocker or a similar disk encryption, **disable it before** disabling secure boot, or make sure you have a recovery key. Otherwise, you may lose all data on the encrypted drive.
    - Only do this if your distribution doesn't support Secure Boot. 
    - Fedora, Debian / Ubuntu and openSUSE all support it, while Arch installation media doesn't. (can enable after install)
    - If the USB doesn't boot because of verification errors, just disable it.

@@ -1,7 +1,7 @@
 Like the original Surface Go, the **Surface Go 2** does not require any special kernel such as the _Surface Kernel_ to work almost perfectly on a modern Linux distribution (tested on Manjaro Linux 20.0.1 GNOME Edition with the stock 5.6.x kernel).
 Apart from the cameras, almost every device on the system works out of the box and only a few devices require minimal efforts to get up and running.
 
-Nevertheless, the device does have a few quirks probably made on purpose by Micro$oft in order to make the installation of a Linux distribution less straightforward than it ought to be. The quirks are essentially related to the boot manager and are the same as on the original Surface Go.
+Nevertheless, the device does have a few quirks probably made on purpose by Microsoft in order to make the installation of a Linux distribution less straightforward than it ought to be. The quirks are essentially related to the boot manager and are the same as on the original Surface Go.
 
 I recommend installing Linux alongside Windows, which makes it easier to install firmware updates on the device and configure some hardware devices such as the LTE modem.
 

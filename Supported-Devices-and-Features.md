@@ -36,7 +36,6 @@ Unknown/Data needed:
 - [[Surface Studio 1|Surface-Studio]]
 - [[Surface Studio 2|Surface-Studio-2]]
 - [[Surface Studio 2+|Surface-Studio-2p]]
-- [[Surface Pro 12-inch|Surface-Pro-12-inch]] (SP12-in)
 - [[Surface Pro 11 (businness model)|Surface-Pro 11(Intel)]]
 
 Unsupported:
@@ -44,6 +43,7 @@ Unsupported:
 - [[Surface Pro X|Surface-Pro-X]] (SPX) (see [here](https://github.com/linux-surface/surface-pro-x) and [here](https://github.com/Sonicadvance1/linux/issues/27) for ongoing work)
 - [[Surface Pro 9 (ARM/SQ3)|Surface-Pro-9-SQ3]]
 - [[Surface Pro 11]] see this instead (https://github.com/dwhinham/linux-surface-pro-11)
+- [[Surface Pro 12-inch|Surface-Pro-12-inch]] (SP12-in) (See [here](https://github.com/harrisonvanderbyl/surface-pro-12-inch-linux))
 - [[Surface Laptop 7]] 
 
 

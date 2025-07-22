@@ -10,3 +10,17 @@
 ### Suspend
   - Symptoms: (TBA)
   - Workarounds: (N/A yet)
+### Disk Encryption
+  - To get disk encryption to work, the following modules needed to be added
+```
+pinctrl_alderlake
+intel_lpss
+intel_lpss_pci
+8250_dw
+surface_hid_core
+surface_hid
+surface_aggregator_registry
+surface_aggregator_hub
+surface_aggregator
+hid_multitouch
+```

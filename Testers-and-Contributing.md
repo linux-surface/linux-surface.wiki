@@ -31,7 +31,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [rlad78](https://github.com/rlad78) | Surface Laptop Go (8gb/128) | Fedora | Gnome |
 | [nickdepinet](https://github.com/nickdepinet) | Surface Laptop Go (8gb/128) | LMDE5 | Cinnamon |
 | [nickdepinet](https://github.com/nickdepinet) | Surface Laptop Go 2 (8gb/256) | Ubuntu 22.04 | Gnome |
-| [wtfcxt](https://github.com/wtfcxt) | Surface Laptop Go 3 (8GB/256GB) | Ubuntu 24.04 | GNOME (Wayland) |
+| [wtfcxt](https://github.com/wtfcxt) | Surface Laptop Go 3 (8GB/256GB) | Arch Linux | KDE Plasma (Wayland) |
 | [Reasonable-Human](https://github.com/Reasonable-Human) | Surface Laptop Studio 2 (RTX 4070) | Debian Testing | KDE Plasma 6 (Wayland) |
 | [benajminfaul2](https://github.com/benjaminfaul2) | Surface Pro 3 | Xubuntu 19.10 | Xfce 4.14 |
 | [dplrs](https://github.com/dplrs) | Surface Pro 3 | Ubuntu 20.04.1 LTS | GNOME 3 |

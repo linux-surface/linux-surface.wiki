@@ -152,7 +152,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ²² Visit your device's wiki page for more details
 * ²³ Requires linux 5.15+ or linux-surface kernel
 * ²⁴ Requires linux 5.17+ or linux-surface kernel
-* ²⁵<sup>25</sup> See [#767](https://github.com/linux-surface/linux-surface/issues/767)
+* ²⁵ See [#767](https://github.com/linux-surface/linux-surface/issues/767)
 * ²⁶ Requires libcamera and kernel >=6.14.?
 * ²⁷ Tested with Surface Pen model 1776. Basic writing support; no noticeable support for gestures, eraser, etc.
 

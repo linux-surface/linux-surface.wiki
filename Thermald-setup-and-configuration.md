@@ -23,7 +23,7 @@ After you install thermald you can start it via systemd and it will start automa
 You can check thermald status via:
 `systemctl status thermald`
 
-Now thermald will try to prevent CPU temperature from reaching more than 40 C in a slimier way to windows.
+Now thermald will try to prevent CPU temperature from reaching more than 40 °C in a similar way to windows.
 
 this is the easiest way to prevent over heating but not the optimal yet. 
 

@@ -200,7 +200,7 @@ Right now only applications using libcamera (directly or indirectly, e.g. via th
 It is, however, possible to use gstreamer to create a loopback device.
 To do this, you have to install `v4l2loopback-dkms` (if you're using Secure Boot you have to also follow this guide: https://github.com/umlaeute/v4l2loopback/wiki/Secure-Boot) and run
 ```
-sudo modprobe v4l2loopback video_nr=42 card_label="virtualcam" exclusive_caps=1
+sudo modprobe v4l2loopback video_nr=42 card_label="virtualcam" exclusive_caps=1 max_buffers=4
 ```
 to set up the kernel module and
 ```

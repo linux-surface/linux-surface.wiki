@@ -1,1 +1,0 @@
-Currently working well with Pop_OS! 22.04. Fedora (KDE and Workstation) is unable to boot, despite successful installation announcement. 

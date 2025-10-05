@@ -1,0 +1,1 @@
+Currently working well with PopOS 22.04. Fedora (KDE and Workstation) doesn't boot despite successful installation announcement.

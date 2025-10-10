@@ -44,6 +44,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [sphh](https://github.com/sphh) | Surface Pro 5 (2017) | Linux Mint 19.3 | Cinnamon |
 | [Fred-Barclay](https://github.com/Fred-Barclay) | Surface Pro 2017  | Ubuntu 19.10 | Gnome 3 |
 | [CrazyWolf13](https://github.com/CrazyWolf13) | Surface Pro 5 (2017) | Arch Linux | Hyperland / Gnome (Wayland) |
+| [Flock137](https://github.com/Flock137) | Surface Pro 6 | CachyOS | KDE (Wayland) |
 | [chpetru64](https://github.com/chpetru64) | Surface Pro 7 (i5/8GB/128GB) | Debian Testing | GNOME (Wayland) |
 | [buchwasa](https://github.com/buchwasa) | Surface Pro 7 (i5) | Pop!_OS/Arch | GNOME 3 (Wayland) |
 | [danielzgtg](https://github.com/danielzgtg)  | Surface Pro 7 | Ubuntu 19.10   | KDE Plasma 5 |
@@ -53,7 +54,6 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [zavon](https://github.com/Zavon) | Surface Pro 9 (13.5"/i7) | Arch Linux | i3 |
 | [wtfcxt](https://github.com/wtfcxt) | Surface Pro 9 (I7-1255U, 16GB/512GB) | Ubuntu 24.04 | GNOME (Wayland) |
 | [ZenerDeveloper](https://github.com/ZenerDeveloper) | Surface Pro 10 (i7/64GB/1TB) | Ubuntu / Manjaro | GNOME (Wayland) |
-| [Flock137](https://github.com/Flock137) | Surface Pro 6 | CachyOS | KDE (Wayland) 
 | [sarnettr-afk](https://github.com/sarnettr-afk) | Surface Book 2 | Fedora | Gnome |
 
 

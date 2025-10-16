@@ -38,6 +38,8 @@ To prevent overheating install:
 		- looks like everything is working out of the box (not tested extensively).
 - Manjaro 23.0.4:
 		- the bluetooth and Wifi does not work out of the box. (re)install marvell firmware to get it working (see above)
+- Linux Mint 22.2:
+		- Everything works out of the box. You just need to also change some settings to get the brightness toggle buttons on the bluetooth keyboard.
 
 ## RAM usage
 Amount of RAM usage at start 

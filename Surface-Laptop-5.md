@@ -10,8 +10,25 @@
 ### Suspend
   - Symptoms: (TBA)
   - Workarounds: (N/A yet)
-### Disk Encryption
-  - To get disk encryption to work, the following modules needed to be added
+
+### Debian Tips
+
+#### Installation
+- Debian 12/13: Use text installer with USB keyboard (no Surface Dock). Installer will not be able to find Surface Laptop keyboard or touchpad and will freeze.
+- Debian 14: Graphical installation is possible with Surface Dock 2 (USB keyboard and mouse). Can also use USB keyboard directly. Surface Laptop keyboard and touchpad will not work, but installer should not freeze. 
+
+#### Encryption - Debian 14 (Forky)
+- Debian 14 switched from GRUB-level LUKS unlock to systemd-cryptsetup inside the initramf, so most modules will be present. Confirmed surface dock with external USB keyboard works for decrypt with no tweaks required.
+
+- To get Surface Laptop 5 keyboard to work, only need to add the following modules to /etc/initramfs-tools/module and then run sudo update-initramfs -u -k all
+```
+# Surface bits needed *early* (before decrypt)
+surface_aggregator_registry
+surface_hotplug
+```
+
+#### Encryption - Debian 12 and Debian 13
+- To get disk encryption to work, consider adding the following modules and regenerate initramfs
 ```
 pinctrl_alderlake
 intel_lpss

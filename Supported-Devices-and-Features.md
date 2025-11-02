@@ -30,6 +30,7 @@ Devices supported by linux-surface:
 - [[Surface Pro 8|Surface-Pro-8]] (SP8)
 - [[Surface Pro 9 (Intel)|Surface-Pro-9]] (SP9)
 - [[Surface Pro 10|Surface-Pro-10]] (SP10)
+- [[Surface Pro 11 (Intel)|Surface-Pro-11]] (SP11)
 - [[Surface Dock|Surface-Dock]]
 
 Unknown/Data needed:
@@ -42,7 +43,7 @@ Unsupported:
 - Surface RT 1, Surface RT 2 (See [Open Surface RT]( https://openrt.gitbook.io/open-surfacert/) instead.)
 - [[Surface Pro X|Surface-Pro-X]] (SPX) (see [here](https://github.com/linux-surface/surface-pro-x) and [here](https://github.com/Sonicadvance1/linux/issues/27) for ongoing work)
 - [[Surface Pro 9 (ARM/SQ3)|Surface-Pro-9-SQ3]]
-- [[Surface Pro 11]] see this instead (https://github.com/dwhinham/linux-surface-pro-11)
+- [[Surface Pro 11 (Snapdragon)]] see this instead (https://github.com/dwhinham/linux-surface-pro-11)
 - [[Surface Pro 12-inch|Surface-Pro-12-inch]] (SP12-in) (See [here](https://github.com/harrisonvanderbyl/surface-pro-12-inch-linux))
 - [[Surface Laptop 7]] 
 
@@ -68,11 +69,11 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Keyboard |   ✓    | ✓    | ✓    | ✓    | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓¹    | ✓¹         | ✓¹         | ❌         |    ?     |   ?   |
 |Touchpad | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓¹    | ✓¹         | ✓¹         | ❌         |    ?   |   ?   |
 |Tablet Mode      | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓¹         | ✓¹         | ✓         |     ?   |   ?   |
-|Touchscreen      | ✓⁵   | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ✓¹    | ✓¹     | ✓¹    | ✓¹         | ✓¹         | ✓¹     |   ?   |    
+|Touchscreen      | ✓⁵   | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ✓¹    | ✓¹     | ✓¹    | ✓¹         | ✓¹         | ✓¹     |   ✓¹   |    
 |Pen              | ✓⁵   | ✓     | ✓      | ✓      | ✓²⁷   | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ✓¹    | ✓¹     | ✓¹    | ✓¹         |  ✓¹        | ✓¹         |   ?   |
-|WiFi             | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓          | ✓         | ❌         |      ?     |
+|WiFi             | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓          | ✓         | ❌         |      ✓     |
 |LTE              | ✓⁵   | ✓⁷    | ✓⁷     | ✓⁷     | ?     | N/A   | N/A   | N/A   | N/A   | ✓⁷    | N/A   | N/A   | ✓      | ✓     | N/A        | N/A         | ❌         |    ?   |
-|Bluetooth        | ✓¹⁵  | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓¹⁵   | ✓   | ✓¹⁵   | ✓¹⁵   | ✓     | ✓      | ✓     | ✓          | ✓         | ✓       |    ?     |  
+|Bluetooth        | ✓¹⁵  | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓¹⁵   | ✓   | ✓¹⁵   | ✓¹⁵   | ✓     | ✓      | ✓     | ✓          | ✓         | ✓       |    ✓     |  
 |Speakers         | ✓⁵   | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓          | ✓         | ✓         |    ?    |
 |Buttons          | ✓    | ✓     | ✓      | ✓²³    | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓²    | ✓²     | ✓     | ✓¹         | ✓¹         | ✓¹         |    ?    |
 |SD Card Reader   | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | N/A   | N/A        | N/A         | N/A         |    ?    |
@@ -80,7 +81,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Hibernate        | ✓¹   | ✓     | ✓      | ❌     | ?     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓¹⁹       | ❌         | ?         |    ?     |
 |S0ix³            | ✓    | ✓     | ✓      | ✓      | ?     | N/A   | N/A   | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ✓     | ✓²¹        | ?         | ✓           |    ?    |
 |Sensors          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ✓¹⁷   | ✓          | ✓         | ❌         |    ?    |
-|Battery Status   | ✓⁵   | ✓     | ✓      | ✓²⁴    | ✓     | ✓     | ✓     | ✓     | ✓     | ✓⁸    | ✓⁸    | ✓⁹    | ✓⁹     | ✓⁹    | ✓⁹         | ✓⁹         | ❌         |    ?    |
+|Battery Status   | ✓⁵   | ✓     | ✓      | ✓²⁴    | ✓     | ✓     | ✓     | ✓     | ✓     | ✓⁸    | ✓⁸    | ✓⁹    | ✓⁹     | ✓⁹    | ✓⁹         | ✓⁹         | ❌         |    ✓    |
 |Performance Modes| ❌   | ❌    | ❌     | ❌      | ?     | ❌    | ❌    | ❌    | ❌    | ✓⁹    | ✓⁹    | ✓⁹    | ✓⁹     | ✓⁹    | ✓⁹         | ✓⁹         | ?      |    ?    |   
 |Cameras          | ❌   |  ✓²⁶ |   ✓²⁶  |  ✓²⁶     | ?     | ✓     | ✓     | ✓     |  ✓²⁶   |  ✓²⁶   |  ✓²⁶  | ❌    | ❌     | ❌    | ❌         | ❌         | ❌         |  ?    |
 

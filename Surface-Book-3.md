@@ -10,6 +10,13 @@ You need to ensure that the following modules are included in the initramfs/init
 
 Add `reboot=pci` to your kernel boot parameters.
 
+### `nvidia-smi` fails to communicate with GPU
+```
+NVIDIA-SMI has failed because it couldn't communicate with the NVIDIA driver. Make sure that the latest NVIDIA driver is installed and running.
+
+```
+If you've attempted to reinstall drivers without success, turn off secure boot and troubleshoot again. 
+
 ### FAQ
 * **Q:** How to speed up detaching the keyboard after pressing the button?
   <br>

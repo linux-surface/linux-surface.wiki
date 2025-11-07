@@ -1,6 +1,25 @@
 ## Device does not boot the USB during installation
 
-Follow the steps below to install
+Follow the steps below should in case the USB does not boot the install media:
+1. Use Ventoy with MBR, NTFS and no Secure Boot as the boot media
+2. Disable Secure Boot on surface
+3. Boot from Ventoy, make sure you choose grub2 at the menu!
+4. Install the distro of choice
+5. After installment on Surface, either dont reboot or boot from live-cd once again, the surface will not boot with the stock Fedora kernel.
+6. Make sure you have internet connection!
+
+You will now manually pre-install the Linux kernel from the Live ISO:
+
+Run the following commands from a terminal:
+```
+sudo chroot /mnt/sysimage/
+```
+Afterwards, follow the [installation instructions for installing the surface kernel](https://github.com/linux-surface/linux-surface/wiki/Installation-and-Setup#surface-kernel-installation).
+
+Once that is done, update the bootloader (assuming you use grub):
+```
+grub2-mkconfig -o /boot/grub2/grub.cfg
+```
 
 ## Screen tearing when scrolling
 

@@ -30,14 +30,13 @@ Devices supported by linux-surface:
 - [[Surface Pro 8|Surface-Pro-8]] (SP8)
 - [[Surface Pro 9 (Intel)|Surface-Pro-9]] (SP9)
 - [[Surface Pro 10|Surface-Pro-10]] (SP10)
-- [[Surface Pro 11 (Intel)|Surface-Pro-11]] (SP11)
 - [[Surface Dock|Surface-Dock]]
 
 Unknown/Data needed:
 - [[Surface Studio 1|Surface-Studio]]
 - [[Surface Studio 2|Surface-Studio-2]]
 - [[Surface Studio 2+|Surface-Studio-2p]]
-- [[Surface Pro 11 (businness model)|Surface-Pro 11(Intel)]]
+- [[Surface Pro 11 (businness model/Intel)|Surface-Pro 11]]
 
 Unsupported:
 - Surface RT 1, Surface RT 2 (See [Open Surface RT]( https://openrt.gitbook.io/open-surfacert/) instead.)

@@ -5,7 +5,7 @@ Ubuntu however worked just fine, after following the general installation instru
 Other users have reported that Fedora and PopOS work as well.
 
 ## Getting the touchpad to work
-_There is a chance that your touchpad works well after installation. If so, you can ignore these steps._
+_There is a chance that your touchpad works well after installation (confirmed with Ubuntu 25.10). If so, you can ignore these steps._
 You might notice that your touchpad does not work as intended. Instead, it functions like a touchscreen, mapping 1-to-1 to the screen when touching it. To fix this, you can follow the steps below to install a beta version of IPTSD, which fixes this issue. Later, these changes will likely be merged into the repository, so there is a chance you do not have to do this.
 
 1. Go to [this action](https://github.com/linux-surface/iptsd/actions/runs/8767400244) and download the file that corresponds to your distro (only tested on Ubuntu 24.04 choosing debian-latest). Unfortunately, you need to be logged in to GitHub in order to download this file.

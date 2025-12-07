@@ -129,7 +129,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Battery Status   | ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓       | ✓⁹    | ✓¹⁸    | ✓¹⁸     | ✓      |
 |Performance Modes| ✓⁸   | ✓⁸    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓²⁰     | ✓⁹    | ✓¹⁸    | ✓¹⁸     | ?      |
 |Cameras          | ❌    | ❌    | ✓        | ✓        | ✓         | ✓        | ✓       | ✓     | ✓      | ✓      | ✓      |
-|Fingerprint      |      |       |          |          |           |          |         |       |        | ❌      |        |
+|Fingerprint      |      |       |          |          |           |          |         |       |        | ✓<sup>29</sup>      |        |
 
 * ¹ Requires linux-surface kernel
 * ² Requires linux 5.4+ (including ubuntu 20.04+ (Not sure what Linux version earlier versions of Ubuntu use))
@@ -155,6 +155,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ²⁵ See [#767](https://github.com/linux-surface/linux-surface/issues/767)
 * ²⁶ Requires libcamera and kernel >=6.14.?
 * ²⁷ Tested with Surface Pen model 1776. Basic writing support; no noticeable support for gestures, eraser, etc.
+* ²⁹ working with additional patches [here](https://github.com/linux-surface/linux-surface/wiki/Surface-Laptop-Go-3#fingerprint)
 
 ## Features provided by the Surface Aggregator Module
 

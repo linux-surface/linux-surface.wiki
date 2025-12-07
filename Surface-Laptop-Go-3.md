@@ -8,6 +8,8 @@ After installing the kernel package from the [provided repo](https://github.com/
 
 On Ubuntu 24.04 with surface kernel, fingerprint reader is not recognized with `fprintd` with error "No devices available".
 
+You can use [libprintf](https://github.com/xerootg/libfprint) or on arch, this [package definition](https://github.com/xerootg/libfprint-elanmoc2-slg3-git) to get it all working by compiling/installing it for your distro.
+
 ## Performance Modes
 
 Untested

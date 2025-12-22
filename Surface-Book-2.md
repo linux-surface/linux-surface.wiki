@@ -21,7 +21,7 @@ Dedicated GPU    | -                 | surface_hotplug
 Cameras          | -                 | -
 
 * ¹ requires linux 5.4+
-* ² Wifi is known to be unreliable when bluetooth is enabled. A workaround is to disable bluetooth in the BIOS.
+* ² Wifi is known to be unreliable when bluetooth is enabled. A workaround is to disable bluetooth or use the 5GHz connection for wifi. Use WPA2 when connecting to such network as WPA3 is not supported on wifi card.
 * ³ On Arch linux, the `linux-firmware-marvell` package must also be installed for wifi support.
 
 ### thermald

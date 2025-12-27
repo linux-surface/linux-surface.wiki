@@ -102,7 +102,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Suspend             | ✓    | ✓     | ✓     | ✓      | ?      | ?   |   ?    |   ?    |
 |Hibernate           | ✓    | ✓     | ✓     | ✓      | ?      | ?   |   ?    |   ?    |
 |S0ix ³              | ?    | ✓¹    | ?     | ✓      | ?      | ?    |   ?    |   ?    |
-|Sensors             | ✓    | ✓     | ?     | ✓      | ?      | ?    |   ?    |   ?    |
+|Sensors             | ✓    | ✓     | ?     | ✓      | ✓      | ?    |   ?    |   ?    |
 |Battery Status      | ✓    | ✓⁸    | ✓⁹    | ✓⁹     | ✓      | ?    |   ?    |   ?    |
 |Performance Modes   | ❌    | ✓⁸    | ✓⁹    | ✓⁹     | ✓      | ?    |   ?    |   ?    |
 |Dedicated GPU       | ✓¹   | ✓⁹    | ✓⁹    | ✓      | ?      | ?    |   ?    |   ?    |

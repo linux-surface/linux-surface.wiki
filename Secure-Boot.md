@@ -84,9 +84,10 @@ Please note that you will need to re-run the `sbsign` command each time you upda
 
 ---
 
-For further information, you may want to look at the Arch Linux [wiki entry][arch-secureboot] or [this][ubuntu-secureboot] Ubuntu blog entry.
+For further information, you may want to look at the Arch Linux [wiki entry][arch-secureboot], [this][ubuntu-secureboot] Ubuntu blog entry or [this][redhat-kernel-signing] chapter from Red Hat.
 
 
 [key-qzed]: https://raw.githubusercontent.com/linux-surface/linux-surface/master/pkg/keys/surface.cer
 [arch-secureboot]: https://wiki.archlinux.org/index.php/Secure_Boot#shim_with_key
 [ubuntu-secureboot]: https://ubuntu.com/blog/how-to-sign-things-for-secure-boot
+[redhat-kernel-signing]: https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/8/html/managing_monitoring_and_updating_the_kernel/signing-a-kernel-and-modules-for-secure-boot_managing-monitoring-and-updating-the-kernel

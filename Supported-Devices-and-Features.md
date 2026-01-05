@@ -99,13 +99,13 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Speakers            | ✓    | ✓     | ✓     | ✓      | ✓      | ?   |   ?    |    ✓  |
 |Buttons             | ✓    | ✓     | ✓     | ✓      | ✓      | ?   |   ?    |   ?    |
 |SD Card Reader      | ✓    | ✓     | ✓     | N/A    | ✓      | ?   |   ?    |   ?    |
-|Suspend             | ✓    | ✓     | ✓     | ✓      | ?      | ?   |   ?    |   ?    |
+|Suspend             | ✓    | ✓     | ✓     | ✓      | ✓      | ?   |   ?    |   ?    |
 |Hibernate           | ✓    | ✓     | ✓     | ✓      | ?      | ?   |   ?    |   ?    |
 |S0ix ³              | ?    | ✓¹    | ?     | ✓      | ?      | ?    |   ?    |   ?    |
 |Sensors             | ✓    | ✓     | ?     | ✓      | ✓      | ?    |   ?    |   ?    |
 |Battery Status      | ✓    | ✓⁸    | ✓⁹    | ✓⁹     | ✓      | ?    |   ?    |   ?    |
 |Performance Modes   | ❌    | ✓⁸    | ✓⁹    | ✓⁹     | ✓      | ?    |   ?    |   ?    |
-|Dedicated GPU       | ✓¹   | ✓⁹    | ✓⁹    | ✓      | ?      | ?    |   ?    |   ?    |
+|Dedicated GPU       | ✓¹   | ✓⁹    | ✓⁹    | ✓      | ✓      | ?    |   ?    |   ?    |
 |Clipboard Detachment| ✓    | ✓²²   | ✓²²   | N/A    | N/A     | ?    |   ?    |   ?    |
 |Cameras             | ¹⁰   | ¹⁰    | ❌     | ✓      | ✓      | ?    |   ?    |   ?    |
 

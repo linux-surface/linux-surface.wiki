@@ -69,7 +69,7 @@ Checkout [linux-surface/linux-surface#1060](https://github.com/linux-surface/lin
 
 On my Surface Go 3 (Debian Testing) the *surface_gpe* appoach doesn't seem to work. Hence, I use ACPI to completely disable all key and lid events to wake the device (or make it sleep). Apparently also the keys were waking my device when it was tightly packed in my backpack.
 
-I created a script to run on startup (https://www.siberoloji.com/how-to-configure-system-startup-services-in-debian-12/#creating-a-custom-service). The script has the following code:
+I created a script to run on startup (https://www.siberoloji.com/how-to-configure-system-startup-services-in-debian-12/#creating-a-custom-service). The script has the following code — check the commented lines to find the right device:
 ```
 #!/bin/sh
 # Disable keys to wake

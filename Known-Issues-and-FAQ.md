@@ -52,6 +52,8 @@ Further info about S0ix on Linux from Intel:
 
 ## Suspend (aka sleep) vs. lid closing/opening events
 
+1) **surface_gpe**
+
 On at least Surface Pro 4 and Surface Pro 5 there exist cases where closing the lid (aka Typecover) while in Suspend will wake up the device.
 
 As a current workaround, or also to just not be bothered by any lid events with regards to the power state, disable or blacklist the "surface_gpe" module in the kernel:
@@ -62,6 +64,30 @@ sudo modprobe -r surface_gpe
 sudo bash -c 'echo -e "\n# Blacklisting lid vs. suspend issue module\nblacklist surface_gpe" >> /etc/modprobe.d/blacklist.conf'
 ```
 Checkout [linux-surface/linux-surface#1060](https://github.com/linux-surface/linux-surface/issues/1060) for any updates or fixes with regards to the lid closing issue.
+
+2) **ACPI**
+
+On my Surface Go 3 (Debian Testing) the *surface_gpe* appoach doesn't seem to work. Hence, I use ACPI to completely disable all key and lid events to wake the device (or make it sleep). Apparently also the keys were waking my device when it was tightly packed in my backpack.
+
+I created a script to run on startup (https://www.siberoloji.com/how-to-configure-system-startup-services-in-debian-12/#creating-a-custom-service). The script has the following code:
+```
+#!/bin/sh
+# Disable keys to wake
+for device in XHC
+do
+    if grep -q "$device.*enabled" /proc/acpi/wakeup
+    then
+        echo $device > /proc/acpi/wakeup
+    fi
+done
+
+# Disable lid to wake
+# Find the lid device: sudo dmesg | grep Lid
+# Determine according sys: grep . /sys/bus/*/devices/*/power/wakeup
+# Use it (in my case):
+echo disabled | tee /sys/bus/acpi/devices/PNP0C0D:00/power/wakeup
+```
+ 
 
 ## Simulate middle mouse button
 

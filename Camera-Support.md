@@ -45,6 +45,23 @@ Alternatively, you can also build a kernel yourself and apply the `cameras.patch
 
 Supporting the Camera on the Surface range requires extending the Intel IPU3 driver to support the Windows based ACPI definitions. This is being handled by an extension to the IPU3-CIO2 driver called the CIO2-Bridge.
 
+### Device-Specific Fixes
+
+#### Surface Pro 5 - Rear Camera (OV8865)
+
+Some Surface Pro 5 units have a Microsoft BIOS bug where GPIO 151 is misconfigured in the DSDT as "Privacy LED" (0x0d) instead of "Power Enable" (0x0b). This causes the rear camera (OV8865) to not receive power and fail to initialize.
+
+**Symptoms:**
+- Front camera works, rear camera doesn't
+- `dmesg` shows `ov8865` probe failures
+- No `/dev/video*` device for rear camera
+
+**Fix:** https://github.com/Eberhar3/surface-pro5-kamera-fix
+
+The fix combines the `intel_skl_int3472` kernel modules with a quirk that corrects the GPIO function mapping.
+
+> ⚠️ Documentation is in German 🇩🇪 — use Google Translate or learn German. Your choice.
+
 ### IPU3 Firmware
 
 The IPU3 used by the Surface requires some firmware to support the devices which is loaded at runtime. 

@@ -30,7 +30,6 @@ PeakSuppressionFactor = 0.25
 ActivationThreshold = 20
 DeactivationThreshold = 16
 OrientationThresholdMax = 90
-
 ```
 Afer this, reboot the surface laptop.\
 Steps from [here](https://github.com/linux-surface/linux-surface/issues/1272#issuecomment-2073275842).

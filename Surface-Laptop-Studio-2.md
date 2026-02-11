@@ -18,10 +18,19 @@ Steps from [here](https://github.com/linux-surface/linux-surface/issues/1272#iss
 
 If after this the touchpad works, but not very well, you might have to calibrate the touchpad. To do this, create a file ```/etc/iptsd.d/50-touchpad.conf``` with contents
 ```
+[Device]
+Vendor = 0x045E
+Product = 0x0C46
+
 [Contacts]
-ActivationThreshold = 40
-DeactivationThreshold = 36
-OrientationThresholdMax = 15
+Neutral = average
+NeutralValue = 10
+PeakSuppressionRadius = 2
+PeakSuppressionFactor = 0.25
+ActivationThreshold = 20
+DeactivationThreshold = 16
+OrientationThresholdMax = 90
+
 ```
 Afer this, reboot the surface laptop.\
 Steps from [here](https://github.com/linux-surface/linux-surface/issues/1272#issuecomment-2073275842).

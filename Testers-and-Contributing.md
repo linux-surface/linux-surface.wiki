@@ -42,6 +42,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [taivlam](https://github.com/taivlam) | Surface Pro 4 (i5, 8 GB RAM) | Arch Linux | AwesomeWM |
 | [vaab](https://github.com/vaab) | Surface Pro 4 (i7, 16G) | Ubuntu 20.04 | Unity |
 | [sphh](https://github.com/sphh) | Surface Pro 5 (2017) | Linux Mint 19.3 | Cinnamon |
+| [Fywqdk](https://github.com/Fywqdk) | Surface Pro 5 (2017) (i5/8GB/128GB) | Linux Mint 22.3 | Cinnamon |
 | [Fred-Barclay](https://github.com/Fred-Barclay) | Surface Pro 2017  | Ubuntu 19.10 | Gnome 3 |
 | [CrazyWolf13](https://github.com/CrazyWolf13) | Surface Pro 5 (2017) | Debian Trixie | Gnome |
 | [Flock137](https://github.com/Flock137) | Surface Pro 6 | CachyOS | KDE Plasma |

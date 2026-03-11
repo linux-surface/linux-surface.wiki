@@ -112,7 +112,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 
 ### Surface Laptops
 
-|**Hardware**     |**SL**|**SL2**|**SL3(A)**|**SL3(I)**|**SL4(A)** |**SL4(I)**|**SL5¹⁹**|**SLG**|**SLG2**|**SLG3**|**SLSE**|
+|**Hardware**     |**SL1**|**SL2**|**SL3(A)**|**SL3(I)**|**SL4(A)** |**SL4(I)**|**SL5¹⁹**|**SLG**|**SLG2**|**SLG3**|**SLSE**|
 |:---------------:|:----:|:-----:|:--------:|:--------:|:---------:|:--------:|:-------:|:-----:|:------:|:------:|:------:|
 |Keyboard         | ✓⁹   | ✓⁹    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓²⁰     | ✓     | ✓      | ✓      | ✓      |
 |Touchpad         | ✓⁹   | ✓⁹    | ✓⁹       | ✓⁹       | ✓⁹        | ✓⁹       | ✓²⁰     | ✓     | ✓      | ✓      | ✓      |

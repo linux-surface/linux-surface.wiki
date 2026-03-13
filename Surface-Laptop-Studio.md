@@ -62,7 +62,7 @@ This may be caused by **poor resampling in the DAC/driver** or a **misconfigured
 cat /proc/asound/PCH/codec#0
 ```
 
-To avoid this issue, **do not use 44.1kHz on ALSA `hw:0,0` or in PulseAudio**.
+To avoid this issue, **do not use 44.1kHz on ALSA `hw:0,0`** or, in **PulseAudio**.
 
 ### **Fix: Force a 48kHz Sample Rate**
 If you experience this issue, configure **PulseAudio** to use **48kHz**:
@@ -94,25 +94,25 @@ If you experience this issue, configure **PulseAudio** to use **48kHz**:
 
 _Note: You don't have to do this, if you can using touchpad/keyboard on Wayland in slate mode (perhaps you're using a newer version of libinput)_
 
-By default, libinput disable usage of touchpad/keyboard when tablet mode is triggered (by slate/tablet position, in case of SLS).
-
-So you cannot use touchpad/keyboard on Wayland in slate-mode, like on Windows. 
+By default, libinput disables usage of touchpad/keyboard when tablet mode is triggered (by slate/tablet position, in case of SLS tent mode).
+Then you cannot use touchpad/keyboard on Wayland in slate-mode, like on Windows. 
 
 This is only an issue on Wayland not X11. And only on kernel versions that implement Surface tablet mode for SLS.
 
-To fix this, you need to add the following quirk / hwdb entry to /etc/libinput/local-overrides.quirks (create that file and directory if it doesn't exist):
+To fix this, you need to add the following quirk / hwdb entry to `/etc/libinput/local-overrides.quirks` (create that file and directory if it doesn't exist):
 
+```ini
 [Microsoft Surface Laptop Studio Built-In Peripherals]
 MatchName=*Microsoft Surface*
 MatchDMIModalias=dmi:*svnMicrosoftCorporation:*pnSurfaceLaptopStudio:*
 ModelTabletModeNoSuspend=1
+```
 
-
-There is alternative way, by re-modprobe 
-surface_aggregator_tabletsw
- with parameter of 
+There is alternative way, by re-modprobe `surface_aggregator_tabletsw` with parameter of 
+```ini
 tablet_mode_in_slate_state=N
-, note that this method also disable Linux tablet mode event from being triggered when put device in slate mode.
+```
+Note that this method will also disable Linux tablet mode event from being triggered when put device in slate mode.
 
 For more information see [here](https://github.com/linux-surface/linux-surface/issues/851#issuecomment-1172952359)
 

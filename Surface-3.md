@@ -20,7 +20,7 @@ See also: https://github.com/linux-surface/linux-surface/issues/60
 
 On newer kernels (after 5.6 or so) you may need the sof-firmware package to make the correct audio device appear. Try installing it if the rt5645 device is missing.
 
-The SOF driver may cause an issue where the audio output is replaced by a single tone, see [this bug report](https://github.com/thesofproject/sof/issues/3868). It can possibly be resolved by changing back to the older HDA driver using the kernel option 'snd_intel_dspcfg.dsp_driver=2' (see the [Fedora wiki](https://fedoraproject.org/wiki/Changes/SofDefaultForIntelLpe)).
+The SOF driver may cause an issue where the audio output is replaced by a single tone, see [this bug report](https://github.com/thesofproject/sof/issues/3868). It can possibly be resolved by enabling _sof_debug_ or changing back to the older HDA driver using the kernel option 'snd_intel_dspcfg.dsp_driver=2' (see the [Fedora wiki](https://fedoraproject.org/wiki/Changes/SofDefaultForIntelLpe) and the [sof issue](https://github.com/thesofproject/sof/issues/3868#issuecomment-1409748114)).
 
 ### Battery status reading
 

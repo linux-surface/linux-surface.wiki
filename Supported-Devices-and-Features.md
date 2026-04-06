@@ -44,7 +44,7 @@ Unsupported:
 - [[Surface Pro 9 (ARM/SQ3)|Surface-Pro-9-SQ3]]
 - [[Surface Pro 11 (Snapdragon)]] see this instead (https://github.com/dwhinham/linux-surface-pro-11)
 - [[Surface Pro 12-inch|Surface-Pro-12-inch]] (SP12-in) (See [here](https://github.com/harrisonvanderbyl/surface-pro-12-inch-linux))
-- [[Surface Laptop 7]] 
+- [[Surface Laptop 7]] (see [here](https://github.com/bryce-hoehn/linux-surface-laptop-7) instead)
 
 
 If your device is listed under "Unknown/Data needed" or not listed at all, feel free to help us out and have a look at providing us with some [diagnostic data](https://github.com/linux-surface/linux-surface/wiki/Testers-and-Contributing#support-for-new-devices).

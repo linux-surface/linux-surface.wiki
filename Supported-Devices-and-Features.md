@@ -82,7 +82,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 |Sensors          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ✓¹⁷   | ✓          | ✓         | ❌         |    ?    |
 |Battery Status   | ✓⁵   | ✓     | ✓      | ✓²⁴    | ✓     | ✓     | ✓     | ✓     | ✓     | ✓⁸    | ✓⁸    | ✓⁹    | ✓⁹     | ✓⁹    | ✓⁹         | ✓⁹         | ❌         |    ✓    |
 |Performance Modes| ❌   | ❌    | ❌     | ❌      | ?     | ❌    | ❌    | ❌    | ❌    | ✓⁹    | ✓⁹    | ✓⁹    | ✓⁹     | ✓⁹    | ✓⁹         | ✓⁹         | ?      |    ✓⁹    |   
-|Cameras          | ❌   |  ✓²⁶ |   ✓²⁶  |  ✓²⁶     | ?     | ✓     | ✓     | ✓     |  ✓²⁶   |  ✓²⁶   |  ✓²⁶  | ❌    | ❌¹⁰     | ❌¹⁰    | ❌¹⁰         | ❌         | ❌         |  ❌    |
+|Cameras          | ❌   |  ✓²⁶ |   ✓²⁶  |  ✓²⁶     | ¹⁰     | ✓     | ✓     | ✓     |  ✓²⁶   |  ✓²⁶   |  ✓²⁶  | ❌¹⁰    | ❌¹⁰     | ❌¹⁰    | ❌¹⁰         | ❌         | ❌         |  ❌    |
 
 
 ### Surface Books, Surface Laptop Studio and Surface Studios

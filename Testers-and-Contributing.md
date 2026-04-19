@@ -46,6 +46,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [Fred-Barclay](https://github.com/Fred-Barclay) | Surface Pro 2017  | Ubuntu 19.10 | Gnome 3 |
 | [CrazyWolf13](https://github.com/CrazyWolf13) | Surface Pro 5 (2017) | Debian Trixie | Gnome |
 | [Flock137](https://github.com/Flock137) | Surface Pro 6 | CachyOS | KDE Plasma |
+| [bagratte](https://github.com/bagratte) | Surface Pro 6 | Debian Unstable (sid) | GNOME |
 | [chpetru64](https://github.com/chpetru64) | Surface Pro 7 (i5/8GB/128GB) | Debian Testing | GNOME (Wayland) |
 | [buchwasa](https://github.com/buchwasa) | Surface Pro 7 (i5) | Pop!_OS/Arch | GNOME 3 (Wayland) |
 | [danielzgtg](https://github.com/danielzgtg)  | Surface Pro 7 | Ubuntu 19.10   | KDE Plasma 5 |

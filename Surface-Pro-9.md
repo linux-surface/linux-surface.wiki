@@ -23,6 +23,21 @@ To mitigate it:
 
   ref: https://github.com/linux-surface/linux-surface/issues/1082#issuecomment-2241851384
 
+## Erratic touchscreen behaviour
+
+The touchscreen may behave erratically due to wrong or missing calibration values. 
+
+To fix this, remove any existing calibration files present and create a new calibration file with the below values in `/etc/iptsd.d/` (for example `/etc/iptsd.d/91-calibration.conf`), reboot your SP9 and your touchscreen should be smooth as butter:
+
+```
+[Contacts]
+ActivationThreshold = 24
+DeactivationThreshold = 20
+OrientationThresholdMax = 5
+```
+
+Source: https://github.com/linux-surface/iptsd/issues/171#issuecomment-2359625900 
+
 ## Machine Power State/Operation
 
 ### Overall

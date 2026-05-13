@@ -7,6 +7,7 @@ Disable Secure Core during steps 3 or 4 of the [Installation and Setup Guide](ht
 Secure Core can be re-enabled once the OS and patched surface kernel are fully installed.
 
 ## Screen flickering
+
   To solve it:
   1. open `/etc/default/grub`
   2. add `i915.enable_psr=0` to `GRUB_CMDLINE_LINUX_DEFAULT`
@@ -37,6 +38,46 @@ OrientationThresholdMax = 5
 ```
 
 Source: https://github.com/linux-surface/iptsd/issues/171#issuecomment-2359625900 
+
+## Hardware power and volume buttons
+
+On some distributions, the hardware power and volume buttons may work intermittently or not at all. 
+
+The actual issue at hand is a race condition between two drivers: `soc_button_array` gets loaded before `pinctrl_tigerlake`, fails to talk to the GPIO device and fails.
+
+To fix this, either run 
+```
+sudo modprobe -r soc_button_array && sudo modprobe soc_button_array 
+```
+
+after every reboot or add the `pinctrl_tigerlake` module to your `initramfs`.
+
+Source: https://github.com/linux-surface/linux-surface/issues/1392#issuecomment-1989558759
+
+### If your distribution uses mkinitcpio
+
+Add `pinctrl_tigerlake` to the end of the `/etc/initramfs-tools/modules` file, then update the `initramfs` for all your kernels 
+
+```
+sudo update-initramfs -u -k all
+```
+
+and restart your SP9.
+
+### If your distribution uses dracut
+Create a new file in `/etc/dracut.conf.d/fix_hardware_buttons.conf` with the below content:
+
+```
+force_drivers+=" pinctrl_tigerlake "
+```
+
+and rebuild the `initramfs` for all your kernels
+
+```
+sudo dracut -f --regenerate-all
+```
+
+and restart your SP9.
 
 ## Machine Power State/Operation
 

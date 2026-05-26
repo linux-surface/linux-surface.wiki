@@ -179,14 +179,16 @@ To ensure compatibility with newer kernel versions, you will need to patch the d
    Run the following commands to apply the necessary patches (at the time of writing, the below are all the patches that are required, however as newer kernels and GCC versions come out, additional patches may be required, if so, apply those patches as well alongside the ones listed below):
 
    ```bash
-   patch -p1 -i ../nvidia-525xx-utils/gcc-14.patch
-   patch -p1 -i ../nvidia-525xx-utils/gcc-15.patch
-   patch -p1 -i ../nvidia-525xx-utils/kernel-6.8.patch
-   patch -p1 -i ../nvidia-525xx-utils/kernel-6.10.patch
-   patch -p1 -i ../nvidia-525xx-utils/kernel-6.12.patch
-   patch -p1 -i ../nvidia-525xx-utils/kernel-6.13.patch
-   patch -p1 -i ../nvidia-525xx-utils/kernel-6.14.patch
-   patch -p1 -i ../nvidia-525xx-utils/kernel-6.15.patch
+   patch -p1 -i ../nvidia-525xx-utils/0001-kernel-6.8.patch
+   patch -p1 -i ../nvidia-525xx-utils/0002-gcc-14.patch
+   patch -p1 -i ../nvidia-525xx-utils/0003-kernel-6.10.patch
+   patch -p1 -i ../nvidia-525xx-utils/0004-kernel-6.12.patch
+   patch -p1 -i ../nvidia-525xx-utils/0005-kernel-6.13.patch
+   patch -p1 -i ../nvidia-525xx-utils/0006-kernel-6.14.patch
+   patch -p1 -i ../nvidia-525xx-utils/0007-gcc-15.patch
+   patch -p1 -i ../nvidia-525xx-utils/0008-kernel-6.15.patch
+   patch -p1 -i ../nvidia-525xx-utils/0009-kernel-6.17.patch
+   patch -p1 -i ../nvidia-525xx-utils/0010-kernel-6.19.patch
    ```
 
 #### Step 3: Install the NVIDIA Drivers

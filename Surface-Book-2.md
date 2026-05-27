@@ -44,3 +44,6 @@ A custom minimal `thermald` configuration for the Surface Book 2 can be found at
 * **Q:** How do I prevent the dGPU from throttling?
   <br>
   **A:** Change the performance mode. Consult the [Surface Aggregator Module Wiki](https://github.com/linux-surface/surface-aggregator-module/wiki/Performance-Modes) for details. Note: This only works when the AC is connected.
+
+### Fedora Atomic
+**ALL** Fedora Atomic Desktops are broken on this laptop. They will hang during boot at the "Switch Root" stage. See [Bazzite Github Issue 3456](https://github.com/ublue-os/bazzite/issues/3456) for further details. Beware of nerd-talk. -Luki

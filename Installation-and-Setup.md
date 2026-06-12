@@ -363,7 +363,7 @@ update_kernel_source.sh](https://gist.github.com/TaivasJumala/436d1707f3655435fe
 > 
 > Open Build Service (OSC) is set to automatically build this kernel package  every time upstream ([kernel-source](https://build.opensuse.org/package/show/Kernel:stable/kernel-source)) make any changes to keep up updates. However, the `linux-surface` part of code is in `patches.addons`(You can read [this](https://build.opensuse.org/package/view_file/home:TaivasJumala:Surface/kernel-source/README.SUSE?expand=1) from line:385 to learn how our patches are added), normal updates should work fine, just be careful to do a kernel update when there is a new [**"Announcements and updates"**](https://github.com/linux-surface/linux-surface/issues/96) because I may not apply those changes to our kernel that quickly. So it is highly recommended to subscribe that issue.
 
-There are three ways to install kernel:
+There are four ways to install kernel:
 
 #### Method 1: openSUSE Software——[kernel-default](https://software.opensuse.org/package/kernel-default)
 
@@ -404,6 +404,8 @@ It will ask you to pick a number to decide which package you want install, chose
 After installing, it will ask you whether to keep the repo, keep it for future updating. It's ok if you missed it, you can add it back use install method 2.
 
 After install you may need to visit `yast` to config grub to ensure that you will use the new kernel, especially when you set time out time in `0` and didn't change default boot kernel. It's recommended to **NOT** to uninstall the original kernel for safety, in case of an emergency situation you can still got a fine proper kernel.
+
+#### Method 4 (new, comments welcome): Use script of [Tumbleweed-on-Surface]https://github.com/TimOosterhoff/Tumbleweed-on-Surface
 
 **Secure boot** is supported for openSUSE, on your first reboot you will need to `Enroll MOK` and enter your root password.
 

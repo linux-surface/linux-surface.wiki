@@ -28,6 +28,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [keplersj](https://github.com/keplersj) | Surface Laptop 3 (15"/AMD) | Manjaro | GNOME 3 |
 | [cowboycodur](https://github.com/cowboycodur) | Surface Laptop 4 (AMD 7, 16 GB) | Pop OS | Gnome |
 | [enp1s0](https://github.com/enp1s0) | Surface Laptop 4 (13.5"/i7) | Arch Linux | (Xmonad) (Xorg) |
+| [User25665](https://github.com/User25665) | Surface Laptop 5 (15"/i7, 32GB) | Debian 13 | Gnome |
 | [rlad78](https://github.com/rlad78) | Surface Laptop Go (8gb/128) | Fedora | Gnome |
 | [nickdepinet](https://github.com/nickdepinet) | Surface Laptop Go (8gb/128) | LMDE5 | Cinnamon |
 | [nickdepinet](https://github.com/nickdepinet) | Surface Laptop Go 2 (8gb/256) | Ubuntu 22.04 | Gnome |

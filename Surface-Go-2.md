@@ -24,7 +24,7 @@ Power on the device while holding down the _VOLUME UP_ button to access the syst
 #### Install a Linux distribution
 To install a Linux distribution on the Surface Go 2, connect the USB installation media to the USB-C port and power on the device while holding down the _VOLUME DOWN_ button. This displays a Boot Menu which should include your USB installation media.
 
-Some distributions' USB installation media won't appear in the Boot Menu of the Surface Go 2. In this case, boot into Windows, then hold down the _SHIFT_ key while clicking on _Restart_ in the Start Menu. This brings up a few options, among them the option to "Use a device". Clicking on this option should present all bootable devices on your system and one of them should be your Linux distribution's USB installation media. 
+Some distributions' USB installation media won't appear in the Boot Menu of the Surface Go 2. In this case, boot into Windows, then hold down the _SHIFT_ key while clicking on _Restart_ in the Start Menu. This brings up a few options, among them the option to "Use a device". Clicking on this option should present all bootable devices on your system and one of them should be your Linux distribution's USB installation media. [Some users report this not working the first time, a common fix is to keep on trying again until it does work] 
 
 Keep in mind that the boot loader of the USB installation media is not necessarily named after the distribution. Ubuntu's boot loader is usually called "Linpus Lite", for instance.
 

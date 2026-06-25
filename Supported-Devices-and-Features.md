@@ -36,8 +36,8 @@ Unknown/Data needed:
 - [[Surface Studio 1|Surface-Studio]]
 - [[Surface Studio 2|Surface-Studio-2]]
 - [[Surface Studio 2+|Surface-Studio-2p]]
-- [[Surface Pro 11 (businness model/Intel)|Surface-Pro 11]]
-- [[Surface Pro for Business, 13-inch (12th Edition) - Intel|Surface-Pro 12]]
+- [[Surface Pro 11 (businness model/Intel)|Surface-Pro 11]] (SP11)
+- [[Surface Pro for Business, 13-inch (12th Edition) - Intel|Surface-Pro 12]] (SP12)
 
 Unsupported:
 - Surface RT 1, Surface RT 2 (See [Open Surface RT]( https://openrt.gitbook.io/open-surfacert/) instead.)

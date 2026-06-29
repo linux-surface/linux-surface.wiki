@@ -1,5 +1,3 @@
-# Surface Pro 10
-
 ## Hardware
 
 | Component | Details |

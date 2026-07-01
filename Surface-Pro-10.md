@@ -95,6 +95,9 @@ algorithms:
   - BlackLevel:
       blackLevel: 64
   - Awb:
+      colourGains:
+        - 1.7
+        - 1.4
   - Agc:
   - Adjust:
       gamma: 1.6

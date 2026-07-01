@@ -67,7 +67,7 @@ index e3e3e53..c738284 100644
 +		blackLevel_ = 16;
 +		/* Analog gain register 0x0204 is inverted: hw code 0=16x, 960=1x.
 +		 * Driver inverts: logical 0=1x (hw 960), logical 960=16x (hw 0).
-+		 * Linear approximation: gain = 1 + 15*code/960 */
++		 * Correct Sony formula with driver inversion: gain = 1024/(1024-logical_code) */
 +		gain_ = AnalogueGainLinear{ 0, 1024, -1, 1024 };
 +	}
 +};
@@ -120,6 +120,8 @@ algorithms:
   pipeline; full resolution would need the IPU6 PSYS ISP pipeline
 - Analog gain register 0x0204 is inverted: hardware code 0=16×, code 960=1×;
   driver inverts logical→hardware mapping
+- CameraSensorHelper uses Sony formula with driver inversion:
+  `gain = 1024/(1024-logical_code)` = `AnalogueGainLinear{ 0, 1024, -1, 1024 }`
 - Secure Boot: use sbctl with `--microsoft` flag; MOK enrollment via shim
   bootloops on this hardware — enroll keys directly via sbctl instead
 

@@ -80,8 +80,9 @@ sudo ninja -C build install
 ```
 
 The `CameraSensorHelperImx681` class is the only strictly required change.
-The full patch (AWB colourGains, gamma from yaml, AGC yaml tuning) is
-available in PR [#2156](https://github.com/linux-surface/linux-surface/pull/2156).
+For better image quality (AWB colour correction, gamma tuning, AGC smoothing)
+apply the full patch instead:
+[libcamera-imx681-surface-pro-10.patch](https://gist.github.com/djmulder/2ce4980d8fc438bf72201d361f4a55e4)
 
 ### Tuning file
 
@@ -112,6 +113,9 @@ algorithms:
       gamma: 1.6
 ...
 ```
+
+Note: the `Awb` colourGains and `Agc` tuning parameters require the full
+patch. With only the minimal patch, omit those sections and use defaults.
 
 ### Working configuration
 

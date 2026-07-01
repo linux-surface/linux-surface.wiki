@@ -95,6 +95,10 @@ algorithms:
   - BlackLevel:
       blackLevel: 64
   - Awb:
+      # Static colour gains to correct IMX681's native green bias.
+      # Tuned for diffuse daylight (overcast/indoor with window light).
+      # These disable dynamic AWB — adjust if colours look wrong in your
+      # lighting conditions: raise R to warm up, raise B to cool down.
       colourGains:
         - 1.7
         - 1.4

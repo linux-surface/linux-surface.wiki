@@ -80,8 +80,8 @@ sudo ninja -C build install
 ```
 
 The `CameraSensorHelperImx681` class is the only strictly required change.
-Additional quality improvements (AWB colourGains support, gamma from yaml)
-are available in the full patch linked in PR [#2156](https://github.com/linux-surface/linux-surface/pull/2156).
+The full patch (AWB colourGains, gamma from yaml, AGC yaml tuning) is
+available in PR [#2156](https://github.com/linux-surface/linux-surface/pull/2156).
 
 ### Tuning file
 
@@ -103,6 +103,11 @@ algorithms:
         - 1.7
         - 1.4
   - Agc:
+      # Wider hysteresis reduces hunting when exposure hits ceiling.
+      # Larger denominator = smaller steps = smoother but slower response.
+      # Requires the full libcamera patch (not just CameraSensorHelperImx681).
+      exposureHysteresis: 0.8
+      exposureStepDenominator: 15
   - Adjust:
       gamma: 1.6
 ...

@@ -68,7 +68,7 @@ index e3e3e53..c738284 100644
 +		/* Analog gain register 0x0204 is inverted: hw code 0=16x, 960=1x.
 +		 * Driver inverts: logical 0=1x (hw 960), logical 960=16x (hw 0).
 +		 * Linear approximation: gain = 1 + 15*code/960 */
-+		gain_ = AnalogueGainLinear{ 15, 960, 0, 960 };
++		gain_ = AnalogueGainLinear{ 0, 1024, -1, 1024 };
 +	}
 +};
 +REGISTER_CAMERA_SENSOR_HELPER("imx681", CameraSensorHelperImx681)

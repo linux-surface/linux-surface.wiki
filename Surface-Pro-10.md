@@ -80,8 +80,8 @@ sudo ninja -C build install
 ```
 
 The `CameraSensorHelperImx681` class is the only strictly required change.
-For better image quality (AWB colour correction, gamma tuning, AGC smoothing)
-apply the full patch instead:
+For better image quality (AWB colour correction, gamma tuning, AGC smoothing
+and oscillation lockout) apply the full patch instead:
 [libcamera-imx681-surface-pro-10.patch](https://gist.github.com/djmulder/2ce4980d8fc438bf72201d361f4a55e4)
 
 ### Tuning file
@@ -106,9 +106,14 @@ algorithms:
   - Agc:
       # Wider hysteresis reduces hunting when exposure hits ceiling.
       # Larger denominator = smaller steps = smoother but slower response.
-      # Requires the full libcamera patch (not just CameraSensorHelperImx681).
       exposureHysteresis: 0.8
       exposureStepDenominator: 15
+      # Oscillation lockout: if AGC flips direction oscillationThreshold
+      # times in oscillationWindow frames, freeze for oscillationLockoutFrames.
+      # Prevents visible blinking under CPU load (software ISP limitation).
+      oscillationWindow: 6
+      oscillationThreshold: 4
+      oscillationLockoutFrames: 15
   - Adjust:
       gamma: 1.6
 ...

@@ -133,15 +133,43 @@ Fix: install `camera-rt.service` which polls every 2 seconds and renices
 both threads to nice -15:
 
 ```bash
-sudo install -m 0755 camera-rt.sh /usr/local/bin/camera-rt.sh
-sudo install -m 0644 camera-rt.service /etc/systemd/system/camera-rt.service
+#!/bin/bash
+# camera-rt.sh — save to /usr/local/bin/camera-rt.sh and chmod +x
+while true; do
+    for comm in SWIspWorker IPAProxySoft; do
+        while IFS= read -r tid; do
+            [ -z "$tid" ] && continue
+            current_nice=$(cat /proc/$tid/stat 2>/dev/null | awk '{print $19}')
+            if [ -n "$current_nice" ] && [ "$current_nice" = "0" ]; then
+                /usr/bin/renice -n -15 -p "$tid" >/dev/null 2>&1
+                logger "camera-rt: reniced $comm (tid $tid) to -15"
+            fi
+        done < <(/usr/bin/ps -eLo tid,comm | /usr/bin/awk -v c="$comm" '$2==c {print $1}')
+    done
+    sleep 2
+done
+```
+
+```ini
+# camera-rt.service — save to /etc/systemd/system/camera-rt.service
+[Unit]
+Description=Renice libcamera debayer threads for stable frame rate
+After=pipewire.service
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/camera-rt.sh
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
+```
+
+```bash
 sudo systemctl daemon-reload
 sudo systemctl enable --now camera-rt.service
 ```
-
-The script and service file are available in the
-[surface-pro-10-camera](https://github.com/djmulder/surface-pro-10-camera)
-repository under `system/`.
 
 ### Working configuration
 

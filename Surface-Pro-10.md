@@ -122,13 +122,35 @@ algorithms:
 Note: the `Awb` colourGains and `Agc` tuning parameters require the full
 patch. With only the minimal patch, omit those sections and use defaults.
 
+### Debayer thread priority (camera-rt service)
+
+The libcamera software ISP (`SWIspWorker`) and IPA proxy (`IPAProxySoft`)
+run at normal scheduling priority and get preempted under CPU load, causing
+frame rate to drop from 15.85fps to ~4fps. This causes blinking and frozen
+video for remote participants in calls.
+
+Fix: install `camera-rt.service` which polls every 2 seconds and renices
+both threads to nice -15:
+
+```bash
+sudo install -m 0755 camera-rt.sh /usr/local/bin/camera-rt.sh
+sudo install -m 0644 camera-rt.service /etc/systemd/system/camera-rt.service
+sudo systemctl daemon-reload
+sudo systemctl enable --now camera-rt.service
+```
+
+The script and service file are available in the
+[surface-pro-10-camera](https://github.com/djmulder/surface-pro-10-camera)
+repository under `system/`.
+
 ### Working configuration
 
 - Resolution: 1920×1136 (vertical binning 2×, SCALE_M horizontal scaler)
 - Bayer phase: SBGGR10
 - D-PHY 2-lane, 380.8 MHz link frequency
 - Gain: 1×–16× (analog gain register is inverted in hardware; driver corrects)
-- ~15.85 fps, works in Teams/Firefox via PipeWire portal
+- ~15.85 fps stable even under CPU load (with camera-rt service)
+- Works in Teams/Firefox via PipeWire portal
 
 ### Key technical findings (for developers)
 
@@ -143,6 +165,8 @@ patch. With only the minimal patch, omit those sections and use defaults.
   driver inverts logical→hardware mapping
 - CameraSensorHelper uses Sony formula with driver inversion:
   `gain = 1024/(1024-logical_code)` = `AnalogueGainLinear{ 0, 1024, -1, 1024 }`
+- `SWIspWorker` and `IPAProxySoft` threads run at nice 0 by default and need
+  manual renicing to -15 for stable frame rate under CPU load
 - Secure Boot: use sbctl with `--microsoft` flag; MOK enrollment via shim
   bootloops on this hardware — enroll keys directly via sbctl instead
 

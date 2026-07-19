@@ -63,6 +63,26 @@ The fix combines the `intel_skl_int3472` kernel modules with a quirk that correc
 
 > ⚠️ Documentation is in German 🇩🇪 — use Google Translate or learn German. Your choice.
 
+
+## Surface Pro 5 (Model 1796) - Kernel 6.19
+
+Two new bugs in kernel 6.19:
+
+**1. dw9719 VCM**
+The driver lost its `i2c_device_id` table between 6.18 and 6.19.
+Blocks the async notifier → no cameras detected at all.
+
+**2. int3472 avdd quirk**
+GPIO 151 mapped as privacy-led instead of avdd power supply.
+(Yes, the same one as last time. You know the drill.)
+
+Complete fix including self-learning on-demand daemon and GTK switcher:
+👉 https://github.com/EberhartLeberhart/surface-pro5-just-works
+
+⚠️ Bitte diesmal nicht wieder kaputtmachen. Danke. 🇩🇪
+
+
+
 ### IPU3 Firmware
 
 The IPU3 used by the Surface requires some firmware to support the devices which is loaded at runtime. 

@@ -57,9 +57,11 @@ Some Surface Pro 5 units have a Microsoft BIOS bug where GPIO 151 is misconfigur
 - `dmesg` shows `ov8865` probe failures
 - No `/dev/video*` device for rear camera
 
-**Fix:** https://github.com/Eberhar3/surface-pro5-kamera-fix
+**Fix:** 
 
 The fix combines the `intel_skl_int3472` kernel modules with a quirk that corrects the GPIO function mapping.
+
+   https://github.com/EberhartLeberhart/surface-pro5-just-works
 
 > ⚠️ Documentation is in German 🇩🇪 — use Google Translate or learn German. Your choice.
 

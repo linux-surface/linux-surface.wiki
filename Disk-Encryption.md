@@ -1,6 +1,26 @@
-_Please note that most distros currently don't have an onscreen keyboard for the disk encryption dialog so you will need a physical keyboard for most distros. More information: https://github.com/linux-surface/linux-surface/issues/400 and https://github.com/linux-surface/linux-surface/issues/1001_
+## On-screen Keyboard
+Most distros currently don't include an onscreen keyboard in initramfs for the disk encryption passphrase dialog. The Microsoft-provided OSK that one might encounter in the UEFI Configuration/EFI Shell does not carry over beyond the EFI environment and it will be the job of initramfs to provide one. 
 
-## Disk Encryption on Devices with Keyboard Connected via the Surface Aggregator Module
+You can use the `unl0kr` module included in BuffyBox from postmarketOS to set this up:
+
+- Back up your current `/boot/initramfs-*.img` files in case this doesn't work first try to be able to edit your cmdline on GRUB before boot and recover. 
+- Install the unl0kr package from your distribution repositories. It provides `/usr/bin/unl0kr`, `/usr/bin/unl0kr-agent`, and initcpio hooks and install scripts.
+- Modify `/etc/mkinitcpio.conf` and include either `sd-unl0kr` or `unl0kr` depending on whether you use `sd-encrypt` or `encrypt`, respectively, **before** `filesystems`. For example:
+```
+HOOKS=( base systemd autodetect microcode modconf block keyboard sd-encrypt sd-unl0kr filesystems )
+```
+- Make sure you include the corresponding required kernel modules required for touch support on your device in the `MODULES` line of your configuration.
+```
+# This list is not exhaustive. Solely an starting point:
+MODULES=( hid_multitouch i2c_hid i2c_hid_acpi <...and keyboard modules. don't lock yourself out!> )
+```
+
+- Rebuild your initramfs image (by running `mkinitcpio -P` or whatever else your distro provides) and reboot.
+
+
+More information: https://github.com/linux-surface/linux-surface/issues/400 and https://github.com/linux-surface/linux-surface/issues/1001
+
+## Input via the Surface Aggregator Module
 
 On devices where the keyboard is connected via the Surface Aggregator Module, i.e. the Surface Laptop 1, 2, 3, and 4, the Surface Book 3, as well as the Surface Laptop Studio, you need to ensure that the required drivers are included in the initramfs/initrd.
 
@@ -20,7 +40,7 @@ Depending on whether GPIO support was compiled into your kernel, you may also ne
 - `pinctrl_icelake` for Ice Lake Intel CPUs (Surface Laptop 3/Surface Book 3)
 - `pinctrl_tigerlake` for Tiger Lake Intel CPUs or later (Surface Laptop 4/Surface Laptop Studio/Surface Laptop Studio 2)
 
-Example for adding keyboard drivers to Fedora 41 (run as root):
+Example for adding input drivers to Fedora 41 (run as root):
 ```
 # this will create a file with parameters for adding modules to initramfs
 # from this below, replace list of your modules inside below double-quoted text, and using space for separate each modules, and then finally prefixed with `add_drivers+=\" ` and suffixed with `\" ` to break the double quote
@@ -29,7 +49,7 @@ echo "add_drivers+=\" surface_aggregator surface_aggregator_registry surface_hid
 dracut --force --regenerate-all
 ```
 
-Example for adding keyboard drivers to Fedora 35 (run as root):
+Example for adding input drivers to Fedora 35 (run as root):
 ```
 # this will create a file with parameters for adding modules to initramfs
 # from this below, replace list of your modules inside below double-quoted text, and using space for separate each modules, and then finally prefixed with `add_drivers+=\042 ` and suffixed with `\042 `
@@ -38,7 +58,7 @@ echo "add_drivers+=\042 surface_hid_core surface_hid surface_aggregator_registry
 dracut --force --regenerate-all
 ```
 
-Example for adding keyboard drivers to Debian (run as root):
+Example for adding input drivers to Debian (run as root):
 ```
 # this will add required modules to initramfs-tools module list
 # from this below, replace list of your modules inside below double-quoted text, and using `\n` for separate each modules
@@ -48,3 +68,4 @@ update-initramfs -u -k all
 ```
 
 It is important to remember that all manipulations to rebuild initramfs and add surface modules are done on a system booted from the linux-surface kernel.
+

@@ -69,6 +69,10 @@ Both _GRUB_ and _rEFInd_ will auto-detect any Windows 10 installation and add it
 The Surface Go 2 comes with the _Intel WiFi 6 AX200 series_ adapter, which works out of the box on recent kernels.
 
 ### Accelerometers, light sensors, compass and automatic screen rotation
+
+> [!NOTE]
+> Surface Go 2 for Business (SKU 1927, LTE/e-SIM/NFC) does not include the accelerometer sensor.
+
 If you wish to enable your system's ambient light sensors, accelerometers and compass and have the screen rotate automatically, install the `iio-sensor-proxy` package through your distribution's package manager.
 
 ### Suspend (S3 Sleep) / Modern Standby (S0iX)

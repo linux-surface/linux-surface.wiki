@@ -47,11 +47,11 @@ The Surface Studio does not report a proper EDID DisplayID Extension Block with 
 
 ### Wayland
 
-Despite overriding the EDID using the `drm.edid_firmware` kernel boot parameter, Wayland sessions will continue to treat the 4500 × 3000 resolution monitor as two separate 2250 × 3000 displays.
+Despite overriding the EDID using the `drm.edid_firmware` kernel boot parameter, Wayland sessions using the official NVIDIA driver will continue to treat the 4500 × 3000 resolution monitor as two separate 2250 × 3000 displays.
 
 ### X11
 
-The same results will happen as described in Wayland above when running X11. However, the official NVIDIA drivers can properly use modified EDIDs through a drop-in configuration file in `/etc/X11/xorg.conf.d`:
+The same results will happen as described in Wayland above when running X11 with the official NVIDIA drivers. However, the official NVIDIA drivers can properly use modified EDIDs through a drop-in configuration file in `/etc/X11/xorg.conf.d`:
 ```
 Section "Device"
      Identifier     "NVIDIA GTX 980M"
@@ -67,7 +67,7 @@ Out of the box with or without the `linux-surface` kernel with official NVIDIA d
 
 ## Touchscreen and Surface Pen
 
-The built-in display accepts touch input with fingers and with a Surface Pen. Surface Pen input supports pressure sensitivity and tilt recognition on both Wayland and X11. However, out of the box with or without the `linux-surface` kernel, touching the Surface Pen to the screen will cause subsequent finger touch input to stop working.
+The built-in display accepts touch input with fingers and with a Surface Pen. Surface Pen input supports pressure sensitivity and tilt recognition on both Wayland and X11 when tested on [SevenPens Tablet Tester Basic](https://thesevenpens.github.io/WebTabletTesterBasic/). However, out of the box with or without the `linux-surface` kernel, touching the Surface Pen to the screen will cause subsequent finger touch input to stop working.
 
 On Wayland sessions with the official NVIDIA driver installed, ensure that pen and touch input utilizes all screens instead of only one screen as the built-in display is recognized as two monitors despite overridden EDIDs. This will enable touch input to register at the correct positions of the monitor, so long as an additional external monitor is not attached. X11 sessions with the official NVIDIA driver installed will register inputs at the correct positions after overriding the built-in display EDIDs.
 
@@ -75,4 +75,4 @@ Wayland sessions allow configuring the touchscreen and pen through a desktop env
 
 ## Sound
 
-The built-in speaker does not work out of the box and I haven't tested the microphone. Alternative sound devices (like the PS Link adapter with a Playstation Pulse Elite Headset) work.
+The built-in speaker does not work out of the box and I haven't tested the microphone. Alternate sound devices (like a PS Link Adapter with a Playstation Pulse Elite Headset) work.

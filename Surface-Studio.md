@@ -28,9 +28,9 @@ Dedicated GPU 	❌
 Clipboard Detachment 	N/A
 Cameras 	✓
 
-## Enable dedicated GPU
+## Dedicated GPU
 
-Installation will hang if a Linux installer is booted and attempts to use the open source `nouveau` drivers as of Fedora 44. Consequently, software rendering will be required to install the system using GUI tools.
+Installation will hang if a Linux installer is booted and attempts to use the open source `nouveau` drivers on Fedora 43 and 44. Software rendering will be required to install Fedora graphically.
 
 Once installed, you can install the official NVIDIA drivers to enable the dedicated GPU. The latest version of drivers that support the Maxwell architecture is version 580, and RPM Fusion provides instructions to [install legacy GTX 800/900/10 drivers](https://rpmfusion.org/Howto/NVIDIA). See the documentation of your distro of choice to install this driver if you are not running Fedora.
 
@@ -45,11 +45,9 @@ sudo grubby --update-kernel=ALL --args='nomodeset plymouth.enable=0'
 
 The Surface Studio does not report a proper EDID DisplayID Extension Block with Tiled Display Topology data to the running system. You can copy the respective EDIDs from `/sys/class/drm/card1-eDP-1/edid` and `/sys/class/drm/card1-eDP-2/edid`, add DisplayID 1.3 Extension Block/Tiled Display Topology Data Block information using a tool like [Custom Resolution Utility (CRU)](https://www.monitortests.com/forum/Thread-Custom-Resolution-Utility-CRU) in a Windows install or through `wine`, copy the modified EDIDs to `/lib/firmware/edid/`, and attempt to override the EDID information through the kernel boot parameter `drm.edid_firmware=eDP-1:edid/surface-left.bin,eDP-2:edid/surface-right.bin`.
 
-Despite the EDID overrides, the kernel will not expose a `tile` interface in `/sys/class/drm/` for the built-in display. I am hoping this may be user error and hope others might have some input on this issue.
-
 ### Wayland
 
-Because no `tile` interface is available in `/sys/class/drm/` after adding the EDID overrides, Wayland systems will treat the 4500 × 3000 resolution monitor as two separate 2250 × 3000 displays. You are able to configure the two displays to be next to each other, and in theory should be able to set the touchscreen and tablet area to use the entire length and width of the combined displays.
+Despite overriding the EDID using the `drm.edid_firmware` kernel boot parameter, Wayland sessions will continue to treat the 4500 × 3000 resolution monitor as two separate 2250 × 3000 displays.
 
 ### X11
 
@@ -62,3 +60,19 @@ Section "Device"
 EndSection
 ```
 Adding this drop-in configuration will cause the NVIDIA driver to recognize the two displays as two tiles in the same physical display, and X11 desktop environments like Cinnamon in the Fedora 44 Cinnamon Spin will properly recognize the screen as one big display.
+
+## Suspend
+
+Out of the box with or without the `linux-surface` kernel with official NVIDIA drivers installed, the system will not properly wake from suspend.
+
+## Touchscreen and Surface Pen
+
+The built-in display accepts touch input with fingers and with a Surface Pen. Surface Pen input supports pressure sensitivity and tilt recognition on both Wayland and X11. However, out of the box with or without the `linux-surface` kernel, touching the Surface Pen to the screen will cause subsequent finger touch input to stop working.
+
+On Wayland sessions with the official NVIDIA driver installed, ensure that pen and touch input utilizes all screens instead of only one screen as the built-in display is recognized as two monitors despite overridden EDIDs. This will enable touch input to register at the correct positions of the monitor, so long as an additional external monitor is not attached. X11 sessions with the official NVIDIA driver installed will register inputs at the correct positions after overriding the built-in display EDIDs.
+
+Wayland sessions allow configuring the touchscreen and pen through a desktop environment's system settings app (like KDE or Gnome's System Settings). X11 sessions do not present configurable options, at least not in Cinnamon's System Settings.
+
+## Sound
+
+The built-in speaker does not work out of the box and I haven't tested the microphone. Alternative sound devices (like the PS Link adapter with a Playstation Pulse Elite Headset) work.

@@ -30,16 +30,9 @@ Cameras 	✓
 
 ## Dedicated GPU
 
-Installation will hang if a Linux installer is booted and attempts to use the open source `nouveau` drivers on Fedora 43 and 44. Software rendering will be required to install Fedora graphically.
+Installation will hang if a Linux installer is booted and attempts to use the open source `nouveau` drivers on Fedora 43 and 44. If installation hangs, see if your installer has an option to boot in a basic graphics mode.
 
-Once installed, you can install the official NVIDIA drivers to enable the dedicated GPU. The latest version of drivers that support the Maxwell architecture is version 580, and RPM Fusion provides instructions to [install legacy GTX 800/900/10 drivers](https://rpmfusion.org/Howto/NVIDIA). See the documentation of your distro of choice to install this driver if you are not running Fedora.
-
-### Screen Tearing
-
-Fedora Workstation 44 and any desktop environment spins using the offical NVIDIA drivers cause the built-in screen to tear unless the kernel is booted with the `nomodeset plymouth.enable=0` boot parameters. Note that adding these parameters will disable the graphical boot screen. Set these parameters for booting all installed kernels on your Fedora install using `grubby`:
-```
-sudo grubby --update-kernel=ALL --args='nomodeset plymouth.enable=0'
-```
+Once your distribution is installed, you can install the official NVIDIA drivers to enable the dedicated GPU. The latest version of drivers that support the Maxwell architecture is version 580, and RPM Fusion provides instructions to [install legacy GTX 800/900/10 drivers](https://rpmfusion.org/Howto/NVIDIA). See the documentation of your distro of choice to install this driver if you are not running Fedora.
 
 ### Wrong EDID information
 
@@ -47,11 +40,13 @@ The Surface Studio does not report a proper EDID DisplayID Extension Block with 
 
 ### Wayland
 
-Despite overriding the EDID using the `drm.edid_firmware` kernel boot parameter, Wayland sessions using the official NVIDIA driver will continue to treat the 4500 × 3000 resolution monitor as two separate 2250 × 3000 displays.
+Despite overriding the EDID using the `drm.edid_firmware` kernel boot parameter, Wayland sessions using the official NVIDIA driver will continue to treat the 4500 × 3000 resolution monitor as two separate 2250 × 3000 displays. Use your preferred desktop environment's display settings to snap the screens together. Note that they will still be treated as two different displays so fullscreen applications and window management like maximizing or snapping may not work as intended.
+
+Using the official NVIDIA drivers on Wayland may cause the built-in screen to tear or become distorted. This behavior is inconsistent. You may need to modify settings on your distro's graphical boot, or disable it altogether, to prevent this from happening.
 
 ### X11
 
-The same results will happen as described in Wayland above when running X11 with the official NVIDIA drivers. However, the official NVIDIA drivers can properly use modified EDIDs through a drop-in configuration file in `/etc/X11/xorg.conf.d`:
+The official NVIDIA drivers can properly use modified EDIDs through a drop-in configuration file in `/etc/X11/xorg.conf.d`:
 ```
 Section "Device"
      Identifier     "NVIDIA GTX 980M"
@@ -61,15 +56,15 @@ EndSection
 ```
 Adding this drop-in configuration will cause the NVIDIA driver to recognize the two displays as two tiles in the same physical display, and X11 desktop environments like Cinnamon in the Fedora 44 Cinnamon Spin will properly recognize the screen as one big display.
 
-## Suspend
+## Suspend/Hibernate
 
-Out of the box with or without the `linux-surface` kernel with official NVIDIA drivers installed, the system will not properly wake from suspend.
+Out of the box, the system will not properly wake from suspend. Hibernation was not tested.
 
 ## Touchscreen and Surface Pen
 
-The built-in display accepts touch input with fingers and with a Surface Pen. Surface Pen input supports pressure sensitivity and tilt recognition on both Wayland and X11 when tested on [SevenPens Tablet Tester Basic](https://thesevenpens.github.io/WebTabletTesterBasic/). However, out of the box with or without the `linux-surface` kernel, touching the Surface Pen to the screen will cause subsequent finger touch input to stop working.
+The built-in display accepts touch input with fingers and with a Surface Pen. Surface Pen input supports pressure sensitivity and tilt recognition on both Wayland and X11 when tested on [SevenPens Tablet Tester Basic](https://thesevenpens.github.io/WebTabletTesterBasic/) and [Krita](https://krita.org/). However, touching the Surface Pen to the screen will cause subsequent finger touch input to stop working.
 
-On Wayland sessions with the official NVIDIA driver installed, ensure that pen and touch input utilizes all screens instead of only one screen as the built-in display is recognized as two monitors despite overridden EDIDs. This will enable touch input to register at the correct positions of the monitor, so long as an additional external monitor is not attached. X11 sessions with the official NVIDIA driver installed will register inputs at the correct positions after overriding the built-in display EDIDs.
+On Wayland sessions with the official NVIDIA driver installed, ensure that pen and touch input utilizes all screens instead of only one screen as the built-in display is recognized as two monitors despite overridden EDIDs. This will enable touch input to register at the correct positions of the monitor, so long as an additional external monitor is not attached. X11 sessions with the official NVIDIA driver installed and the custom EDIDs described above will register inputs at the correct positions after overriding the built-in display EDIDs.
 
 Wayland sessions allow configuring the touchscreen and pen through a desktop environment's system settings app (like KDE or Gnome's System Settings). X11 sessions do not present configurable options, at least not in Cinnamon's System Settings.
 

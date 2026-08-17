@@ -69,3 +69,8 @@ update-initramfs -u -k all
 
 It is important to remember that all manipulations to rebuild initramfs and add surface modules are done on a system booted from the linux-surface kernel.
 
+# IPTS Touch Input
+
+Whether touchscreen support is needed in the initramfs depends on how the touchscreen is exposed by the particular Surface model. Some Surface devices (e.g. Surface Go) provide a touchscreen through a conventional HID path that is available early enough without additional initramfs configuration. Others, such as the Surface Pro series for example, use the Intel Precise Touch & Stylus (IPTS) path, where the touchscreen depends on both hardware and userspace components that must be available for touch input to properly work.
+
+Generally, the install hook of your chosen method (e.g. `unl0kr`) ensures that the required IPTS kernel module, daemon, firmware, and configuration files are baked to the initramfs and initialized at the appropriate stage (and possibly cleaned up to not have duplicate virtual mapped inputs later when the kernel boots).

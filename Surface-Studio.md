@@ -66,7 +66,7 @@ The built-in display accepts touch input with fingers and with a Surface Pen. Su
 
 On Wayland sessions with the official NVIDIA driver installed, ensure that pen and touch input utilizes all screens instead of only one screen as the built-in display is recognized as two monitors despite overridden EDIDs. This will enable touch input to register at the correct positions of the monitor, so long as an additional external monitor is not attached. X11 sessions with the official NVIDIA driver installed and the custom EDIDs described above will register inputs at the correct positions after overriding the built-in display EDIDs.
 
-Wayland sessions allow configuring the touchscreen and pen through a desktop environment's system settings app (like KDE or Gnome's System Settings). X11 sessions do not present configurable options, at least not in Cinnamon's System Settings.
+Wayland sessions allow configuring the touchscreen and pen through a desktop environment's system settings app (like KDE or Gnome's System Settings). X11 sessions do not present configurable options, at least not in Cinnamon's System Settings. `xsetwacom` allows configuration of the stylus, eraser, and pad.
 
 ## Sound
 

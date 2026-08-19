@@ -38,11 +38,13 @@ Once your distribution is installed, you can install the proprietary NVIDIA driv
 
 The Surface Studio does not report a proper EDID DisplayID Extension Block with Tiled Display Topology data to the running system for the PixelSense display. You can copy the respective EDIDs from `/sys/class/drm/card1-eDP-1/edid` and `/sys/class/drm/card1-eDP-2/edid`, add a DisplayID 1.3 Extension Block/Tiled Display Topology Data Block information using a tool like [Custom Resolution Utility (CRU)](https://www.monitortests.com/forum/Thread-Custom-Resolution-Utility-CRU) in a Windows install or through `wine`, copy the modified EDIDs to `/lib/firmware/edid/`, and attempt to override the EDID information through the kernel boot parameter `drm.edid_firmware=eDP-1:edid/surface-left.bin,eDP-2:edid/surface-right.bin`.
 
+### Screen tearing
+
+Using the proprietary NVIDIA driver may cause the PixelSense display to tear or distort once the boot switches to NVIDIA's framebuffer device or switches to Wayland. This behavior is inconsistent. You may need to modify settings on your distro's graphical boot, or disable graphical boot altogether, to prevent this from happening or reduce its occurrence. Other settings, like step-down fractional scaling on X11 or ICC color management on Wayland, may additionally cause the PixelSense display to tear or distort.
+
 ### Wayland
 
 Despite overriding the EDID using the `drm.edid_firmware` kernel boot parameter, Wayland sessions using the proprietary NVIDIA driver will continue to treat the 4500 × 3000 resolution monitor as two separate 2250 × 3000 displays. Use your preferred desktop environment's display settings to snap the screens together. Note that they will still be treated as two different displays so fullscreen applications and window management like maximizing or snapping may not work as intended or desired.
-
-Using the proprietary NVIDIA driver on Wayland may cause the built-in screen to tear or become distorted. This behavior is inconsistent. You may need to modify settings on your distro's graphical boot, or disable graphical boot altogether, to prevent this from happening.
 
 ### X11
 

@@ -79,3 +79,7 @@ Wayland sessions allow configuring the touchscreen and pen through a desktop env
 ## Sound
 
 The built-in speaker does not work out of the box and I haven't tested the microphone. Alternate sound devices (like a PS Link Adapter with a Playstation Pulse Elite Headset) work.
+
+## Cameras
+
+The front camera and the front IR camera both work on vanilla Fedora kernels. However, the image quality from the camera is darker than it should be. Additionally, running `qcam` reports "qt.gui.imageio.jpeg: Corrupt JPEG data: 407 extraneous bytes before marker 0xd9." The size of the extraneous bytes range from 402-409.

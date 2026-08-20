@@ -30,6 +30,8 @@ Cameras 	✓
 
 ## Dedicated GPU
 
+_Further Information: [#2235 - NVIDIA GTX 980M Problems](https://github.com/linux-surface/linux-surface/issues/2235)_
+
 The PixelSense display will not work if a Linux installer is booted and attempts to use the open source `nouveau` drivers. If this happens, boot your installer using a basic graphics mode to use software rendering, or use an external monitor plugged in to the Mini DisplayPort. Note that using the `nouveau` driver is very slow by default: the driver cannot automatically re-clock the Surface Studio 1's GTX 980M.
 
 Once your distribution is installed, you can install the proprietary NVIDIA driver to enable the dedicated GPU. The latest version of drivers that support the Maxwell architecture is version 580, and RPM Fusion provides instructions to [install legacy GTX 800/900/10 drivers](https://rpmfusion.org/Howto/NVIDIA) if you are running Fedora. See the documentation of your distro of choice to install this driver if you are not running Fedora.
@@ -60,9 +62,13 @@ Adding this drop-in configuration will cause the proprietary NVIDIA driver to re
 
 ## Suspend/Hibernate
 
-The system will not properly suspend when using the proprietary NVIDIA driver. Hibernation was not tested.
+_Further Information: [#2238 - System Improperly Suspends/Wakes](https://github.com/linux-surface/linux-surface/issues/2238)_
+
+The system will not properly suspend. Hibernation was not tested. The system appears to be using Modern Standby/S0ix and S3 deep sleep is unavailable.
 
 ## Touchscreen and Surface Pen
+
+_Further Information: [#2236 - Touch Input Stops Working After Pen Usage](https://github.com/linux-surface/linux-surface/issues/2236)_
 
 The built-in display accepts touch input with fingers and with a Surface Pen. Surface Pen input supports pressure sensitivity and tilt recognition on both Wayland and X11 when tested on [SevenPens Tablet Tester Basic](https://thesevenpens.github.io/WebTabletTesterBasic/), [Krita](https://krita.org/), and [Gimp](https://www.gimp.org/). However, touching the Surface Pen to the screen will cause subsequent finger touch input to stop working.
 

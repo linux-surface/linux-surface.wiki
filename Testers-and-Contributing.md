@@ -59,6 +59,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [wtfcxt](https://github.com/wtfcxt) | Surface Pro 9 (I7-1255U, 16GB/512GB) | Ubuntu 24.04 | GNOME (Wayland) |
 | [ZenerDeveloper](https://github.com/ZenerDeveloper) | Surface Pro 10 (i7/64GB/1TB) | Ubuntu / Manjaro | GNOME (Wayland) |
 | [sarnettr-afk](https://github.com/sarnettr-afk) | Surface Book 2 | Fedora | Gnome |
+| [sentamalin](https://github.com/sentamalin) | Surface Studio 1 | Fedora | Cinnamon (X11), Sway (Wayland)
 
 
 

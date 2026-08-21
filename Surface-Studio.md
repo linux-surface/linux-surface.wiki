@@ -2,23 +2,37 @@
 
 **Hardware**      |**Upstream**       |**`linux-surface`**
 :----------------:|:-----------------:|:----------------:
-Touchscreen | <abbr title="Working With issues">⚠</abbr> | ⚠
-Pen | <abbr title="Working">✓</abbr> | ✓
+[Touchscreen](#touchscreen-and-surface-pen) | <abbr title="Working With issues">⚠</abbr> | ⚠
+[Pen](#touchscreen-and-surface-pen) | <abbr title="Working">✓</abbr> | ✓
 Wi-Fi | ✓ | ✓
 Ethernet | ✓ | ✓
 Bluetooth | ✓ | ✓
-Speakers | <abbr title="Not Working">×</abbr> | ×
-Headphone Jack | <abbr title="Unknown/Not Tested">?</abbr> | ?
-Microphone | ? | ?
+[Speakers](#sound) | <abbr title="Not Working">×</abbr> | ×
+[Headphone Jack](#sound) | <abbr title="Unknown/Not Tested">?</abbr> | ?
+[Microphone](#sound) | ? | ?
 Buttons | ✓ | ✓
 SD Card Reader | ✓ | ✓
-Suspend | × | ×
-Hibernate | ? | ?
-S0ix | × | ×
+[Suspend](#suspend-and-hibernate) | × | ×
+[Hibernate](#suspend-and-hibernate) | ? | ?
+[S0ix](#suspend-and-hibernate) | × | ×
 Sensors | ? | ?
 Performance Modes | ? | ?
-Dedicated GPU | ⚠ | ⚠
-Cameras | ✓ | ✓
+[Dedicated GPU](#dedicated-gpu) | ⚠ | ⚠
+[Cameras](#cameras) | ✓ | ✓
+
+## Touchscreen and Surface Pen
+
+_Further Information: [#2236 - Touch Input Stops Working After Pen Usage](https://github.com/linux-surface/linux-surface/issues/2236)_
+
+The built-in display accepts touch input with fingers and with a Surface Pen. Surface Pen input supports pressure sensitivity and tilt recognition on both Wayland and X11 when tested on [SevenPens Tablet Tester Basic](https://thesevenpens.github.io/WebTabletTesterBasic/), [Krita](https://krita.org/), and [Gimp](https://www.gimp.org/). However, touching the Surface Pen to the screen will cause subsequent finger touch input to stop working.
+
+On Wayland sessions with the proprietary NVIDIA driver installed, ensure that pen and touch input utilizes all screens instead of only one screen as the built-in display is recognized as two monitors despite overridden EDIDs. This will enable touch input to register at the correct positions of the monitor, so long as an additional external monitor is not attached. Sessions that can map touch and pen input to a region instead of a screen, like [Sway](https://man.archlinux.org/man/sway-input.5.en#MAPPING_CONFIGURATION), can utilize external monitors while only utilizing the PixelSense screen for touch and pen input. X11 sessions with the proprietary NVIDIA driver installed and the custom EDIDs described above will register inputs at the correct positions after overriding the built-in display EDIDs without further configuration.
+
+Wayland sessions allow configuring the touchscreen and pen through a desktop environment's system settings app. X11 sessions do not present configurable options, at least not in Cinnamon's System Settings. `xsetwacom` allows configuration of the stylus, eraser, and pad.
+
+## Sound
+
+The built-in speaker does not work out of the box and I haven't tested the microphone or headphones. Alternate sound devices (like a PS Link Adapter with a Playstation Pulse Elite Headset) work.
 
 ## Dedicated GPU
 
@@ -52,25 +66,11 @@ EndSection
 ```
 Adding this drop-in configuration will cause the proprietary NVIDIA driver to recognize the two displays as two tiles in the same physical display.
 
-## Suspend/Hibernate
+## Suspend and hibernate
 
 _Further Information: [#2238 - System Improperly Suspends/Wakes](https://github.com/linux-surface/linux-surface/issues/2238)_
 
 The system will not properly suspend. Hibernation was not tested. The system appears to be using Modern Standby/S0ix and S3 deep sleep is unavailable.
-
-## Touchscreen and Surface Pen
-
-_Further Information: [#2236 - Touch Input Stops Working After Pen Usage](https://github.com/linux-surface/linux-surface/issues/2236)_
-
-The built-in display accepts touch input with fingers and with a Surface Pen. Surface Pen input supports pressure sensitivity and tilt recognition on both Wayland and X11 when tested on [SevenPens Tablet Tester Basic](https://thesevenpens.github.io/WebTabletTesterBasic/), [Krita](https://krita.org/), and [Gimp](https://www.gimp.org/). However, touching the Surface Pen to the screen will cause subsequent finger touch input to stop working.
-
-On Wayland sessions with the proprietary NVIDIA driver installed, ensure that pen and touch input utilizes all screens instead of only one screen as the built-in display is recognized as two monitors despite overridden EDIDs. This will enable touch input to register at the correct positions of the monitor, so long as an additional external monitor is not attached. Sessions that can map touch and pen input to a region instead of a screen, like [Sway](https://man.archlinux.org/man/sway-input.5.en#MAPPING_CONFIGURATION), can utilize external monitors while only utilizing the PixelSense screen for touch and pen input. X11 sessions with the proprietary NVIDIA driver installed and the custom EDIDs described above will register inputs at the correct positions after overriding the built-in display EDIDs without further configuration.
-
-Wayland sessions allow configuring the touchscreen and pen through a desktop environment's system settings app. X11 sessions do not present configurable options, at least not in Cinnamon's System Settings. `xsetwacom` allows configuration of the stylus, eraser, and pad.
-
-## Sound
-
-The built-in speaker does not work out of the box and I haven't tested the microphone or headphones. Alternate sound devices (like a PS Link Adapter with a Playstation Pulse Elite Headset) work.
 
 ## Cameras
 

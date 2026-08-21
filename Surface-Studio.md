@@ -34,6 +34,12 @@ Wayland sessions allow configuring the touchscreen and pen through a desktop env
 
 The built-in speaker does not work out of the box and I haven't tested the microphone or headphones. Alternate sound devices (like a PS Link Adapter with a Playstation Pulse Elite Headset) work.
 
+## Suspend and hibernate
+
+_Further Information: [#2238 - System Improperly Suspends/Wakes](https://github.com/linux-surface/linux-surface/issues/2238)_
+
+The system will not properly suspend. Hibernation was not tested. The system appears to be using Modern Standby/S0ix and S3 deep sleep is unavailable.
+
 ## Dedicated GPU
 
 _Further Information: [#2235 - NVIDIA GTX 980M Problems](https://github.com/linux-surface/linux-surface/issues/2235)_
@@ -65,12 +71,6 @@ Section "Device"
 EndSection
 ```
 Adding this drop-in configuration will cause the proprietary NVIDIA driver to recognize the two displays as two tiles in the same physical display.
-
-## Suspend and hibernate
-
-_Further Information: [#2238 - System Improperly Suspends/Wakes](https://github.com/linux-surface/linux-surface/issues/2238)_
-
-The system will not properly suspend. Hibernation was not tested. The system appears to be using Modern Standby/S0ix and S3 deep sleep is unavailable.
 
 ## Cameras
 

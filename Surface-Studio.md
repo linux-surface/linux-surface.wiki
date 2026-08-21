@@ -1,9 +1,10 @@
 ## Hardware support summary
 
 **Hardware**      |**Upstream**       |**`linux-surface`**
-:----------------:|:-----------------:|:----------------:
+:----------------:|:-----------------:|:-----------------:
+Display | <abbr title="Working">✓</abbr> | ✓
 [Touchscreen](#touchscreen-and-surface-pen) | <abbr title="Working With issues">⚠</abbr> | ⚠
-[Pen](#touchscreen-and-surface-pen) | <abbr title="Working">✓</abbr> | ✓
+[Pen](#touchscreen-and-surface-pen) | ✓ | ✓
 Wi-Fi | ✓ | ✓
 Ethernet | ✓ | ✓
 Bluetooth | ✓ | ✓
@@ -44,13 +45,17 @@ The system will not properly suspend. Hibernation was not tested. The system app
 
 _Further Information: [#2235 - NVIDIA GTX 980M Problems](https://github.com/linux-surface/linux-surface/issues/2235)_
 
+The GPU will only work when using the proprietary `nvidia` driver. `nouveau` will not drive the PixelSense display. Screen tearing/distortion/artifacts may occur when using the `nvidia` driver and this behavior is inconsistent. Disable graphical boot screens to reduce the likelihood of screen tearing/distortion/artifacts.
+
+### System and driver installation
+
 The PixelSense display will not work if a Linux installer is booted and attempts to use the open source `nouveau` drivers. If this happens, boot your installer using a basic graphics mode to use software rendering, or use an external monitor plugged in to the Mini DisplayPort. Note that using the `nouveau` driver is very slow by default: the driver cannot automatically re-clock the Surface Studio 1's GTX 980M.
 
-Once your distribution is installed, you can install the proprietary NVIDIA driver to enable the dedicated GPU. The latest version of drivers that support the Maxwell architecture is version 580, and RPM Fusion provides instructions to [install legacy GTX 800/900/10 drivers](https://rpmfusion.org/Howto/NVIDIA) if you are running Fedora. See the documentation of your distro of choice to install this driver if you are not running Fedora.
+Once your distribution is installed, you can install the proprietary `nvidia` driver to enable the dedicated GPU. The latest version of drivers that support the Maxwell architecture is version 580, and RPM Fusion provides instructions to [install legacy GTX 800/900/10 drivers](https://rpmfusion.org/Howto/NVIDIA) if you are running Fedora. See the documentation of your distro of choice to install this driver if you are not running Fedora.
 
 ### Wrong EDID information
 
-The Surface Studio does not report a proper EDID DisplayID Extension Block with Tiled Display Topology data to the running system for the PixelSense display. You can copy the respective EDIDs from `/sys/class/drm/card1-eDP-1/edid` and `/sys/class/drm/card1-eDP-2/edid`, add DisplayID 1.3 Extension Block/Tiled Display Topology Data Block information using a tool like [Custom Resolution Utility (CRU)](https://www.monitortests.com/forum/Thread-Custom-Resolution-Utility-CRU) in a Windows install or through `wine`, copy the modified EDIDs to `/lib/firmware/edid/`, and attempt to override the EDID information through the kernel boot parameter `drm.edid_firmware=eDP-1:edid/surface-left.bin,eDP-2:edid/surface-right.bin`.
+The Surface Studio does not report a Installationproper EDID DisplayID Extension Block with Tiled Display Topology data to the running system for the PixelSense display when using the `nvidia` driver. You can copy the respective EDIDs from `/sys/class/drm/card1-eDP-1/edid` and `/sys/class/drm/card1-eDP-2/edid`, add DisplayID 1.3 Extension Block/Tiled Display Topology Data Block information using a tool like [Custom Resolution Utility (CRU)](https://www.monitortests.com/forum/Thread-Custom-Resolution-Utility-CRU) in a Windows install or through `wine`, copy the modified EDIDs to `/lib/firmware/edid/`, and attempt to override the EDID information through the kernel boot parameter `drm.edid_firmware=eDP-1:edid/surface-left.bin,eDP-2:edid/surface-right.bin`.
 
 ### Screen tearing
 

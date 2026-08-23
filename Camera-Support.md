@@ -13,7 +13,7 @@ If you have successfully enabled your camera on a device not yet in this table, 
 | Surface Go			| IPU3		| OV5693 ✅ 	| OV8865 ✅ 	|  OV7251 🚫 	|
 | Surface Go 2			| IPU3		| OV5693 ✅ 	| OV8865 ✅ 	|  OV7251 🚫 	|
 | Surface Go 3			| IPU3		| OV5693 ✅ 	| OV8865 ✅ 	|  OV7251 🚫 	|
-| Surface Go 4			| IPU6		| OV5693      	| OV8865     	|  ?     	|
+| Surface Go 4			| IPU6		| OV5693      	| OV8865 ✅  	|  ?     	|
 | Surface Pro 4			| IPU3		| OV5693 ✅ 	| OV8865 ✅ 	|  OV7251 🚫 	|
 | Surface Pro 5			| IPU3		| OV5693 ✅ 	| OV8865 ✅ 	|  OV7251 🚫 	|
 | Surface Pro 6			| IPU3		| OV5693 ✅ 	| OV8865 ✅ 	|  OV7251 🚫 	|

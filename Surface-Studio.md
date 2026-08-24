@@ -25,11 +25,11 @@ SD Card Reader | ✓ | ✓
 
 _Further Information: [#2236 - Touch Input Stops Working After Pen Usage](https://github.com/linux-surface/linux-surface/issues/2236)_
 
-The built-in display accepts touch input with fingers and with a Surface Pen. Surface Pen input supports pressure sensitivity and tilt recognition on both Wayland and X11 when tested on [SevenPens Tablet Tester Basic](https://thesevenpens.github.io/WebTabletTesterBasic/), [Krita](https://krita.org/), and [Gimp](https://www.gimp.org/). However, touching the Surface Pen to the screen will cause subsequent finger touch input to stop working.
+The built-in display accepts touch input with fingers and with a Surface Pen. Installing installing `iptsd` or `libwacom-surface` is unnecessary. Surface Pen input supports pressure sensitivity and tilt recognition on both Wayland and X11 when tested on [SevenPens Tablet Tester Basic](https://thesevenpens.github.io/WebTabletTesterBasic/), [Krita](https://krita.org/), and [Gimp](https://www.gimp.org/). However, touching the Surface Pen to the screen will cause subsequent finger touch input to stop working.
 
 On Wayland sessions with the proprietary NVIDIA driver installed, ensure that pen and touch input utilizes all screens instead of only one screen as the built-in display is recognized as two monitors despite overridden EDIDs. This will enable touch input to register at the correct positions of the monitor, so long as an additional external monitor is not attached. Sessions that can map touch and pen input to a region instead of a screen, like [Sway](https://man.archlinux.org/man/sway-input.5.en#MAPPING_CONFIGURATION), can utilize external monitors while only utilizing the PixelSense screen for touch and pen input. X11 sessions with the proprietary NVIDIA driver installed and the custom EDIDs described above will register inputs at the correct positions after overriding the built-in display EDIDs without further configuration.
 
-Wayland sessions allow configuring the touchscreen and pen through a desktop environment's system settings app without installing `iptsd` or `libwacom-surface`. X11 sessions do not present configurable options, at least not in Cinnamon's System Settings. `xsetwacom` allows configuration of the stylus, eraser, and pad.
+Wayland sessions allow configuring the touchscreen and pen through a desktop environment's system settings app. X11 sessions do not present configurable options, at least not in Cinnamon's System Settings. `xsetwacom` allows configuration of the stylus, eraser, and pad.
 
 ## Sound
 

@@ -19,7 +19,7 @@ SD Card Reader | ✓ | ✓
 [Sensors](#sensors) | × | ×
 [Performance Modes](#performance-modes) | ⚠ | ⚠
 [Dedicated GPU](#dedicated-gpu) | ⚠ | ⚠ | Issue [#2235](https://github.com/linux-surface/linux-surface/issues/2235) open
-[Cameras](#cameras) | ✓ | ✓ | Poor quality; IR camera may need rotation
+[Cameras](#cameras) | ✓ | ✓ | Poor image quality
 
 ## Touchscreen and Surface Pen
 

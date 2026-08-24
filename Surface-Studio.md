@@ -9,12 +9,12 @@ Wi-Fi | ✓ | ✓
 Ethernet | ✓ | ✓
 Bluetooth | ✓ | ✓
 [Speakers](#sound) | <abbr title="Not Working">×</abbr> | ×
-[Headphone Jack](#sound) | <abbr title="Unknown/Not Tested">?</abbr> | ?
+[Headphone Jack](#sound) | ✓ | ✓
 [Microphone](#sound) | ✓ | ✓
 Buttons | ✓ | ✓
 SD Card Reader | ✓ | ✓
 [Suspend](#suspend-and-hibernate) | × | ×
-[Hibernate](#suspend-and-hibernate) | ? | ?
+[Hibernate](#suspend-and-hibernate) | <abbr title="Unknown/Not Tested">?</abbr> | ?
 [S0ix](#suspend-and-hibernate) | × | ×
 [Sensors](#sensors) | ⚠ | ?
 Performance Modes | ? | ?
@@ -33,7 +33,7 @@ Wayland sessions allow configuring the touchscreen and pen through a desktop env
 
 ## Sound
 
-The built-in speaker does not work out of the box. Alternate sound devices (like a PS Link Adapter with a Playstation Pulse Elite Headset) work. The built-in microphone appears to work. Audio input and output through the 3.5" audio jack has not been tested.
+The built-in speaker does not work out of the box. Alternate sound devices (like a PS Link Adapter with a Playstation Pulse Elite Headset) for output work. The built-in microphone works. Headsets plugged into the headphone jack work for output and input.
 
 ## Suspend and hibernate
 

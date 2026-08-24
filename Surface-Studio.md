@@ -16,7 +16,7 @@ SD Card Reader | ✓ | ✓
 [Suspend](#suspend-and-hibernate) | × | ×
 [Hibernate](#suspend-and-hibernate) | ? | ?
 [S0ix](#suspend-and-hibernate) | × | ×
-[Sensors](#sensors) | ⚠ | ⚠
+[Sensors](#sensors) | ⚠ | ?
 Performance Modes | ? | ?
 [Dedicated GPU](#dedicated-gpu) | ⚠ | ⚠
 [Cameras](#cameras) | ✓ | ✓
@@ -52,6 +52,8 @@ Eight thermal zones are available in `/sys/class/thermal/`. Six of these devices
 ### Cooling devices
 
 Twelve cooling devices are available in `/sys/class/thermal/`. Eight of these devices are for `Processor`. Two of these devices are for `PCIe_Port_Link_Speed_0000:00:01.0` and `PCIe_Port_Link_Speed_0000:00:1c.0`. A `TCC Offset` and `intel_powerclamp` are also available.
+
+Fan speeds appear to be uncontrollable when using an upstream kernel (that is, no `pwmX_enable` or `pwmX` in any `/sys/class/hwmon` entries). Built-in fan curves, if any, on the hardware will be used.
 
 ### ACPI temperature relationship table
 

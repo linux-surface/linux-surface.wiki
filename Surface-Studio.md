@@ -39,7 +39,7 @@ The built-in speaker does not work out of the box. The built-in microphone works
 
 _Further Information: [#2238 - System Improperly Suspends/Wakes](https://github.com/linux-surface/linux-surface/issues/2238)_
 
-The system will not properly suspend. The system appears to be using Modern Standby/S0ix and S3 deep sleep is unavailable.
+The system will not properly suspend. The system appears to be using Modern Standby/S0ix and S3 deep sleep is unavailable. Additionally, a Marvell 88W8897 powers Wi-Fi and Bluetooth on this machine, which according to the Wiki [has quirks](https://github.com/linux-surface/linux-surface/wiki/Marvell-88W8897-quirks) which may be affecting suspend.
 
 ### Hibernate
 

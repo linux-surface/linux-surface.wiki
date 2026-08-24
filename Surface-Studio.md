@@ -86,7 +86,7 @@ The system's accelerometer, gyroscope, magnetometer, and ambient light sensor ar
 
 ## Performance modes
 
-The Surface Studio 1's Surface Aggregator Module appears unavailable. Manually loading `surface_aggregator` module and no entries are available in `/dev/surface` and `/sys/bus/surface_aggregator/devices`. 
+The Surface Studio 1's Surface Aggregator Module appears unavailable. After manually loading `surface_aggregator` module, no entries are available in `/dev/surface` and `/sys/bus/surface_aggregator/devices`. 
 
 ### CPU frequency scaling
 

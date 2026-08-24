@@ -16,7 +16,7 @@ SD Card Reader | ✓ | ✓
 [Suspend](#suspend-and-hibernate) | × | ×
 [Hibernate](#suspend-and-hibernate) | ? | ?
 [S0ix](#suspend-and-hibernate) | × | ×
-[Sensors](#sensors) | ✓ | ✓
+[Sensors](#sensors) | ⚠ | ⚠
 Performance Modes | ? | ?
 [Dedicated GPU](#dedicated-gpu) | ⚠ | ⚠
 [Cameras](#cameras) | ✓ | ✓

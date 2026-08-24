@@ -43,9 +43,9 @@ The system will not properly suspend. The system appears to be using Modern Stan
 
 ### Hibernate
 
-**Note:** The module code below and commands to modify SELinux to properly hibernate were generated via AI. While it did successfully enable hibernation, please review the module code and commands.
-
 Hibernation works properly when a swap partition or swap file is available with a size equal to or greater than the system's RAM. Additionally, **Secure Boot must be disabled**. The kernel enters lockdown mode when Secure Boot is enabled which prevents the system from writing the contents of memory to a swap file.
+
+**Note:** The module code below and commands to modify SELinux to properly hibernate were generated via AI. While it did successfully enable hibernation, please review the module code and commands.
 
 On Fedora 44, SELinux policy prevents `systemd-logind` and `systemd-sleep` from writing to the swap file to begin hibernation. Allowing the policy to hibernate required setting a `swapfile_t` context for the swap directory and the swap file, and installing a custom policy module to allow `systemd-logind` and `systemd-sleep` to access the swap file.
 

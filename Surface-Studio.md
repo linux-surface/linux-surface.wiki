@@ -33,7 +33,7 @@ Wayland sessions allow configuring the touchscreen and pen through a desktop env
 
 ## Sound
 
-The built-in speaker does not work out of the box. The built-in microphone works. Headsets plugged into the headphone jack work for output and input. External sound devices (like a PS Link Adapter with a Playstation Pulse Elite Headset) work for output and input.
+The built-in speakers do not work. The built-in microphone works. Headsets plugged into the headphone jack work for output and input. External sound devices (like a PS Link Adapter with a Playstation Pulse Elite Headset) work for output and input.
 
 ## Suspend and hibernate
 

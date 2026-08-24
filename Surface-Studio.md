@@ -16,8 +16,8 @@ SD Card Reader | ✓ | ✓
 [Suspend](#suspend-and-hibernate) | × | ×
 [Hibernate](#hibernate) | ✓ | ✓
 [S0ix](#suspend-and-hibernate) | × | ×
-[Sensors](#sensors) | ⚠ | ⚠
-Performance Modes | <abbr title="Unknown/Not Tested">?</abbr> | ?
+[Sensors](#sensors) | × | <abbr title="Unknown or Not Tested">?</abbr>
+[Performance Modes](#performance-modes) | ⚠ | ?
 [Dedicated GPU](#dedicated-gpu) | ⚠ | ⚠
 [Cameras](#cameras) | ✓ | ✓
 
@@ -82,35 +82,33 @@ sudo semodule -i hibernation_fix.pp
 
 ## Sensors
 
-### Surface Aggregator Module (SAM)
+The upstream kernel does not appear to recognize the system's accelerometer, gyroscope, magnetometer, and ambient light sensor.
 
-The Surface Aggregator Module does not appear to be present on the Surface Studio 1.
+## Performance modes
 
-### Ambient light sensor
+The Surface Aggregator Module does not appear to be present on the Surface Studio 1 while running the upstream kernel.
 
-The upstream kernel does not appear to recognize the PixelSense display's ambient light sensor.
+### CPU frequency scaling
+
+`intel_pstate` manages the CPU frequency scaling. Performance modes can be set through `tuned`, which successfully changes clock speeds based on mode chosen.
 
 ### Thermal zones
 
-Eight thermal zones are available in `/sys/class/thermal/`. Six of these devices are of type `acpitz`, one device is `pch_skylake`, and the last device is `x86_pkg_temp`. One each of the `acpitz` devices match current temperatures of `x86_pkg_temp` and the GPU temperature reported by `nvidia_smi`.
+Eight thermal zones are available in `/sys/class/thermal/` on the upstream kernel. Six of these devices are of type `acpitz`, one device is `pch_skylake`, and the last device is `x86_pkg_temp`. One each of the `acpitz` devices match current temperatures of `x86_pkg_temp` and the GPU temperature reported by `nvidia_smi`.
 
 ### Cooling devices
 
-Twelve cooling devices are available in `/sys/class/thermal/`. Eight of these devices are for `Processor`. Two of these devices are for `PCIe_Port_Link_Speed_0000:00:01.0` and `PCIe_Port_Link_Speed_0000:00:1c.0`. A `TCC Offset` and `intel_powerclamp` are also available.
+Twelve cooling devices are available in `/sys/class/thermal/` on the upstream kernel. Eight of these devices are for `Processor`. Two of these devices are for `PCIe_Port_Link_Speed_0000:00:01.0` and `PCIe_Port_Link_Speed_0000:00:1c.0`. A `TCC Offset` and `intel_powerclamp` are also available.
 
 Fan speeds appear to be uncontrollable when using an upstream kernel (that is, no `pwmX_enable` or `pwmX` in any `/sys/class/hwmon` entries). Built-in fan curves, if any, on the hardware will be used.
 
-### ACPI temperature relationship table
+### ACPI temperature relationship tables / DPTF tables
 
-No ACPI temperature relationship table appears available for `thermald` to extract to create an automatic configuration.
-
-### Intel Dynamic Platform and Thermal Framework (DPTF)
-
-No valid DPTF tables could be extracted using `dptfxtract`.
+No ACPI temperature relationship table appears available on the upstream kernel for `thermald` to create an automatic configuration. No valid Intel Dynamic Platform and Thermal Framework tables could be extracted using `dptfxtract` on the upstream kernel.
 
 ## Dedicated GPU
 
-_Further Information: [#2235 - NVIDIA GTX 980M Problems](https://github.com/linux-surface/linux-surface/issues/2235)_
+_Further Information: [#2235 - NVIDIA GTX 980M Problems](https://github.com/l### Surface Aggregator Module (SAM)inux-surface/linux-surface/issues/2235)_
 
 The GPU will only work when using the proprietary `nvidia` driver. `nouveau` will not drive the PixelSense display. Screen tearing/distortion/artifacts may occur when using the `nvidia` driver and this behavior is inconsistent. Disable graphical boot screens to reduce the likelihood of screen tearing/distortion/artifacts.
 

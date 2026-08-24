@@ -14,10 +14,10 @@ Bluetooth | ✓ | ✓
 Buttons | ✓ | ✓
 SD Card Reader | ✓ | ✓
 [Suspend](#suspend-and-hibernate) | × | ×
-[Hibernate](#suspend-and-hibernate) | <abbr title="Unknown/Not Tested">?</abbr> | ?
+[Hibernate](#hibernate) | ✓ | ✓
 [S0ix](#suspend-and-hibernate) | × | ×
-[Sensors](#sensors) | ⚠ | ?
-Performance Modes | ? | ?
+[Sensors](#sensors) | ⚠ | ⚠
+Performance Modes | <abbr title="Unknown/Not Tested">?</abbr> | ?
 [Dedicated GPU](#dedicated-gpu) | ⚠ | ⚠
 [Cameras](#cameras) | ✓ | ✓
 
@@ -39,7 +39,46 @@ The built-in speaker does not work out of the box. Alternate sound devices (like
 
 _Further Information: [#2238 - System Improperly Suspends/Wakes](https://github.com/linux-surface/linux-surface/issues/2238)_
 
-The system will not properly suspend. Hibernation was not tested. The system appears to be using Modern Standby/S0ix and S3 deep sleep is unavailable.
+The system will not properly suspend. The system appears to be using Modern Standby/S0ix and S3 deep sleep is unavailable.
+
+### Hibernate
+
+**Note:** The module code below and commands to modify SELinux to properly hibernate were generated via AI. While it did successfully enable hibernation, please review the module code and commands.
+
+Hibernation works properly when a swap partition or swap file is available with a size equal to or greater than the system's RAM. Additionally, **Secure Boot must be disabled**. The kernel enters lockdown mode when Secure Boot is enabled which prevents the system from writing the contents of memory to a swap file.
+
+On Fedora 44, SELinux policy prevents `systemd-logind` and `systemd-sleep` from writing to the swap file to begin hibernation. Allowing the policy to hibernate required setting a `swapfile_t` context for the swap directory and the swap file, and installing a custom policy module to allow `systemd-logind` and `systemd-sleep` to access the swap file.
+
+Create `hibernation_fix.te`:
+```sepolicy
+module hibernation_fix 1.0;
+
+require {
+  type swapfile_t;
+  type systemd_sleep_t;
+  type systemd_logind_t;
+  class file { open read write getattr };
+  class dir { search open read getattr };
+}
+
+# Allow systemd-logind to check the swap directory and file status
+allow systemd_logind_t swapfile_t:dir { search open read getattr };
+allow systemd_logind_t swapfile_t:file { open read getattr };
+
+# Allow systemd-sleep to write system memory into the swapfile
+allow systemd_sleep_t swapfile_t:dir { search open read getattr };
+allow systemd_sleep_t swapfile_t:file { open read write getattr };
+```
+Run these commands to allow `systemd-logind` and `systemd-sleep` to write to the swap file:
+```bash
+sudo semanage fcontext -a -t swapfile_t '/swap(/.*)?'
+sudo restorecon -v /swap
+sudo semanage fcontext -a -t swapfile_t '/swap/swapfile'
+sudo restorecon -v /swap/swapfile
+checkmodule -M -m -o hibernation_fix.mod hibernation_fix.te
+semodule_package -o hibernation_fix.pp -m hibernation_fix.mod
+sudo semodule -i hibernation_fix.pp
+```
 
 ## Sensors
 

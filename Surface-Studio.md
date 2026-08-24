@@ -16,8 +16,8 @@ SD Card Reader | ✓ | ✓
 [Suspend](#suspend-and-hibernate) | × | ×
 [Hibernate](#hibernate) | ✓ | ✓
 [S0ix](#suspend-and-hibernate) | × | ×
-[Sensors](#sensors) | × | <abbr title="Unknown or Not Tested">?</abbr>
-[Performance Modes](#performance-modes) | ⚠ | ?
+[Sensors](#sensors) | × | ×
+[Performance Modes](#performance-modes) | ⚠ | <abbr title="Unknown or Not Tested">?</abbr>
 [Dedicated GPU](#dedicated-gpu) | ⚠ | ⚠
 [Cameras](#cameras) | ✓ | ✓
 
@@ -82,7 +82,7 @@ sudo semodule -i hibernation_fix.pp
 
 ## Sensors
 
-The upstream kernel does not appear to recognize the system's accelerometer, gyroscope, magnetometer, and ambient light sensor.
+The system's accelerometer, gyroscope, magnetometer, and ambient light sensor are unrecognized.
 
 ## Performance modes
 

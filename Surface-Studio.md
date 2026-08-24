@@ -16,7 +16,7 @@ SD Card Reader | ✓ | ✓
 [Suspend](#suspend-and-hibernate) | × | ×
 [Hibernate](#suspend-and-hibernate) | ? | ?
 [S0ix](#suspend-and-hibernate) | × | ×
-Sensors | ? | ?
+[Sensors](#sensors) | ✓ | ✓
 Performance Modes | ? | ?
 [Dedicated GPU](#dedicated-gpu) | ⚠ | ⚠
 [Cameras](#cameras) | ✓ | ✓
@@ -41,6 +41,26 @@ _Further Information: [#2238 - System Improperly Suspends/Wakes](https://github.
 
 The system will not properly suspend. Hibernation was not tested. The system appears to be using Modern Standby/S0ix and S3 deep sleep is unavailable.
 
+## Sensors
+
+The Surface Aggregator Module does not appear to be present on the Surface Studio 1. Upstream kernel does not appear to recognize the PixelSense display's ambient light sensor.
+
+### Thermal zones
+
+Eight thermal zones are available in `/sys/class/thermal/`. Six of these devices are of type `acpitz`, one device is `pch_skylake`, and the last device is `x86_pkg_temp`. Two of the `acpitz` devices are very similar in temperature as `x86_pkg_temp`.
+
+### Cooling devices
+
+Twelve cooling devices are available in `/sys/class/thermal/`. Eight of these devices are for `Processor`. Two of these devices are for `PCIe_Port_Link_Speed_0000:00:01.0` and `PCIe_Port_Link_Speed_0000:00:1c.0`. A `TCC Offset` and `intel_powerclamp` are also available.
+
+### ACPI temperature relationship table
+
+No ACPI temperature relationship table appears available for `thermald` to extract to create an automatic configuration.
+
+### Intel Dynamic Platform and Thermal Framework (DPTF)
+
+No valid DPTF tables could be extracted using `dptfxtract`.
+
 ## Dedicated GPU
 
 _Further Information: [#2235 - NVIDIA GTX 980M Problems](https://github.com/linux-surface/linux-surface/issues/2235)_
@@ -55,7 +75,7 @@ Once your distribution is installed, you can install the proprietary `nvidia` dr
 
 ### Wrong EDID information
 
-The Surface Studio does not report a Installationproper EDID DisplayID Extension Block with Tiled Display Topology data to the running system for the PixelSense display when using the `nvidia` driver. You can copy the respective EDIDs from `/sys/class/drm/card1-eDP-1/edid` and `/sys/class/drm/card1-eDP-2/edid`, add DisplayID 1.3 Extension Block/Tiled Display Topology Data Block information using a tool like [Custom Resolution Utility (CRU)](https://www.monitortests.com/forum/Thread-Custom-Resolution-Utility-CRU) in a Windows install or through `wine`, copy the modified EDIDs to `/lib/firmware/edid/`, and attempt to override the EDID information through the kernel boot parameter `drm.edid_firmware=eDP-1:edid/surface-left.bin,eDP-2:edid/surface-right.bin`.
+The Surface Studio does not report a proper EDID DisplayID Extension Block with Tiled Display Topology data to the running system for the PixelSense display when using the `nvidia` driver. You can copy the respective EDIDs from `/sys/class/drm/card1-eDP-1/edid` and `/sys/class/drm/card1-eDP-2/edid`, add DisplayID 1.3 Extension Block/Tiled Display Topology Data Block information using a tool like [Custom Resolution Utility (CRU)](https://www.monitortests.com/forum/Thread-Custom-Resolution-Utility-CRU) in a Windows install or through `wine`, copy the modified EDIDs to `/lib/firmware/edid/`, and attempt to override the EDID information through the kernel boot parameter `drm.edid_firmware=eDP-1:edid/surface-left.bin,eDP-2:edid/surface-right.bin`.
 
 ### Screen tearing
 
@@ -79,4 +99,4 @@ Adding this drop-in configuration will cause the proprietary NVIDIA driver to re
 
 ## Cameras
 
-The front camera and the front IR camera both work on vanilla Fedora kernels. However, the image quality from the camera is darker than it should be. Additionally, running `qcam` reports "qt.gui.imageio.jpeg: Corrupt JPEG data: 407 extraneous bytes before marker 0xd9." The size of the extraneous bytes range from 402-409.
+The front camera and the front IR camera both work on vanilla Fedora kernels. However, the image quality from the camera is darker than it should be. Additionally, running `qcam` reports `qt.gui.imageio.jpeg: Corrupt JPEG data: 407 extraneous bytes before marker 0xd9.` The size of the extraneous bytes range from 402-409.

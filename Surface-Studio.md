@@ -1,9 +1,9 @@
 ## Hardware support summary
 
-**Hardware**      |**Upstream**       |**`linux-surface`**
-:----------------:|:-----------------:|:-----------------:
+**Hardware**      |**Upstream**       |**`linux-surface`**|**Notes**
+:----------------:|:-----------------:|:-----------------:|:-------:
 Display | <abbr title="Working">✓</abbr> | ✓
-[Touchscreen](#touchscreen-and-surface-pen) | <abbr title="Working with Issues">⚠</abbr> | ⚠
+[Touchscreen](#touchscreen-and-surface-pen) | <abbr title="Working with Issues">⚠</abbr> | ⚠ | Issue [#2236](https://github.com/linux-surface/linux-surface/issues/2236) open
 [Pen](#touchscreen-and-surface-pen) | ✓ | ✓
 Wi-Fi | ✓ | ✓
 Ethernet | ✓ | ✓
@@ -13,13 +13,13 @@ Bluetooth | ✓ | ✓
 [Microphone](#sound) | ✓ | ✓
 Buttons | ✓ | ✓
 SD Card Reader | ✓ | ✓
-[Suspend](#suspend-and-hibernate) | × | ×
+[Suspend](#suspend-and-hibernate) | × | × | Issue [#2238](https://github.com/linux-surface/linux-surface/issues/2238) open
 [Hibernate](#hibernate) | ✓ | ✓
-[S0ix](#suspend-and-hibernate) | × | ×
+[S0ix](#suspend-and-hibernate) | × | × | Issue [#2238](https://github.com/linux-surface/linux-surface/issues/2238) open
 [Sensors](#sensors) | × | ×
 [Performance Modes](#performance-modes) | ⚠ | ⚠
-[Dedicated GPU](#dedicated-gpu) | ⚠ | ⚠
-[Cameras](#cameras) | ✓ | ✓
+[Dedicated GPU](#dedicated-gpu) | ⚠ | ⚠ | Issue [#2235](https://github.com/linux-surface/linux-surface/issues/2235) open
+[Cameras](#cameras) | ✓ | ✓ | Poor quality
 
 ## Touchscreen and Surface Pen
 
@@ -108,7 +108,7 @@ No ACPI temperature relationship table appears available for `thermald` to creat
 
 ## Dedicated GPU
 
-_Further Information: [#2235 - NVIDIA GTX 980M Problems](https://github.com/l### Surface Aggregator Module (SAM)inux-surface/linux-surface/issues/2235)_
+_Further Information: [#2235 - NVIDIA GTX 980M Problems](https://github.com/linux-surface/linux-surface/issues/2235)_
 
 The GPU will only work when using the proprietary `nvidia` driver. `nouveau` will not drive the PixelSense display. Screen tearing/distortion/artifacts may occur when using the `nvidia` driver and this behavior is inconsistent. Disable graphical boot screens to reduce the likelihood of screen tearing/distortion/artifacts.
 
@@ -144,4 +144,6 @@ Adding this drop-in configuration will cause the proprietary NVIDIA driver to re
 
 ## Cameras
 
-The front camera and the front IR camera both work on vanilla Fedora kernels. However, the image quality from the camera is darker than it should be. Additionally, running `qcam` reports `qt.gui.imageio.jpeg: Corrupt JPEG data: 407 extraneous bytes before marker 0xd9.` The size of the extraneous bytes range from 402-409.
+The front camera works. However, the image quality is poor and is darker than it should be. Camera-specific tuning is certainly needed. Additionally, running `qcam` reports `qt.gui.imageio.jpeg: Corrupt JPEG data: 407 extraneous bytes before marker 0xd9.` The size of the extraneous bytes range from 402-409.
+
+The IR camera also works. Output needs to be rotated 90 degrees anti-clockwise (to the left).

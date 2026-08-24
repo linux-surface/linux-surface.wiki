@@ -43,7 +43,13 @@ The system will not properly suspend. Hibernation was not tested. The system app
 
 ## Sensors
 
-The Surface Aggregator Module does not appear to be present on the Surface Studio 1. Upstream kernel does not appear to recognize the PixelSense display's ambient light sensor.
+### Surface Aggregator Module (SAM)
+
+The Surface Aggregator Module does not appear to be present on the Surface Studio 1.
+
+### Ambient light sensor
+
+The upstream kernel does not appear to recognize the PixelSense display's ambient light sensor.
 
 ### Thermal zones
 

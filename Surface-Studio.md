@@ -3,7 +3,7 @@
 **Hardware**      |**Upstream**       |**`linux-surface`**
 :----------------:|:-----------------:|:-----------------:
 Display | <abbr title="Working">✓</abbr> | ✓
-[Touchscreen](#touchscreen-and-surface-pen) | <abbr title="Working With issues">⚠</abbr> | ⚠
+[Touchscreen](#touchscreen-and-surface-pen) | <abbr title="Working with Issues">⚠</abbr> | ⚠
 [Pen](#touchscreen-and-surface-pen) | ✓ | ✓
 Wi-Fi | ✓ | ✓
 Ethernet | ✓ | ✓
@@ -17,7 +17,7 @@ SD Card Reader | ✓ | ✓
 [Hibernate](#hibernate) | ✓ | ✓
 [S0ix](#suspend-and-hibernate) | × | ×
 [Sensors](#sensors) | × | ×
-[Performance Modes](#performance-modes) | ⚠ | <abbr title="Unknown or Not Tested">?</abbr>
+[Performance Modes](#performance-modes) | ⚠ | ⚠
 [Dedicated GPU](#dedicated-gpu) | ⚠ | ⚠
 [Cameras](#cameras) | ✓ | ✓
 
@@ -86,7 +86,7 @@ The system's accelerometer, gyroscope, magnetometer, and ambient light sensor ar
 
 ## Performance modes
 
-The Surface Aggregator Module does not appear to be present on the Surface Studio 1 while running the upstream kernel.
+The Surface Studio 1's Surface Aggregator Module appears unavailable. Manually loading `surface_aggregator` module and no entries are available in `/dev/surface` and `/sys/bus/surface_aggregator/devices`. 
 
 ### CPU frequency scaling
 
@@ -94,17 +94,17 @@ The Surface Aggregator Module does not appear to be present on the Surface Studi
 
 ### Thermal zones
 
-Eight thermal zones are available in `/sys/class/thermal/` on the upstream kernel. Six of these devices are of type `acpitz`, one device is `pch_skylake`, and the last device is `x86_pkg_temp`. One each of the `acpitz` devices match current temperatures of `x86_pkg_temp` and the GPU temperature reported by `nvidia_smi`.
+Eight thermal zones are available in `/sys/class/thermal/`. Six of these devices are of type `acpitz`, one device is `pch_skylake`, and the last device is `x86_pkg_temp`. One each of the `acpitz` devices closely match current temperatures of `x86_pkg_temp` and the GPU temperature reported by `nvidia_smi`.
 
 ### Cooling devices
 
-Twelve cooling devices are available in `/sys/class/thermal/` on the upstream kernel. Eight of these devices are for `Processor`. Two of these devices are for `PCIe_Port_Link_Speed_0000:00:01.0` and `PCIe_Port_Link_Speed_0000:00:1c.0`. A `TCC Offset` and `intel_powerclamp` are also available.
+Twelve cooling devices are available in `/sys/class/thermal/`. Eight of these devices are for `Processor`. Two of these devices are for `PCIe_Port_Link_Speed_0000:00:01.0` and `PCIe_Port_Link_Speed_0000:00:1c.0`. A `TCC Offset` and `intel_powerclamp` are also available.
 
-Fan speeds appear to be uncontrollable when using an upstream kernel (that is, no `pwmX_enable` or `pwmX` in any `/sys/class/hwmon` entries). Built-in fan curves, if any, on the hardware will be used.
+Fan speeds appear to be uncontrollable (that is, no `pwmX_enable` or `pwmX` in any `/sys/class/hwmon` entries). Built-in fan curves, if any, on the hardware will be used.
 
 ### ACPI temperature relationship tables / DPTF tables
 
-No ACPI temperature relationship table appears available on the upstream kernel for `thermald` to create an automatic configuration. No valid Intel Dynamic Platform and Thermal Framework tables could be extracted using `dptfxtract` on the upstream kernel.
+No ACPI temperature relationship table appears available for `thermald` to create an automatic configuration. No valid Intel Dynamic Platform and Thermal Framework tables could be extracted using `dptfxtract` on the upstream kernel.
 
 ## Dedicated GPU
 

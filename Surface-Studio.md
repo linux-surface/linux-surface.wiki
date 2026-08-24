@@ -92,7 +92,7 @@ The upstream kernel does not appear to recognize the PixelSense display's ambien
 
 ### Thermal zones
 
-Eight thermal zones are available in `/sys/class/thermal/`. Six of these devices are of type `acpitz`, one device is `pch_skylake`, and the last device is `x86_pkg_temp`. Two of the `acpitz` devices are very similar in temperature as `x86_pkg_temp`.
+Eight thermal zones are available in `/sys/class/thermal/`. Six of these devices are of type `acpitz`, one device is `pch_skylake`, and the last device is `x86_pkg_temp`. One each of the `acpitz` devices match current temperatures of `x86_pkg_temp` and the GPU temperature reported by `nvidia_smi`.
 
 ### Cooling devices
 

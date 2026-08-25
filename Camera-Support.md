@@ -48,7 +48,7 @@ Supporting the Camera on the Surface range requires extending the Intel IPU3 dri
 
 ### Device-Specific Fixes
 
-#### Surface Pro 5 - Rear Camera (OV8865 / OV5693)
+#### Surface Pro 5 - Cameras (OV8865 / OV5693)
 
 Surface Pro 5 (Model 1796)
 
@@ -71,7 +71,6 @@ Still open: the rear image is upside down. The firmware reports IPU_SENSOR_ROTAT
 
 👉 https://github.com/EberhartLeberhart/surface-kamera-treiber
 
-The older daemon-based fix is still available and its installer offers to fetch the above: https://github.com/EberhartLeberhart/surface-pro5-just-works
 
 Documentation is in German. 🇩🇪
 

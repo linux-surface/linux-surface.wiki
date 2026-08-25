@@ -8,7 +8,7 @@ Display | <abbr title="Working">✓</abbr> | ✓
 Wi-Fi | ✓ | ✓
 Ethernet | ✓ | ✓
 Bluetooth | ✓ | ✓
-[Speakers](#sound) | <abbr title="Not Working">×</abbr> | ×
+[Speakers](#sound) | <abbr title="Not Working">×</abbr> | × | Issue [#2245](https://github.com/linux-surface/linux-surface/issues/2245) open
 [Headphone Jack](#sound) | ✓ | ✓
 [Microphone](#sound) | ✓ | ✓
 Buttons | ✓ | ✓
@@ -32,6 +32,8 @@ On Wayland sessions with the proprietary NVIDIA driver installed, ensure that pe
 Wayland sessions allow configuring the touchscreen and pen through a desktop environment's system settings app. X11 sessions do not present configurable options, at least not in Cinnamon's System Settings. `xsetwacom` allows configuration of the stylus, eraser, and pad.
 
 ## Sound
+
+_Further Information: [#2245 - Built-In Speaker Array Inoperative](https://github.com/linux-surface/linux-surface/issues/2245)
 
 The built-in speakers do not work. The built-in microphone works. Headsets plugged into the headphone jack work for output and input. External sound devices (like a PS Link Adapter with a Playstation Pulse Elite Headset) work for output and input.
 

@@ -5,6 +5,7 @@
 Display | <abbr title="Working">✓</abbr> | ✓
 [Touchscreen](#touchscreen-and-surface-pen) | <abbr title="Working with Issues">⚠</abbr> | ⚠ | Issue [#2236](https://github.com/linux-surface/linux-surface/issues/2236) open
 [Pen](#touchscreen-and-surface-pen) | ✓ | ✓
+Xbox Wireless | <abbr title="Unknown or Not Tested">?</abbr> | ?
 Wi-Fi | ✓ | ✓
 Ethernet | ✓ | ✓
 Bluetooth | ✓ | ✓

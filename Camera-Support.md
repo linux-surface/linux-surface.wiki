@@ -48,7 +48,7 @@ Supporting the Camera on the Surface range requires extending the Intel IPU3 dri
 
 ### Device-Specific Fixes
 
-#### Surface Pro 5 - Rear Camera (OV8865)
+#### Surface Pro 5 - Rear Camera (OV8865 / OV5693)
 
 Surface Pro 5 (Model 1796)
 
@@ -57,9 +57,11 @@ Kernel 6.19 and later
 
 Three driver-level problems, all fixed by the installer linked below:
 
-dw9719 VCM — the driver lost its i2c_device_id table between 6.18 and 6.19. This blocks the async notifier, so no cameras are detected at all.
-ov8865 stale mode — the driver writes its mode registers only from the runtime-PM resume path. On IPU3 the sensor is held powered (the VCM has a device link to it), so a format change never reaches the chip: only the full resolution works, everything else delivers one frame and stalls. Measured over I2C: with 1632x1224 requested, 0x3808/0x3809 still read 3264. Also reported as #2169.
-ov5693 stale mode — the same bug in the front camera driver. ov5693_s_stream() never calls ov5693_mode_configure(). Symptom: one or two frames in Firefox, then black, while simpler applications are fine because they never reconfigure.
+1. **`dw9719` VCM** — the driver lost its `i2c_device_id` table between 6.18 and 6.19. This blocks the async notifier, so no cameras are detected at all.
+
+2. **`ov8865` stale mode (rear)** — the driver writes its mode registers only from the runtime-PM resume path. On IPU3 the sensor is held powered (the VCM has a device link to it), so a format change never reaches the chip: only the full resolution works, everything else delivers one frame and stalls. Measured over I2C: with 1632x1224 requested, `0x3808/0x3809` still read 3264. Also reported as #2169.
+
+3. **`ov5693` stale mode (front)** — the same bug in the front camera driver. `ov5693_s_stream()` never calls `ov5693_mode_configure()`. Symptom: one or two frames in Firefox, then black, while simpler applications are fine because they never reconfigure.
 
 No longer needed: the int3472 GPIO 151 quirk (privacy-LED instead of power-enable). Verified on 6.19.8-surface-3 — the stock modules provide power correctly. If you still have the patched module from an earlier fix, it can be removed.
 

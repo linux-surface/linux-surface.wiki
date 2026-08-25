@@ -50,39 +50,28 @@ Supporting the Camera on the Surface range requires extending the Intel IPU3 dri
 
 #### Surface Pro 5 - Rear Camera (OV8865)
 
-Some Surface Pro 5 units have a Microsoft BIOS bug where GPIO 151 is misconfigured in the DSDT as "Privacy LED" (0x0d) instead of "Power Enable" (0x0b). This causes the rear camera (OV8865) to not receive power and fail to initialize.
-
-**Symptoms:**
-- Front camera works, rear camera doesn't
-- `dmesg` shows `ov8865` probe failures
-- No `/dev/video*` device for rear camera
-
-**Fix:** 
-
-The fix combines the `intel_skl_int3472` kernel modules with a quirk that corrects the GPIO function mapping.
-
-   https://github.com/EberhartLeberhart/surface-pro5-just-works
-
-> ⚠️ Documentation is in German 🇩🇪 — use Google Translate or learn German. Your choice.
+Surface Pro 5 (Model 1796)
 
 
-## Surface Pro 5 (Model 1796) - Kernel 6.19
+Kernel 6.19 and later
 
-Two new bugs in kernel 6.19:
+Three driver-level problems, all fixed by the installer linked below:
 
-**1. dw9719 VCM**
-The driver lost its `i2c_device_id` table between 6.18 and 6.19.
-Blocks the async notifier → no cameras detected at all.
+dw9719 VCM — the driver lost its i2c_device_id table between 6.18 and 6.19. This blocks the async notifier, so no cameras are detected at all.
+ov8865 stale mode — the driver writes its mode registers only from the runtime-PM resume path. On IPU3 the sensor is held powered (the VCM has a device link to it), so a format change never reaches the chip: only the full resolution works, everything else delivers one frame and stalls. Measured over I2C: with 1632x1224 requested, 0x3808/0x3809 still read 3264. Also reported as #2169.
+ov5693 stale mode — the same bug in the front camera driver. ov5693_s_stream() never calls ov5693_mode_configure(). Symptom: one or two frames in Firefox, then black, while simpler applications are fine because they never reconfigure.
 
-**2. int3472 avdd quirk**
-GPIO 151 mapped as privacy-led instead of avdd power supply.
-(Yes, the same one as last time. You know the drill.)
+No longer needed: the int3472 GPIO 151 quirk (privacy-LED instead of power-enable). Verified on 6.19.8-surface-3 — the stock modules provide power correctly. If you still have the patched module from an earlier fix, it can be removed.
 
-Complete fix including self-learning on-demand daemon and GTK switcher:
-👉 https://github.com/EberhartLeberhart/surface-pro5-just-works
+Also included: a measured ov8865.yaml ISP tuning file, calibrated against a white background. Without it the IPA falls back to uncalibrated.yaml and colours are rough.
 
-⚠️ Bitte diesmal nicht wieder kaputtmachen. Danke. 🇩🇪
+Still open: the rear image is upside down. The firmware reports IPU_SENSOR_ROTATION_INVERTED for both sensors, but measurement shows the rear needs a vertical flip only and the front none at all — so applying the reported rotation would break both. The installer sets the flip in the driver.
 
+👉 https://github.com/EberhartLeberhart/surface-kamera-treiber
+
+The older daemon-based fix is still available and its installer offers to fetch the above: https://github.com/EberhartLeberhart/surface-pro5-just-works
+
+Documentation is in German. 🇩🇪
 
 
 ### IPU3 Firmware

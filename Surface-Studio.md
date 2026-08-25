@@ -33,7 +33,7 @@ Wayland sessions allow configuring the touchscreen and pen through a desktop env
 
 ## Sound
 
-_Further Information: [#2245 - Built-In Speaker Array Inoperative](https://github.com/linux-surface/linux-surface/issues/2245)
+_Further Information: [#2245 - Built-In Speaker Array Inoperative](https://github.com/linux-surface/linux-surface/issues/2245)_
 
 The built-in speakers do not work. The built-in microphone works. Headsets plugged into the headphone jack work for output and input. External sound devices (like a PS Link Adapter with a Playstation Pulse Elite Headset) work for output and input.
 

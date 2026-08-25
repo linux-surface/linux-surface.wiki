@@ -13,7 +13,7 @@ If you have successfully enabled your camera on a device not yet in this table, 
 | Surface Go			| IPU3		| OV5693 ✅ 	| OV8865 ✅ 	|  OV7251 🚫 	|
 | Surface Go 2			| IPU3		| OV5693 ✅ 	| OV8865 ✅ 	|  OV7251 🚫 	|
 | Surface Go 3			| IPU3		| OV5693 ✅ 	| OV8865 ✅ 	|  OV7251 🚫 	|
-| Surface Go 4			| IPU6		| OV5693      	| OV8865 ✅  	|  ?     	|
+| Surface Go 4			| IPU6		| OV5693 (✅)¹ 	| OV8865 ✅  	|  ?     	|
 | Surface Pro 4			| IPU3		| OV5693 ✅ 	| OV8865 ✅ 	|  OV7251 🚫 	|
 | Surface Pro 5			| IPU3		| OV5693 ✅ 	| OV8865 ✅ 	|  OV7251 🚫 	|
 | Surface Pro 6			| IPU3		| OV5693 ✅ 	| OV8865 ✅ 	|  OV7251 🚫 	|
@@ -35,6 +35,8 @@ If you have successfully enabled your camera on a device not yet in this table, 
 | Surface Laptop 5 		| (USB/UVC)	| ?	 	| N/A		|  ?	 	|
 | Surface Laptop Studio 	| (USB/UVC)	| ✅	 	| N/A		|  ✅ 		|
 | Surface Laptop Studio 2 	| (USB/UVC)	| ?	 	| N/A		|  ? 		|
+
+* ¹ as of now (Aug. 2026) Surface Go 4 Front Camera only works with patch from https://github.com/linux-surface/linux-surface/pull/2171/changes , but it is working and to be expected to reach the surface kernel in the future.
 
 **The Surface Pro 7, Surface Laptop 3 (Intel) and the Surface Book 3 use an IPU4 which can not be supported at this time**
 

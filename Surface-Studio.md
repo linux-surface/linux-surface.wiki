@@ -16,7 +16,7 @@ SD Card Reader | ✓ | ✓
 [Suspend](#suspend-and-hibernate) | × | × | Issue [#2238](https://github.com/linux-surface/linux-surface/issues/2238) open
 [Hibernate](#hibernate) | ✓ | ✓
 [S0ix](#suspend-and-hibernate) | × | × | Issue [#2238](https://github.com/linux-surface/linux-surface/issues/2238) open
-[Sensors](#sensors) | × | ×
+[Sensors](#sensors) | × | × | Issue [#2246](https://github.com/linux-surface/linux-surface/issues/2246) open
 [Performance Modes](#performance-modes) | ⚠ | ⚠
 [Dedicated GPU](#dedicated-gpu) | ⚠ | ⚠ | Issue [#2235](https://github.com/linux-surface/linux-surface/issues/2235) open
 [Cameras](#cameras) | ✓ | ✓ | Poor image quality
@@ -83,6 +83,8 @@ sudo semodule -i hibernation_fix.pp
 ```
 
 ## Sensors
+
+_Further Information: [#2246 - Accelerometer/Gyroscope/Magnetometer/ALS Inoperative](https://github.com/linux-surface/linux-surface/issues/2246)_
 
 The system's accelerometer, gyroscope, magnetometer, and ambient light sensor are unrecognized.
 

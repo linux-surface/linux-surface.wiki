@@ -17,7 +17,7 @@ SD Card Reader | ✓ | ✓
 [Hibernate](#hibernate) | ✓ | ✓
 [S0ix](#suspend-and-hibernate) | × | × | Issue [#2238](https://github.com/linux-surface/linux-surface/issues/2238) open
 [Sensors](#sensors) | × | × | Issue [#2246](https://github.com/linux-surface/linux-surface/issues/2246) open
-[Performance Modes](#performance-modes) | ⚠ | ⚠
+[Performance Modes](#performance-modes) | ⚠ | ⚠ | Issue [#2247](https://github.com/linux-surface/linux-surface/issues/2247) open
 [Dedicated GPU](#dedicated-gpu) | ⚠ | ⚠ | Issue [#2235](https://github.com/linux-surface/linux-surface/issues/2235) open
 [Cameras](#cameras) | ✓ | ✓ | Poor image quality
 
@@ -90,6 +90,8 @@ The system's accelerometer, gyroscope, magnetometer, and ambient light sensor ar
 
 ## Performance modes
 
+_Further Information: [#2247 - Surface Aggregator Module Inoperative](https://github.com/linux-surface/linux-surface/issues/2247)_
+
 The Surface Studio 1's Surface Aggregator Module appears unavailable. After manually loading `surface_aggregator` module, no entries are available in `/dev/surface` and `/sys/bus/surface_aggregator/devices`. 
 
 ### CPU frequency scaling
@@ -102,7 +104,7 @@ Eight thermal zones are available in `/sys/class/thermal/`. Six of these devices
 
 ### Cooling devices
 
-Twelve cooling devices are available in `/sys/class/thermal/`. Eight of these devices are for `Processor`. Two of these devices are for `PCIe_Port_Link_Speed_0000:00:01.0` and `PCIe_Port_Link_Speed_0000:00:1c.0`. A `TCC Offset` and `intel_powerclamp` are also available.
+Twelve cooling devices are available in `/sys/class/thermal/`. Eight of these devices are for `Processor`. Two of these devices are for `PCIe_Port_Link_Speed_0000:00:01.0` and `PCIe_Port_Link_Speed_0000:00:1c.0`. `TCC Offset` and `intel_powerclamp` are also available.
 
 Fan speeds appear to be uncontrollable (that is, no `pwmX_enable` or `pwmX` in any `/sys/class/hwmon` entries). Built-in fan curves, if any, on the hardware will be used.
 

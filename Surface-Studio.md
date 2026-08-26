@@ -5,7 +5,7 @@
 Display | <abbr title="Working">✓</abbr> | ✓
 [Touchscreen](#touchscreen-and-surface-pen) | <abbr title="Working with Issues">⚠</abbr> | ⚠ | Issue [#2236](https://github.com/linux-surface/linux-surface/issues/2236) open
 [Surface Pen](#touchscreen-and-surface-pen) | ✓ | ✓
-[Xbox wireless](#xbox-wireless) | <abbr title="Not Working">×</abbr> | ×
+[Xbox wireless](#xbox-wireless) | <abbr title="Not Working">×</abbr> | × | [`xone`](https://github.com/dlundqvist/xone) issue [#221](https://github.com/dlundqvist/xone/issues/221) open
 Wi-Fi | ✓ | ✓
 Ethernet | ✓ | ✓
 Bluetooth | ✓ | ✓

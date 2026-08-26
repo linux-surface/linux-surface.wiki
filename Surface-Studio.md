@@ -4,21 +4,21 @@
 :----------------:|:-----------------:|:-----------------:|:-------:
 Display | <abbr title="Working">✓</abbr> | ✓
 [Touchscreen](#touchscreen-and-surface-pen) | <abbr title="Working with Issues">⚠</abbr> | ⚠ | Issue [#2236](https://github.com/linux-surface/linux-surface/issues/2236) open
-[Pen](#touchscreen-and-surface-pen) | ✓ | ✓
-Xbox Wireless | <abbr title="Unknown or Not Tested">?</abbr> | ?
+[Surface Pen](#touchscreen-and-surface-pen) | ✓ | ✓
+[Xbox wireless](#xbox-wireless) | <abbr title="Not Working">×</abbr> | ×
 Wi-Fi | ✓ | ✓
 Ethernet | ✓ | ✓
 Bluetooth | ✓ | ✓
-[Speakers](#sound) | <abbr title="Not Working">×</abbr> | × | Issue [#2245](https://github.com/linux-surface/linux-surface/issues/2245) open
-[Headphone Jack](#sound) | ✓ | ✓
+[Speakers](#sound) | × | × | Issue [#2245](https://github.com/linux-surface/linux-surface/issues/2245) open
+[Headphone jack](#sound) | ✓ | ✓
 [Microphone](#sound) | ✓ | ✓
 Buttons | ✓ | ✓
-SD Card Reader | ✓ | ✓
+SD card reader | ✓ | ✓
 [Suspend](#suspend-and-hibernate) | × | × | Issue [#2238](https://github.com/linux-surface/linux-surface/issues/2238) open
 [Hibernate](#hibernate) | ✓ | ✓
 [S0ix](#suspend-and-hibernate) | × | × | Issue [#2238](https://github.com/linux-surface/linux-surface/issues/2238) open
 [Sensors](#sensors) | × | × | Issue [#2246](https://github.com/linux-surface/linux-surface/issues/2246) open
-[Performance Modes](#performance-modes) | ⚠ | ⚠ | Issue [#2247](https://github.com/linux-surface/linux-surface/issues/2247) open
+[Performance modes](#performance-modes) | ⚠ | ⚠ | Issue [#2247](https://github.com/linux-surface/linux-surface/issues/2247) open
 [Dedicated GPU](#dedicated-gpu) | ⚠ | ⚠ | Issue [#2235](https://github.com/linux-surface/linux-surface/issues/2235) open
 [Cameras](#cameras) | ✓ | ✓ | Poor image quality
 
@@ -31,6 +31,10 @@ The PixelSense display accepts touch input with fingers and with a Surface Pen. 
 On Wayland sessions with the proprietary NVIDIA driver installed, ensure that pen and touch input utilizes all displays instead of only one display as the PixelSense display is recognized as two display despite overridden EDIDs. This will enable touch input to register at the correct positions of the PixelSense display, so long as an external monitor is not attached. Sessions that can map touch and pen input to a region instead of a display, like [Sway](https://man.archlinux.org/man/sway-input.5.en#MAPPING_CONFIGURATION), can utilize external monitors while only utilizing the PixelSense display for touch and pen input. X11 sessions with the proprietary NVIDIA driver installed and the custom EDIDs described above will register inputs at the correct positions after overriding the built-in display EDIDs without further configuration.
 
 Wayland sessions allow configuring the touchscreen and pen through a desktop environment's system settings app. X11 sessions do not present configurable options, at least not in Cinnamon's System Settings. `xsetwacom` allows configuration of the stylus, eraser, and pad.
+
+## Xbox wireless
+
+[xone](https://github.com/dlundqvist/xone) provides a kernel driver for Xbox One and Xbox Series X|S accessories. However the driver does not recognize the Xbox wireless radio built into the Surface Studio 1.
 
 ## Sound
 

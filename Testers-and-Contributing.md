@@ -5,6 +5,7 @@ We can only test the code on devices we own. Every once a while, we're looking f
 | [fabwu](https://github.com/fabwu) | Surface Book 2 | Arch Linux | Gnome 3 |
 | [NickyTope](https://github.com/NickyTope) | Surface Book 3 (intel) | ubuntu/arch | xfce/bspwm |
 | [shieldwed](https://github.com/shieldwed) | Surface Book 3 | Arch Linux | Gnome 3 |
+| [tuhde](https://github.com/tuhde) | Surface Book 3 | Debian 13 | KDE |
 | [taivlam](https://github.com/taivlam) | Surface Dock 1 (Part #: PD9-00003)  | (Arch Linux) | (AwesomeWM) |
 | [cowboycodur](https://github.com/cowboycodur) | Surface Dock 2 | Pop OS | Gnome |
 | [keplersj](https://github.com/keplersj) | Surface Go (1st Generation) | Manjaro | GNOME 3 |

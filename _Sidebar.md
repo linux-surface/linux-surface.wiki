@@ -47,6 +47,7 @@
     - [[Compiling Chromium with camera support (deprecated)|libcamera-Chromium-support-(deprecated)]]
   - [[Disk Encryption|Disk-Encryption]]
   - [[Marvell 88W8897 quirks|Marvell-88W8897-quirks]]
+  - [[eSIM Setup|eSIM Setup]]
   - [[UEFI|UEFI]]
   - [[Systemd]]
   - [[Thermald setup and configuration]]

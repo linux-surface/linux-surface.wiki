@@ -156,7 +156,7 @@ sudo update-grub
 ```
 
 Finally, reboot your system and you should boot into the linux-surface kernel. Please make sure
-you are actually using the right kernel by checking if the output of `uname -a` contains the string
+you are actually using the right kernel by checking if the output of `uname -r` contains the string
 `surface`. If it doesn't contain that string, you are still using the default kernel and need to
 configure your bootloader.
 
@@ -243,7 +243,7 @@ sudo grub-mkconfig -o /boot/grub/grub.cfg
 ```
 
 Finally, reboot your system and you should boot into the linux-surface kernel. Please make sure
-you are actually using the right kernel by checking if the output of `uname -a` contains the string
+you are actually using the right kernel by checking if the output of `uname -r` contains the string
 `surface`. If it doesn't contain that string, you are still using the default kernel and need to
 configure your bootloader.
 
@@ -304,7 +304,7 @@ sudo linux-surface-default-watchdog.py
 ```
 
 Finally, reboot your system and you should boot into the linux-surface kernel. Please make sure
-you are actually using the right kernel by checking if the output of `uname -a` contains the string
+you are actually using the right kernel by checking if the output of `uname -r` contains the string
 `surface`. If it doesn't contain that string, you are still using the default kernel.
 
 ### Fedora Silverblue
@@ -351,7 +351,7 @@ rpm-ostree install surface-secureboot
 ```
 
 Finally, reboot your system and you should boot into the linux-surface kernel. Please make sure
-you are actually using the right kernel by checking if the output of `uname -a` contains the string
+you are actually using the right kernel by checking if the output of `uname -r` contains the string
 `surface`. If it doesn't contain that string, you are still using the default kernel.
 
 ### OpenSUSE Tumbleweed

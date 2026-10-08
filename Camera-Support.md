@@ -18,7 +18,7 @@ If you have successfully enabled your camera on a device not yet in this table, 
 | Surface Pro 5			| IPU3		| OV5693 ✅ 	| OV8865 ✅ 	|  OV7251 🚫 	|
 | Surface Pro 6			| IPU3		| OV5693 ✅ 	| OV8865 ✅ 	|  OV7251 🚫 	|
 | Surface Pro 7			| IPU4		| OV5693 🚫 	| OV8865 🚫 	|  OV7251 🚫	|
-| Surface Pro 7+		| IPU6		| OV5693 🚫 	| OV8865 🚫 	|  OV7251 🚫 	|
+| Surface Pro 7+		| IPU6		| OV5693 (✅)² 	| OV8865 (✅)² 	|  OV7251 (✅)² |
 | Surface Pro 8			| IPU6		| OV5693 🚫 	| OV13858 ✅ 	|  VD55G0 🚫 	|
 | Surface Pro 9	(Intel)		| IPU6		| OV5693 🚫	| OV13858 ✅	|  VD55G0 (?) 🚫 |
 | Surface Pro 10        	| IPU6		| IMX681 🚫	| OV13858 🚫	|  VD55G0 🚫 	|
@@ -37,6 +37,7 @@ If you have successfully enabled your camera on a device not yet in this table, 
 | Surface Laptop Studio 2 	| (USB/UVC)	| ?	 	| N/A		|  ? 		|
 
 * ¹ as of now (Aug. 2026) Surface Go 4 Front Camera only works with patch from https://github.com/linux-surface/linux-surface/pull/2171/changes , but it is working and to be expected to reach the surface kernel in the future.
+* ² as of Oct. 2026 the Surface Pro 7+ cameras only work with the patches from https://github.com/linux-surface/linux-surface/pull/2252 , see [Surface Pro 7+ - Cameras](#surface-pro-7---cameras) below.
 
 **The Surface Pro 7, Surface Laptop 3 (Intel) and the Surface Book 3 use an IPU4 which can not be supported at this time**
 
@@ -76,6 +77,14 @@ Still open: the rear image is upside down. The firmware reports IPU_SENSOR_ROTAT
 
 Documentation is in German. 🇩🇪
 
+#### Surface Pro 7+ - Cameras
+
+None of the three cameras works with the stock linux-surface kernel (6.19.8-surface-3). All three work with the patches from [#2252](https://github.com/linux-surface/linux-surface/pull/2252); the full setup (DKMS packages, tuning, measurements) is at https://github.com/dmanresa-saes/surface-ipu6-cameras.
+
+- **Front (OV5693).** Two separate problems. The driver never sets `MIPI_CTRL00` (`0x4800`), so the IPU6 CSI-2 receiver gets no frames at any resolution. It is the same issue as on the Go 4 ([#2171](https://github.com/linux-surface/linux-surface/pull/2171)), and Fernando Rimoli's linux-media series "media: Enable the OV5693 front camera on IPU6 Surface devices" addresses it upstream. Separately, the 2x2-binned 1296x972 mode returns no frames ([#2234](https://github.com/linux-surface/linux-surface/issues/2234)) because the driver programs it without the PLL and readout settings it needs. #2252 adds them, and the binned mode has been verified on a Pro 7+, a Pro 8 and a Go 4. Without that part, keep the sensor at full resolution.
+- **Rear (OV8865).** ACPI describes the sensor's second power rail as GPIO type `0x08`. The linux-surface kernel registers it as `pwr1`, which `ov8865` never requests, so the sensor gets a dummy regulator and fails with `-121`. #2252 maps it to `dvdd`. A DSDT override that changes the type to `0x12` also works. It needs Secure Boot off, and the new table's OEM Revision must be higher than the firmware's, or the kernel skips it silently.
+- **IR (OV7251).** Its power-enable GPIO is registered as `avdd`, but `ov7251` requests `vdda`. The IR illuminator hangs off the sensor's strobe output, which nothing programs, so the frames are black. #2252 fixes both.
+- **Rear autofocus.** On 6.19 the `dw9719` VCM driver no longer binds ([#2225](https://github.com/linux-surface/linux-surface/issues/2225); fixed upstream, backport in [#2123](https://github.com/linux-surface/linux-surface/pull/2123)). On the Pro 7+ this only loses focus control; the cameras still enumerate.
 
 ### IPU3 Firmware
 

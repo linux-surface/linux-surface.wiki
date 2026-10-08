@@ -79,11 +79,11 @@ Not all features are supported equally on all devices. Please check the dedicate
 |SD Card Reader   | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | N/A   | N/A        | N/A         | N/A         |    N/A    |   ?   |
 |Suspend          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓        | ?         | ?         |     ?    |   ?   |
 |Hibernate        | ✓¹   | ✓     | ✓      | ❌     | ?     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓¹⁹       | ❌         | ?         |    ?     |   ?   |
-|S0ix³            | ✓    | ✓     | ✓      | ✓      | ?     | N/A   | N/A   | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ✓     | ✓²¹        | ?         | ✓           |    ?    |   ?   |
-|Sensors          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ?      | ✓¹⁷   | ✓          | ✓         | ❌         |    ?    |   ?   |
+|S0ix³            | ✓    | ✓     | ✓      | ✓      | ?     | N/A   | N/A   | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓²¹        | ?         | ✓           |    ?    |   ?   |
+|Sensors          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓¹⁷   | ✓          | ✓         | ❌         |    ?    |   ?   |
 |Battery Status   | ✓⁵   | ✓     | ✓      | ✓²⁴    | ✓     | ✓     | ✓     | ✓     | ✓     | ✓⁸    | ✓⁸    | ✓⁹    | ✓⁹     | ✓⁹    | ✓⁹         | ✓⁹         | ❌         |    ✓    |   ❌   |
 |Performance Modes| ❌   | ❌    | ❌     | ❌      | ?     | ❌    | ❌    | ❌    | ❌    | ✓⁹    | ✓⁹    | ✓⁹    | ✓⁹     | ✓⁹    | ✓⁹         | ✓⁹         | ?      |    ✓⁹    |   ?   |   
-|Cameras          | ❌   |  ✓²⁶ |   ✓²⁶  |  ✓²⁶     | ¹⁰     | ✓     | ✓     | ✓     |  ✓²⁶   |  ✓²⁶   |  ✓²⁶  | ❌¹⁰    | ❌¹⁰     | ❌¹⁰    | ❌¹⁰         | ❌         | ❌         |  ❌    |   ❌   |
+|Cameras          | ❌   |  ✓²⁶ |   ✓²⁶  |  ✓²⁶     | ¹⁰     | ✓     | ✓     | ✓     |  ✓²⁶   |  ✓²⁶   |  ✓²⁶  | ❌¹⁰    | ✓³⁰     | ❌¹⁰    | ❌¹⁰         | ❌         | ❌         |  ❌    |   ❌   |
 
 
 ### Surface Books, Surface Laptop Studio and Surface Studios
@@ -157,6 +157,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ²⁶ Requires libcamera and kernel >=6.14.?
 * ²⁷ Tested with Surface Pen model 1776. Basic writing support; no noticeable support for gestures, eraser, etc.
 * ²⁹ working with additional patches [here](https://github.com/linux-surface/linux-surface/wiki/Surface-Laptop-Go-3#fingerprint)
+* ³⁰ Front, rear and IR cameras work with the patches from [#2252](https://github.com/linux-surface/linux-surface/pull/2252), not yet in the linux-surface kernel. With the stock kernel none of the three works. See [[Camera Support|Camera-Support#surface-pro-7---cameras]]
 
 ## Features provided by the Surface Aggregator Module
 

@@ -18,7 +18,7 @@ Sensors          | iio-sensor-proxy  | iio-sensor-proxy
 Battery Status   | -                 | surface_acpi_notify
 Performance Modes| -                 | surface_perfmode
 Dedicated GPU    | -                 | surface_hotplug
-Cameras          | -                 | -
+Cameras          | -                 | ✓
 
 * ¹ requires linux 5.4+
 * ² Wifi is known to be unreliable when bluetooth is enabled. A workaround is to disable bluetooth or use the 5GHz connection for wifi. Use WPA2 when connecting to such network as WPA3 is not supported on this wifi card.

@@ -158,7 +158,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ²⁷ Tested with Surface Pen model 1776. Basic writing support; no noticeable support for gestures, eraser, etc.
 * ²⁹ working with additional patches [here](https://github.com/linux-surface/linux-surface/wiki/Surface-Laptop-Go-3#fingerprint)
 * ³⁰ Front, rear and IR cameras work with the patches from [#2252](https://github.com/linux-surface/linux-surface/pull/2252), not yet in the linux-surface kernel. With the stock kernel none of the three works. See [[Camera Support|Camera-Support#surface-pro-7---cameras]]
-*³¹  May work with patches from https://github.com/linux-surface/linux-surface/discussions/1353 , not yet in the kernel and may require more work done , highly experimental .
+* ³¹ May work with patches from https://github.com/linux-surface/linux-surface/discussions/1353 , not yet in the kernel and may require more work done , highly experimental .
 ## Features provided by the Surface Aggregator Module
 
 Some features provided by the Surface Aggregator Module (specifically faster clipboard detachment, discrete GPU power control on SB2/SB3, and performance modes) may need additional configuration.

@@ -124,7 +124,7 @@ Now you can install the linux-surface kernel and its dependencies.
 Ubuntu 26.04 and Debian Testing/Sid: Due to a [bug](https://github.com/linux-surface/linux-surface/issues/2076), don't install `libwacom-surface`.
 
 ```bash
-sudo apt install linux-image-surface linux-headers-surface libwacom-surface iptsd
+sudo apt install linux-surface libwacom-surface iptsd
 ```
 
 **Important:** Support for iptsd only goes back to the latest LTS release at the time of writing (Debian 11 and Ubuntu 22.04). If you are using an older release, and the above command fails, then please remove `iptsd` from it. You will still be able to use basic singletouch through the kernel driver, but multitouch and the stylus will not work.

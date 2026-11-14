@@ -121,8 +121,6 @@ If you encounter any issues reading "Error 401 Unauthorized" during the update o
 
 Now you can install the linux-surface kernel and its dependencies.
 
-Ubuntu 26.04 and Debian Testing/Sid: Due to a [bug](https://github.com/linux-surface/linux-surface/issues/2076), don't install `libwacom-surface`.
-
 ```bash
 sudo apt install linux-surface libwacom-surface iptsd
 ```
@@ -431,7 +429,7 @@ After you've completed the installation process described above, there are a few
   - [[Known Issues and FAQ|Known-Issues-and-FAQ]]
 - If you have issues with lower quality audio, you likely need to adjust your PulseAudio config: in `/etc/pulse/daemon.conf` set `speex-float-5`.
 - You may want to look at the additional [[Utilities and Packages|Utilities-and-Packages]].
-  - Install `libwacom-surface` for better stylus and touch support e.g. in GNOME, but note that due to a [bug](https://github.com/linux-surface/linux-surface/issues/2076) in Ubuntu 26.04 this will actually remove the GNOME desktop environment (gdm3, gnome-shell etc). 
+  - Install `libwacom-surface` for better stylus and touch support e.g. in GNOME
   - If using a Surface Book 2:
     - `surface-dtx-daemon`, allowing you to better control the clipboard detachment system
 	- `surface-control`, allowing control of the dGPU

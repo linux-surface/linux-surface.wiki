@@ -429,7 +429,6 @@ After you've completed the installation process described above, there are a few
   - [[Known Issues and FAQ|Known-Issues-and-FAQ]]
 - If you have issues with lower quality audio, you likely need to adjust your PulseAudio config: in `/etc/pulse/daemon.conf` set `speex-float-5`.
 - You may want to look at the additional [[Utilities and Packages|Utilities-and-Packages]].
-  - Install `libwacom-surface` for better stylus and touch support e.g. in GNOME
   - If using a Surface Book 2:
     - `surface-dtx-daemon`, allowing you to better control the clipboard detachment system
 	- `surface-control`, allowing control of the dGPU

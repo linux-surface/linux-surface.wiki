@@ -17,7 +17,7 @@ If you have successfully enabled your camera on a device not yet in this table, 
 | Surface Pro 4			| IPU3		| OV5693 ✅ 	| OV8865 ✅ 	|  OV7251 🚫 	|
 | Surface Pro 5			| IPU3		| OV5693 ✅ 	| OV8865 ✅ 	|  OV7251 🚫 	|
 | Surface Pro 6			| IPU3		| OV5693 ✅ 	| OV8865 ✅ 	|  OV7251 🚫 	|
-| Surface Pro 7			| IPU4		| OV5693 🚫 	| OV8865 🚫 	|  OV7251 🚫	|
+| Surface Pro 7			| IPU4P		| OV5693 🚫 	| OV8865 🚫 	|  OV7251 🚫	|
 | Surface Pro 7+		| IPU6		| OV5693 (✅)² 	| OV8865 (✅)² 	|  OV7251 (✅)² |
 | Surface Pro 8			| IPU6		| OV5693 🚫 	| OV13858 ✅ 	|  VD55G0 🚫 	|
 | Surface Pro 9	(Intel)		| IPU6		| OV5693 🚫	| OV13858 ✅	|  VD55G0 (?) 🚫 |
@@ -26,10 +26,10 @@ If you have successfully enabled your camera on a device not yet in this table, 
 | Surface Pro 12 (Intel)       	|  ?  	| ? 🚫	| ? 🚫	|  ? 🚫 	|
 | Surface Book 1		| IPU3		| OV5693 ✅ 	| OV8865 ✅	|  OV7251 🚫 	|
 | Surface Book 2 13"		| IPU3		| OV5693 ✅ 	| OV8865 ✅	|  OV7251 🚫 	|
-| Surface Book 3		| IPU4		| OV5693 🚫 	| OV8865 🚫	|  OV7251 🚫 	|
+| Surface Book 3		| IPU4P		| OV5693 🚫 	| OV8865 🚫	|  OV7251 🚫 	|
 | Surface Laptop 1		| IPU3		| OV9734 🚫 	| N/A		|  OV7251 🚫 	|
 | Surface Laptop 2		| IPU3		| OV9734 🚫 	| N/A		|  OV7251 🚫 	|
-| Surface Laptop 3 (Intel)	| IPU4		| OV9734 🚫 	| N/A		|  OV7251 🚫 	|
+| Surface Laptop 3 (Intel)	| IPU4P		| OV9734 🚫 	| N/A		|  OV7251 🚫 	|
 | Surface Laptop 3 (AMD)	| (USB/UVC)	| OV5693 ✅ 	| N/A		|  OV7251 ✅ 	|
 | Surface Laptop 4 		| (USB/UVC)	| ✅	 	| N/A		|  ?	 	|
 | Surface Laptop 5 		| (USB/UVC)	| ?	 	| N/A		|  ?	 	|
@@ -39,7 +39,7 @@ If you have successfully enabled your camera on a device not yet in this table, 
 * ¹ as of now (Aug. 2026) Surface Go 4 Front Camera only works with patch from https://github.com/linux-surface/linux-surface/pull/2171/changes , but it is working and to be expected to reach the surface kernel in the future.
 * ² as of Oct. 2026 the Surface Pro 7+ cameras only work with the patches from https://github.com/linux-surface/linux-surface/pull/2252 , see [Surface Pro 7+ - Cameras](#surface-pro-7---cameras) below.
 
-**The Surface Pro 7, Surface Laptop 3 (Intel) and the Surface Book 3 use an IPU4 which can not be supported at this time**
+**The Surface Pro 7, Surface Laptop 3 (Intel) and the Surface Book 3 use an IPU4P which can not be supported at this time**
 
 # Kernel Support
 
@@ -277,14 +277,14 @@ This guide also explains how to automatically load v4l2loopback on startup and h
 | SB1     | IPU3  | OV5693       | MSHW0070     | OV8865      | MSHW0071    | OV7251    | MSHW0072  |
 | SB2 13" | IPU3  | OV5693       | MSHW0140     | OV8865      | MSHW0141    | OV7251    | MSHW0142  |
 | SB2 15" | IPU3  | OV5693       | MSHW0150     | OV8865      | MSHW0151    | OV7251    | MSHW0152  |
-| SB3 13" | IPU4  | OV5693       | MSHW0210     | OV8865      | MSHW0211    | OV7251    | MSHW0212  |
-| SB3 15" | IPU4  | OV5693       | MSHW0200     | OV8865      | MSHW0201    | OV7251    | MSHW0202  |
+| SB3 13" | IPU4P | OV5693       | MSHW0210     | OV8865      | MSHW0211    | OV7251    | MSHW0212  |
+| SB3 15" | IPU4P | OV5693       | MSHW0200     | OV8865      | MSHW0201    | OV7251    | MSHW0202  |
 | SL1     | IPU3  | OV9734       | MSHW0073     | -           | -           | OV7251    | MSHW0074  |
 | SL2     | IPU3  | OV9734       | MSHW0073     | -           | -           | OV7251    | MSHW0074  |
 | SP4     | IPU3  | OV5693       | MSHW0070     | OV8865      | MSHW0071    | OV7251    | MSHW0072  |
 | SP5     | IPU3  | OV5693       | MSHW0120     | OV8865      | MSHW0121    | OV7251    | MSHW0122  |
 | SP6     | IPU3  | OV5693       | MSHW0120     | OV8865      | MSHW0121    | OV7251    | MSHW0122  |
-| SP7     | IPU4  | OV5693       | MSHW0190     | OV8865      | MSHW0191    | OV7251    | MSHW0192  |
+| SP7     | IPU4P | OV5693       | MSHW0190     | OV8865      | MSHW0191    | OV7251    | MSHW0192  |
 
 Note: SL3 and SLGo1 use generic USB cameras and work out of the box.
 

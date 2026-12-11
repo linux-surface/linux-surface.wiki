@@ -403,7 +403,7 @@ After installing, it will ask you whether to keep the repo, keep it for future u
 
 After install you may need to visit `yast` to config grub to ensure that you will use the new kernel, especially when you set time out time in `0` and didn't change default boot kernel. It's recommended to **NOT** to uninstall the original kernel for safety, in case of an emergency situation you can still got a fine proper kernel.
 
-#### Method 4 (updated nov 2026, comments welcome): Use script of [Tumbleweed-on-Surface]https://github.com/TimOosterhoff/Tumbleweed-on-Surface
+#### Method 4 (updated dec 2026, comments welcome): Use script of [Tumbleweed-on-Surface]https://github.com/TimOosterhoff/Tumbleweed-on-Surface
 
 **Secure boot** is supported for openSUSE, on your first reboot you will need to `Enroll MOK` and enter your root password.
 

@@ -145,7 +145,7 @@ Not all features are supported equally on all devices. Please check the dedicate
 * ¹² Requires quirk for libinput. See [this](https://github.com/linux-surface/linux-surface/wiki/Surface-Laptop-Studio#touchpad-quirks) wiki entry for details.
 * ¹⁵ Marvell Wi-Fi/Bluetooth chip has a firmware bug where system powersaving is prohibited if any Bluetooth Low Energy devices are paired (yes: paired, not connected). For best battery life, make sure not to pair any BT LE devices (that includes the Surface Pen).
 * ¹⁶ Requires linux-surface kernel >=5.18.4
-* ¹⁷ Requires linux-surface kernel >=5.18.7
+* ¹⁷ Requires linux 6.0+ or linux-surface kernel >=5.18.7
 * ¹⁸ Requires linux-surface kernel >=5.18.10
 * ¹⁹ For Intel 12th generation devices that has problem that seem to be affected across that Intel generation of Surface devices, see device specified and "Intel 12th Generation Devices Issues" wiki page for more information.
 * ²⁰ Requires linux-surface kernel >=6.0.8-3

@@ -14,11 +14,11 @@
 
 | Feature | Status | Notes |
 |---------|--------|-------|
-| Rear camera | ✅ Working | linux-surface 6.17+, not in mainline yet |
-| Front camera | 🧪 Partial | Mainline 7.4+, not in the `-surface` branch yet |
-| IR camera | 🚫 Not supported | No driver in either tree |
+| Rear camera | ✅ Working | linux-surface 6.17+; upstream version accepted into `media.git/next` for 7.5 |
+| Front camera | 🧪 Partial | Mainline 7.4+; `-surface` branch will pick it up on its next rebase |
+| IR camera | 🚫 Not supported | VD55G0 v5 under review on linux-media; tested on SP9 (v5) and SP8 (v4); no driver in either tree yet |
 | 120Hz | ✅ Working | One `xrandr` command, see below |
-| Touchscreen | ✅ Working | |
+| Touchscreen | ✅ Working | linux-surface kernel; upstream IPTS driver v12 under review on linux-input |
 | Type Cover | ✅ Working | |
 | Suspend | ✅ Working | |
 
@@ -34,14 +34,24 @@ opposite directions:
 - *Rear camera (OV13858)* is the other way round. Mainline's driver requests no
   regulators at all, so the sensor never powers up and probe fails with `-5`.
   linux-surface has carried an equivalent patchset since 6.17. The upstream
-  version is still under review on linux-media.
-- *IR camera (VD55G0)* has no driver in either tree.
+  version (v5) was accepted into `media.git/next` on 2026-11-30
+  (`89352ca6c`, `0b19af378`) and is expected in 7.5; it is not in mainline
+  7.4-rc6 yet.
+- *IR camera (VD55G0)*: v5 is under review on linux-media, with Surface Pro 8
+  entries; it was tested on SP9 (v5) and SP8 (v4). There is no driver in
+  either tree yet.
 
 **Orientation.** Both sensors are mounted upside down while reporting a
 rotation of 0, so frames arrive rotated by 180 degrees. linux-surface already
-lists the front sensor in `upside_down_sensor_dmi_ids`; the rear one has been
-submitted upstream but is in neither tree yet. Until then pass `-o rot180` to
-`cam` or flip in the application.
+lists both sensors in `upside_down_sensor_dmi_ids`; the upstream ipu-bridge
+patch that marks both Surface Pro 8 sensors as upside down was accepted into
+`media.git/next` (`7969a6f4`) and is expected in 7.5. Until it reaches
+mainline, pass `-o rot180` to `cam` or flip in the application.
+
+**Thermals.** The surface aggregator registry patch adding the Surface Pro 8
+thermal sensors and fan was accepted into platform-drivers-x86
+`review-ilpo-next` (`3c2ca14d29af`) and is expected in 7.5; it is not in
+mainline 7.4-rc6 yet.
 
 **Colours.** There are no IPA tuning files for either sensor (`ov5693.yaml`,
 `ov13858.yaml`), so libcamera falls back to `uncalibrated.yaml` and colours

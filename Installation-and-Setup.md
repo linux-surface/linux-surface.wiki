@@ -403,13 +403,14 @@ After installing, it will ask you whether to keep the repo, keep it for future u
 
 After install you may need to visit `yast` to config grub to ensure that you will use the new kernel, especially when you set time out time in `0` and didn't change default boot kernel. It's recommended to **NOT** to uninstall the original kernel for safety, in case of an emergency situation you can still got a fine proper kernel.
 
-#### Method 4 (updated dec 2026, comments welcome): Use script of [Tumbleweed-on-Surface]https://github.com/TimOosterhoff/Tumbleweed-on-Surface
-
 **Secure boot** is supported for openSUSE, on your first reboot you will need to `Enroll MOK` and enter your root password.
 
 > Unlike other distros listed above, because I have some difficulties to build them on OBS, `iptsd` and `libwacom` packages are missed in my repo. (Help wanted, [mail me](emailto:TaivasJumala@outook.com).) However, unlike Linux kernel will take a long time to build, you can build them from source quite fast. 
 > 
 > People in China mainland may have network issue with OBS's server which you should deal it your own.
+
+#### Method 4 (updated dec 2026, comments welcome): Use script of [Tumbleweed-on-Surface]https://github.com/TimOosterhoff/Tumbleweed-on-Surface
+It includes updating boot entry title and MOK enrollment.
 
 ## Post-Installation
 

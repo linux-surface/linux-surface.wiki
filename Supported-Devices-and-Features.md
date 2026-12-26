@@ -30,13 +30,13 @@ Devices supported by linux-surface:
 - [[Surface Pro 8|Surface-Pro-8]] (SP8)
 - [[Surface Pro 9 (Intel)|Surface-Pro-9]] (SP9)
 - [[Surface Pro 10|Surface-Pro-10]] (SP10)
+- [[Surface Pro 11 (businness model/Intel)|Surface-Pro 11]] (SP11)
 - [[Surface Dock|Surface-Dock]]
 
 Unknown/Data needed:
 - [[Surface Studio 1|Surface-Studio]]
 - [[Surface Studio 2|Surface-Studio-2]]
 - [[Surface Studio 2+|Surface-Studio-2p]]
-- [[Surface Pro 11 (businness model/Intel)|Surface-Pro 11]] (SP11)
 - [[Surface Pro for Business, 13-inch (12th Edition) - Intel|Surface-Pro 12]] (SP12)
 
 Unsupported:
@@ -66,21 +66,21 @@ Not all features are supported equally on all devices. Please check the dedicate
 
 |**Hardware** |**S3**|**SGO**|**SGO2**|**SGO3**|**SGO4**|**SP1**|**SP2**|**SP3**|**SP4**|**SP5**|**SP6**|**SP7**|**SP7+**|**SP8**|**SP9(I)¹⁹**|**SP10**|**SP10(W/5G)**|**SP11(I)**|**SP12(I)**|
 |:---------------:|:----:|:-----:|:------:|:------:|:------:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:------:|:-----:|:----------:|:------:|:------:|:--------:|:--------:|
-|Keyboard |   ✓    | ✓    | ✓    | ✓    | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓¹    | ✓¹         | ✓¹         | ❌         |    ?     |   ?   |
-|Touchpad | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓¹    | ✓¹         | ✓¹         | ❌         |    ?     |   ?   |
-|Tablet Mode      | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓¹         | ✓¹         | ✓         |     ?   |   ?   |   ?   |
+|Keyboard |   ✓    | ✓    | ✓    | ✓    | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓¹    | ✓¹         | ✓¹         | ❌         |    ✓     |   ?   |
+|Touchpad | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓¹    | ✓¹         | ✓¹         | ❌         |    ✓     |   ?   |
+|Tablet Mode      | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓¹         | ✓¹         | ✓         |     ✓   |   ?   |
 |Touchscreen      | ✓⁵   | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ✓¹    | ✓¹     | ✓¹    | ✓¹         | ✓¹         | ✓¹     |   ✓¹   |       ✓¹   |
-|Pen              | ✓⁵   | ✓     | ✓      | ✓      | ✓²⁷   | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ✓¹    | ✓¹     | ✓¹    | ✓¹         |  ✓¹        | ✓¹         |   ?   |   ✓¹   |
+|Pen              | ✓⁵   | ✓     | ✓      | ✓      | ✓²⁷   | ✓     | ✓     | ✓     | ✓¹    | ✓¹    | ✓¹    | ✓¹    | ✓¹     | ✓¹    | ✓¹         |  ✓¹        | ✓¹         |   ✓   |   ✓¹   |
 |WiFi             | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓          | ✓         | ❌         |      ✓     |   ✓   |
 |LTE              | ✓⁵   | ✓⁷    | ✓⁷     | ✓⁷     | ?     | N/A   | N/A   | N/A   | N/A   | ✓⁷    | N/A   | N/A   | ✓      | ✓     | N/A        | N/A         | ❌         |    ?   |   ?   |
 |Bluetooth        | ✓¹⁵  | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓¹⁵   | ✓   | ✓¹⁵   | ✓¹⁵   | ✓     | ✓      | ✓     | ✓          | ✓         | ✓       |    ✓     |     ✓   |
-|Speakers         | ✓⁵   | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓          | ✓         | ✓         |    ❌    |   ❌   |
+|Speakers         | ✓⁵   | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓          | ✓         | ✓         |    ✓    |   ❌   |
 |Buttons          | ✓    | ✓     | ✓      | ✓²³    | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓²    | ✓²     | ✓     | ✓¹         | ✓¹         | ✓¹         |    ✓    |   ✓   |
 |SD Card Reader   | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | N/A   | N/A        | N/A         | N/A         |    N/A    |   ?   |
-|Suspend          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓        | ?         | ?         |     ?    |   ?   |
+|Suspend          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓        | ?         | ?         |     ✓    |   ?   |
 |Hibernate        | ✓¹   | ✓     | ✓      | ❌     | ?     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓¹⁹       | ❌         | ?         |    ?     |   ?   |
 |S0ix³            | ✓    | ✓     | ✓      | ✓      | ?     | N/A   | N/A   | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓     | ✓²¹        | ?         | ✓           |    ?    |   ?   |
-|Sensors          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓¹⁷   | ✓          | ✓         | ❌         |    ?    |   ?   |
+|Sensors          | ✓    | ✓     | ✓      | ✓      | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓     | ✓      | ✓¹⁷   | ✓          | ✓         | ❌         |    ✓    |   ?   |
 |Battery Status   | ✓⁵   | ✓     | ✓      | ✓²⁴    | ✓     | ✓     | ✓     | ✓     | ✓     | ✓⁸    | ✓⁸    | ✓⁹    | ✓⁹     | ✓⁹    | ✓⁹         | ✓⁹         | ❌         |    ✓    |   ❌   |
 |Performance Modes| ❌   | ❌    | ❌     | ❌      | ?     | ❌    | ❌    | ❌    | ❌    | ✓⁹    | ✓⁹    | ✓⁹    | ✓⁹     | ✓⁹    | ✓⁹         | ✓⁹         | ?      |    ✓⁹    |   ?   |   
 |Cameras          | ❌   |  ✓²⁶ |   ✓²⁶  |  ✓²⁶     | ¹⁰     | ✓     | ✓     | ✓     |  ✓²⁶   |  ✓²⁶   |  ✓²⁶  |  🧪³¹     | ✓³⁰     | 🧪³²    | ❌¹⁰         | ❌         | ❌         |  ❌    |   ❌   |
